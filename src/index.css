@@ -1,0 +1,51 @@
+@import "tailwindcss";
+
+/* This is the magic part for Tailwind v4 */
+@theme {
+  --color-brand: #f97316;
+  --font-serif: "Fraunces", serif;
+}
+
+h1,
+h2,
+h3,
+.recipe-title {
+  font-family: var(--font-serif);
+}
+@layer base {
+  html {
+    /* Ensures background fills the whole mobile screen */
+    height: 100%;
+  }
+
+  body {
+    /* Standard Light Mode Colors */
+    @apply bg-gray-50 text-gray-900 transition-colors duration-300 min-h-full;
+  }
+
+  /* When the 'dark' class is present on <html>, change the body */
+  .dark body {
+    @apply bg-gray-950 text-gray-100;
+  }
+}
+
+/* Remove tap highlight on mobile for a better app feel */
+* {
+  -webkit-tap-highlight-color: transparent;
+}
+/* Hide scrollbar for all browsers */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none; /* IE and Edge */
+  scrollbar-width: none; /* Firefox */
+}
+.no-scrollbar {
+  scroll-snap-type: x mandatory;
+}
+
+.no-scrollbar > * {
+  scroll-snap-align: start;
+}

@@ -1,0 +1,3702 @@
+[
+  {
+    "id": 1,
+    "name": "One-Pan Lemon Garlic Chicken",
+    "origin": "intercontinental",
+    "serves": 2,
+    "image": "https://images.unsplash.com/photo-1598515214211-89d3c73ae83b?auto=format&fit=crop&w=400&q=80",
+    "nutrition": { "calories": 420, "protein": 35, "carbs": 12, "fat": 22 },
+    "substitutions": {
+      "Chicken": "Turkey breast or firm tofu",
+      "Rosemary": "Thyme or oregano",
+      "Olive Oil": "Butter or avocado oil"
+    },
+    "ingredients": [
+      { "name": "Chicken Thighs or Breasts", "amount": 2, "unit": "pcs" },
+      { "name": "Olive Oil", "amount": 2, "unit": "tablespoons" },
+      { "name": "Garlic (minced)", "amount": 3, "unit": "cloves" },
+      { "name": "Fresh Lemon (juice and zest)", "amount": 1, "unit": "pcs" },
+      { "name": "Rosemary", "amount": 1, "unit": "teaspoon" },
+      { "name": "Salt", "amount": "to taste", "unit": "" },
+      { "name": "Black Pepper", "amount": "to taste", "unit": "" }
+    ],
+    "steps": [
+      "Preheat your oven to 200°C (400°F).",
+      "Pat the chicken dry, then season both sides with salt, pepper, and rosemary.",
+      "Heat olive oil in an oven-safe pan over medium heat.",
+      "Sear chicken for 4–5 minutes per side until golden brown.",
+      "Add minced garlic and cook for 30 seconds until fragrant.",
+      "Add lemon juice and zest, simmer briefly.",
+      "Transfer pan to oven and bake for 15–20 minutes until cooked through.",
+      "Rest for 5 minutes before serving."
+    ],
+    "category": "Dinner",
+    "diet": "Keto",
+    "time": 30
+  },
+  {
+    "id": 2,
+    "name": "Quick Shrimp Scampi",
+    "origin": "intercontinental",
+    "serves": 2,
+    "image": "https://images.unsplash.com/photo-1563379926898-05f4575a45d8?auto=format&fit=crop&w=400&q=80",
+    "nutrition": { "calories": 480, "protein": 28, "carbs": 34, "fat": 24 },
+    "substitutions": {
+      "Shrimp": "Scallops or cubed chicken",
+      "White wine": "Chicken broth + 1 tsp lemon juice",
+      "Pasta": "Zucchini noodles for low-carb"
+    },
+    "ingredients": [
+      { "name": "Large Shrimp (peeled, deveined)", "amount": 300, "unit": "g" },
+      { "name": "Spaghetti or Linguine", "amount": 200, "unit": "g" },
+      { "name": "Garlic (thinly sliced)", "amount": 4, "unit": "cloves" },
+      { "name": "Butter", "amount": 2, "unit": "tablespoons" },
+      { "name": "Olive Oil", "amount": 2, "unit": "tablespoons" },
+      { "name": "Dry White Wine", "amount": 0.5, "unit": "cup" },
+      { "name": "Lemon Juice", "amount": 1, "unit": "pcs" },
+      { "name": "Fresh Parsley (chopped)", "amount": 0.25, "unit": "cup" },
+      { "name": "Salt and Red Pepper Flakes", "amount": "to taste", "unit": "" }
+    ],
+    "steps": [
+      "Cook pasta according to package directions. Drain and set aside.",
+      "Season shrimp with salt and red pepper flakes.",
+      "Heat olive oil and butter in a large skillet over medium heat.",
+      "Add garlic and cook for 1 minute until fragrant.",
+      "Add shrimp and cook for 2–3 minutes until pink and opaque.",
+      "Remove shrimp, then pour in white wine and lemon juice. Simmer for 2 minutes.",
+      "Return shrimp to pan, add cooked pasta and parsley. Toss to coat.",
+      "Serve immediately with extra lemon wedges."
+    ],
+    "category": "Dinner",
+    "diet": "None",
+    "time": 25
+  },
+  {
+    "id": 3,
+    "name": "Vegetarian Black Bean Burgers",
+    "origin": "intercontinental",
+    "serves": 2,
+    "image": "https://images.unsplash.com/photo-1571091718767-18b5b1457add?auto=format&fit=crop&w=400&q=80",
+    "nutrition": { "calories": 350, "protein": 15, "carbs": 45, "fat": 12 },
+    "substitutions": {
+      "Black beans": "Kidney beans or chickpeas",
+      "Breadcrumbs": "Oats or crushed crackers",
+      "Burger buns": "Lettuce wraps"
+    },
+    "ingredients": [
+      {
+        "name": "Canned Black Beans (drained, rinsed)",
+        "amount": 1,
+        "unit": "can (15 oz)"
+      },
+      { "name": "Breadcrumbs", "amount": 0.5, "unit": "cup" },
+      { "name": "Finely Chopped Onion", "amount": 0.25, "unit": "cup" },
+      { "name": "Garlic (minced)", "amount": 2, "unit": "cloves" },
+      { "name": "Cumin", "amount": 1, "unit": "teaspoon" },
+      { "name": "Smoked Paprika", "amount": 0.5, "unit": "teaspoon" },
+      { "name": "Egg (or flax egg for vegan)", "amount": 1, "unit": "pcs" },
+      { "name": "Salt and Pepper", "amount": "to taste", "unit": "" },
+      { "name": "Olive Oil", "amount": 2, "unit": "tablespoons" },
+      {
+        "name": "Burger Buns and Toppings (lettuce, tomato, avocado)",
+        "amount": 4,
+        "unit": "pcs"
+      }
+    ],
+    "steps": [
+      "Mash black beans in a bowl until mostly smooth but slightly chunky.",
+      "Add breadcrumbs, onion, garlic, cumin, paprika, egg, salt, and pepper. Mix well.",
+      "Form mixture into 4 patties.",
+      "Heat olive oil in a skillet over medium heat.",
+      "Cook patties for 4–5 minutes per side until golden and firm.",
+      "Toast burger buns lightly in the same pan.",
+      "Assemble burgers with your favorite toppings."
+    ],
+    "category": "Lunch",
+    "diet": "Vegetarian",
+    "time": 25
+  },
+  {
+    "id": 4,
+    "name": "Teriyaki Salmon Bowl",
+    "origin": "intercontinental",
+    "serves": 2,
+    "image": "https://images.unsplash.com/photo-1519708227418-c8fd9a32b7a2?auto=format&fit=crop&w=400&q=80",
+    "nutrition": { "calories": 540, "protein": 32, "carbs": 58, "fat": 20 },
+    "substitutions": {
+      "Salmon": "Tofu or chicken thigh",
+      "Soy sauce": "Coconut aminos",
+      "Honey": "Maple syrup"
+    },
+    "ingredients": [
+      {
+        "name": "Salmon Fillets (about 150g each)",
+        "amount": 2,
+        "unit": "pcs"
+      },
+      { "name": "Soy Sauce", "amount": 2, "unit": "tablespoons" },
+      { "name": "Honey", "amount": 1, "unit": "tablespoon" },
+      { "name": "Mirin or Rice Vinegar", "amount": 1, "unit": "tablespoon" },
+      { "name": "Garlic (minced)", "amount": 1, "unit": "clove" },
+      { "name": "Grated Ginger", "amount": 1, "unit": "teaspoon" },
+      { "name": "Cooked White or Brown Rice", "amount": 1, "unit": "cup" },
+      { "name": "Steamed Broccoli", "amount": 1, "unit": "cup" },
+      { "name": "Carrot (shredded)", "amount": 1, "unit": "pcs" },
+      {
+        "name": "Sesame Seeds and Green Onions for garnish",
+        "amount": "to taste",
+        "unit": ""
+      }
+    ],
+    "steps": [
+      "In a small bowl, mix soy sauce, honey, mirin, garlic, and ginger to make teriyaki sauce.",
+      "Pat salmon dry and place in a shallow dish. Pour half the sauce over it. Marinate for 10 minutes.",
+      "Heat a non-stick pan over medium heat. Cook salmon skin-side down for 4 minutes.",
+      "Flip and cook for another 3–4 minutes, brushing with remaining sauce.",
+      "Assemble bowls: rice, broccoli, shredded carrot, and salmon.",
+      "Garnish with sesame seeds and green onions."
+    ],
+    "category": "Dinner",
+    "diet": "None",
+    "time": 20
+  },
+  {
+    "id": 5,
+    "name": "Creamy Tomato Basil Soup",
+    "origin": "intercontinental",
+    "serves": 2,
+    "image": "https://images.unsplash.com/photo-1547592166-23ac45744acd?auto=format&fit=crop&w=400&q=80",
+    "nutrition": { "calories": 210, "protein": 5, "carbs": 24, "fat": 11 },
+    "substitutions": {
+      "Heavy cream": "Coconut milk or cashew cream",
+      "Fresh tomatoes": "Canned whole tomatoes",
+      "Butter": "Olive oil"
+    },
+    "ingredients": [
+      { "name": "Butter", "amount": 2, "unit": "tablespoons" },
+      { "name": "Onion (chopped)", "amount": 1, "unit": "medium" },
+      { "name": "Garlic (minced)", "amount": 3, "unit": "cloves" },
+      { "name": "Canned Crushed Tomatoes", "amount": 800, "unit": "g" },
+      { "name": "Vegetable Broth", "amount": 2, "unit": "cups" },
+      { "name": "Heavy Cream", "amount": 0.5, "unit": "cup" },
+      { "name": "Fresh Basil Leaves (chopped)", "amount": 0.25, "unit": "cup" },
+      { "name": "Salt and Pepper", "amount": "to taste", "unit": "" }
+    ],
+    "steps": [
+      "Melt butter in a large pot over medium heat. Add onion and cook until soft, about 5 minutes.",
+      "Add garlic and cook for 1 minute.",
+      "Pour in crushed tomatoes and vegetable broth. Bring to a simmer.",
+      "Reduce heat and cook for 10 minutes.",
+      "Use an immersion blender to puree the soup until smooth.",
+      "Stir in heavy cream and basil. Heat through for 2 minutes.",
+      "Season with salt and pepper. Serve warm with bread."
+    ],
+    "category": "Lunch",
+    "diet": "Vegetarian",
+    "time": 25
+  },
+  {
+    "id": 6,
+    "name": "Beef and Broccoli Stir-fry",
+    "origin": "intercontinental",
+    "serves": 2,
+    "image": "https://images.unsplash.com/photo-1585515325310-0e822a1c9bde?auto=format&fit=crop&w=400&q=80",
+    "nutrition": { "calories": 390, "protein": 28, "carbs": 18, "fat": 22 },
+    "substitutions": {
+      "Beef sirloin": "Chicken or tempeh",
+      "Oyster sauce": "Hoisin sauce",
+      "Soy sauce": "Tamari"
+    },
+    "ingredients": [
+      { "name": "Beef Sirloin (thinly sliced)", "amount": 300, "unit": "g" },
+      { "name": "Broccoli Florets", "amount": 2, "unit": "cups" },
+      { "name": "Soy Sauce", "amount": 2, "unit": "tablespoons" },
+      { "name": "Oyster Sauce", "amount": 1, "unit": "tablespoon" },
+      { "name": "Cornstarch", "amount": 1, "unit": "tablespoon" },
+      { "name": "Garlic (minced)", "amount": 2, "unit": "cloves" },
+      { "name": "Grated Ginger", "amount": 1, "unit": "teaspoon" },
+      { "name": "Vegetable Oil", "amount": 2, "unit": "tablespoons" },
+      { "name": "Cooked Rice for serving", "amount": "as needed", "unit": "" }
+    ],
+    "steps": [
+      "In a bowl, toss beef with 1 tablespoon soy sauce and cornstarch. Let sit for 10 minutes.",
+      "Blanch broccoli in boiling water for 1 minute, then drain.",
+      "Heat oil in a wok or large skillet over high heat.",
+      "Add beef and stir-fry for 2–3 minutes until browned. Remove beef.",
+      "Add garlic and ginger, stir for 30 seconds.",
+      "Return beef to pan, add broccoli, remaining soy sauce, and oyster sauce.",
+      "Stir-fry for 2 minutes until sauce thickens.",
+      "Serve hot over rice."
+    ],
+    "category": "Dinner",
+    "diet": "None",
+    "time": 20
+  },
+  {
+    "id": 7,
+    "name": "Chickpea and Spinach Curry",
+    "origin": "intercontinental",
+    "serves": 2,
+    "image": "https://images.unsplash.com/photo-1505253758473-96b7015fcd40?auto=format&fit=crop&w=400&q=80",
+    "nutrition": { "calories": 320, "protein": 12, "carbs": 38, "fat": 14 },
+    "substitutions": {
+      "Chickpeas": "Lentils or paneer",
+      "Coconut milk": "Greek yogurt",
+      "Spinach": "Kale or Swiss chard"
+    },
+    "ingredients": [
+      {
+        "name": "Canned Chickpeas (drained)",
+        "amount": 2,
+        "unit": "cans (15 oz each)"
+      },
+      { "name": "Fresh Spinach", "amount": 3, "unit": "cups" },
+      { "name": "Coconut Milk", "amount": 1, "unit": "can (13.5 oz)" },
+      { "name": "Onion (diced)", "amount": 1, "unit": "pcs" },
+      { "name": "Garlic (minced)", "amount": 3, "unit": "cloves" },
+      { "name": "Ginger (grated)", "amount": 1, "unit": "tablespoon" },
+      { "name": "Curry Powder", "amount": 2, "unit": "teaspoons" },
+      { "name": "Turmeric", "amount": 1, "unit": "teaspoon" },
+      { "name": "Coconut Oil", "amount": 1, "unit": "tablespoon" },
+      { "name": "Salt", "amount": "to taste", "unit": "" },
+      {
+        "name": "Cooked Basmati Rice or Naan",
+        "amount": "as needed",
+        "unit": ""
+      }
+    ],
+    "steps": [
+      "Heat coconut oil in a large pot over medium heat. Add onion and cook until soft, 5 minutes.",
+      "Add garlic, ginger, curry powder, and turmeric. Cook for 1 minute.",
+      "Pour in coconut milk and 1/2 cup water. Bring to a simmer.",
+      "Add chickpeas and cook for 10 minutes.",
+      "Stir in spinach and cook until wilted, about 2 minutes.",
+      "Season with salt. Serve with rice or naan."
+    ],
+    "category": "Dinner",
+    "diet": "Vegan",
+    "time": 25
+  },
+  {
+    "id": 8,
+    "name": "Caprese Stuffed Avocado",
+    "origin": "intercontinental",
+    "serves": 2,
+    "image": "https://images.unsplash.com/photo-1523049673857-eb18f1d7b578?auto=format&fit=crop&w=400&q=80",
+    "nutrition": { "calories": 410, "protein": 10, "carbs": 16, "fat": 36 },
+    "substitutions": {
+      "Mozzarella": "Vegan cheese or feta",
+      "Balsamic glaze": "Red wine vinegar + honey",
+      "Avocado": "Grilled portobello mushrooms"
+    },
+    "ingredients": [
+      { "name": "Ripe Avocados", "amount": 2, "unit": "pcs" },
+      { "name": "Cherry Tomatoes (halved)", "amount": 1, "unit": "cup" },
+      { "name": "Fresh Mozzarella Pearls", "amount": 0.5, "unit": "cup" },
+      { "name": "Fresh Basil Leaves (torn)", "amount": 0.25, "unit": "cup" },
+      { "name": "Balsamic Glaze", "amount": 2, "unit": "tablespoons" },
+      { "name": "Olive Oil", "amount": 2, "unit": "tablespoons" },
+      { "name": "Salt and Pepper", "amount": "to taste", "unit": "" }
+    ],
+    "steps": [
+      "Cut avocados in half and remove pits. Scoop out a little flesh to make a larger well if needed.",
+      "In a bowl, combine cherry tomatoes, mozzarella pearls, and basil.",
+      "Drizzle with olive oil, salt, and pepper. Toss gently.",
+      "Spoon the tomato-mozzarella mixture into each avocado half.",
+      "Drizzle with balsamic glaze.",
+      "Serve immediately as a light lunch or appetizer."
+    ],
+    "category": "Lunch",
+    "diet": "Vegetarian",
+    "time": 10
+  },
+  {
+    "id": 9,
+    "name": "Sheet Pan Sausage and Veggies",
+    "origin": "local",
+    "serves": 2,
+    "image": "https://images.unsplash.com/photo-1543362906-dfc1279e9afc?auto=format&fit=crop&w=400&q=80",
+    "nutrition": { "calories": 450, "protein": 18, "carbs": 22, "fat": 32 },
+    "substitutions": {
+      "Smoked sausage": "Tofu pups or chicken sausage",
+      "Sweet potato": "Regular potato",
+      "Broccoli": "Brussels sprouts"
+    },
+    "ingredients": [
+      { "name": "Smoked Sausages (sliced)", "amount": 4, "unit": "pcs" },
+      { "name": "Sweet Potato (cubed)", "amount": 1, "unit": "pcs" },
+      { "name": "Red Bell Pepper (chopped)", "amount": 1, "unit": "pcs" },
+      { "name": "Red Onion (chopped)", "amount": 1, "unit": "pcs" },
+      { "name": "Broccoli Florets", "amount": 2, "unit": "cups" },
+      { "name": "Olive Oil", "amount": 2, "unit": "tablespoons" },
+      { "name": "Paprika", "amount": 1, "unit": "teaspoon" },
+      { "name": "Garlic Powder", "amount": 0.5, "unit": "teaspoon" },
+      { "name": "Salt and Pepper", "amount": "to taste", "unit": "" }
+    ],
+    "steps": [
+      "Preheat oven to 220°C (425°F). Line a baking sheet with parchment paper.",
+      "In a large bowl, combine sausage, sweet potato, bell pepper, onion, and broccoli.",
+      "Drizzle with olive oil, then add paprika, garlic powder, salt, and pepper. Toss well.",
+      "Spread everything in a single layer on the baking sheet.",
+      "Roast for 20–25 minutes, flipping halfway, until vegetables are tender and sausage is browned.",
+      "Serve warm."
+    ],
+    "category": "Dinner",
+    "diet": "None",
+    "time": 30
+  },
+  {
+    "id": 10,
+    "name": "Peanut Butter Banana Smoothie Bowl",
+    "origin": "local",
+    "serves": 2,
+    "image": "https://images.unsplash.com/photo-1511690743698-d9d85f2fbf38?auto=format&fit=crop&w=400&q=80",
+    "nutrition": { "calories": 380, "protein": 14, "carbs": 52, "fat": 16 },
+    "substitutions": {
+      "Peanut butter": "Almond or sunflower seed butter",
+      "Banana": "Frozen mango",
+      "Greek yogurt": "Coconut yogurt"
+    },
+    "ingredients": [
+      { "name": "Frozen Bananas", "amount": 2, "unit": "pcs" },
+      { "name": "Peanut Butter", "amount": 2, "unit": "tablespoons" },
+      { "name": "Greek Yogurt", "amount": 0.5, "unit": "cup" },
+      { "name": "Milk (dairy or plant-based)", "amount": 0.25, "unit": "cup" },
+      {
+        "name": "Toppings: granola, chia seeds, sliced strawberries, coconut flakes",
+        "amount": "as desired",
+        "unit": ""
+      }
+    ],
+    "steps": [
+      "Add frozen bananas, peanut butter, Greek yogurt, and milk to a blender.",
+      "Blend until smooth and thick (add more milk if too thick).",
+      "Pour into a bowl.",
+      "Arrange toppings of your choice on top.",
+      "Serve immediately with a spoon."
+    ],
+    "category": "Breakfast",
+    "diet": "Vegetarian",
+    "time": 5
+  },
+  {
+    "id": 11,
+    "name": "Spicy Miso Ramen",
+    "origin": "intercontinental",
+    "serves": 2,
+    "image": "https://images.unsplash.com/photo-1569718212165-3a8278d5f624?auto=format&fit=crop&w=400&q=80",
+    "nutrition": { "calories": 520, "protein": 22, "carbs": 68, "fat": 18 },
+    "substitutions": {
+      "Pork belly": "Tofu or chicken thigh",
+      "Miso paste": "Soy sauce + tahini",
+      "Ramen noodles": "Soba or udon"
+    },
+    "ingredients": [
+      { "name": "Fresh Ramen Noodles", "amount": 200, "unit": "g" },
+      { "name": "Chicken or Vegetable Broth", "amount": 4, "unit": "cups" },
+      {
+        "name": "Miso Paste (red or white)",
+        "amount": 2,
+        "unit": "tablespoons"
+      },
+      { "name": "Chili Oil", "amount": 1, "unit": "tablespoon" },
+      { "name": "Garlic (minced)", "amount": 2, "unit": "cloves" },
+      { "name": "Grated Ginger", "amount": 1, "unit": "teaspoon" },
+      {
+        "name": "Pork Belly or Tofu (sliced thin)",
+        "amount": 100,
+        "unit": "g"
+      },
+      { "name": "Soft-Boiled Egg", "amount": 1, "unit": "pcs" },
+      { "name": "Green Onion (sliced)", "amount": 1, "unit": "pcs" },
+      { "name": "Nori (seaweed sheet)", "amount": 1, "unit": "pcs" }
+    ],
+    "steps": [
+      "Cook ramen noodles according to package instructions. Drain and set aside.",
+      "In a pot, heat chili oil over medium heat. Add garlic and ginger, cook for 30 seconds.",
+      "Add broth and bring to a simmer. Whisk in miso paste until dissolved.",
+      "In a separate pan, sear pork belly (or tofu) until crispy, about 3 minutes per side.",
+      "Divide noodles into two bowls. Pour hot broth over them.",
+      "Top with sliced pork, soft-boiled egg, green onion, and nori.",
+      "Serve immediately with extra chili oil on the side."
+    ],
+    "category": "Dinner",
+    "diet": "None",
+    "time": 25
+  },
+  {
+    "id": 12,
+    "name": "Zucchini & Feta Fritters",
+    "origin": "intercontinental",
+    "serves": 2,
+    "image": "https://images.unsplash.com/photo-1607532941433-304659e8198a?auto=format&fit=crop&w=400&q=80",
+    "nutrition": { "calories": 210, "protein": 9, "carbs": 14, "fat": 13 },
+    "substitutions": {
+      "Zucchini": "Yellow squash or grated carrot",
+      "Feta": "Goat cheese or vegan feta",
+      "All-purpose flour": "Almond flour or chickpea flour"
+    },
+    "ingredients": [
+      { "name": "Zucchinis (grated)", "amount": 2, "unit": "medium" },
+      { "name": "Crumbled Feta Cheese", "amount": 0.5, "unit": "cup" },
+      { "name": "All-Purpose Flour", "amount": 0.25, "unit": "cup" },
+      { "name": "Green Onions (finely chopped)", "amount": 2, "unit": "pcs" },
+      { "name": "Eggs (lightly beaten)", "amount": 2, "unit": "pcs" },
+      { "name": "Fresh Dill (chopped)", "amount": 2, "unit": "tablespoons" },
+      { "name": "Salt and Pepper", "amount": "to taste", "unit": "" },
+      { "name": "Olive Oil for frying", "amount": 3, "unit": "tablespoons" },
+      {
+        "name": "Greek Yogurt for serving (optional)",
+        "amount": "as desired",
+        "unit": ""
+      }
+    ],
+    "steps": [
+      "Place grated zucchini in a clean towel and squeeze out as much water as possible.",
+      "In a bowl, combine squeezed zucchini, feta, flour, green onions, eggs, dill, salt, and pepper. Mix well.",
+      "Heat olive oil in a large skillet over medium heat.",
+      "Scoop 2 tablespoons of mixture per fritter into the pan, flattening slightly.",
+      "Cook for 2–3 minutes per side until golden brown and crisp.",
+      "Transfer to a paper towel-lined plate. Repeat with remaining mixture.",
+      "Serve warm with a dollop of Greek yogurt."
+    ],
+    "category": "Appetizer",
+    "diet": "Vegetarian",
+    "time": 20
+  },
+  {
+    "id": 13,
+    "name": "Moroccan Chickpea Tagine",
+    "origin": "intercontinental",
+    "serves": 2,
+    "image": "https://images.unsplash.com/photo-1589302168068-964664d93fe0?auto=format&fit=crop&w=400&q=80",
+    "nutrition": { "calories": 340, "protein": 13, "carbs": 48, "fat": 12 },
+    "substitutions": {
+      "Chickpeas": "Lentils or chicken",
+      "Dried apricots": "Raisins or dates",
+      "Couscous": "Quinoa or rice"
+    },
+    "ingredients": [
+      {
+        "name": "Canned Chickpeas (drained, rinsed)",
+        "amount": 2,
+        "unit": "cans (15 oz each)"
+      },
+      { "name": "Onion (diced)", "amount": 1, "unit": "large" },
+      { "name": "Garlic (minced)", "amount": 3, "unit": "cloves" },
+      { "name": "Carrots (sliced)", "amount": 2, "unit": "pcs" },
+      { "name": "Ground Cumin", "amount": 1, "unit": "teaspoon" },
+      { "name": "Ground Coriander", "amount": 1, "unit": "teaspoon" },
+      { "name": "Cinnamon", "amount": 0.5, "unit": "teaspoon" },
+      { "name": "Turmeric", "amount": 0.5, "unit": "teaspoon" },
+      { "name": "Canned Diced Tomatoes", "amount": 1, "unit": "can (14 oz)" },
+      { "name": "Vegetable Broth", "amount": 1, "unit": "cup" },
+      { "name": "Dried Apricots (chopped)", "amount": 0.5, "unit": "cup" },
+      { "name": "Olive Oil", "amount": 2, "unit": "tablespoons" },
+      { "name": "Salt and Pepper", "amount": "to taste", "unit": "" },
+      {
+        "name": "Cooked Couscous for serving",
+        "amount": "as needed",
+        "unit": ""
+      },
+      {
+        "name": "Fresh Cilantro for garnish",
+        "amount": "as desired",
+        "unit": ""
+      }
+    ],
+    "steps": [
+      "Heat olive oil in a large pot or tagine over medium heat. Add onion and cook until soft, 5 minutes.",
+      "Add garlic, carrots, cumin, coriander, cinnamon, and turmeric. Cook for 2 minutes.",
+      "Add diced tomatoes, vegetable broth, chickpeas, and apricots. Stir well.",
+      "Bring to a simmer, then reduce heat to low. Cover and cook for 15 minutes.",
+      "Season with salt and pepper.",
+      "Serve over couscous, garnished with fresh cilantro."
+    ],
+    "category": "Dinner",
+    "diet": "Vegan",
+    "time": 30
+  },
+  {
+    "id": 14,
+    "name": "Garlic Butter Steak Bites",
+    "origin": "intercontinental",
+    "serves": 2,
+    "image": "https://images.unsplash.com/photo-1600891964092-4316c288032e?auto=format&fit=crop&w=400&q=80",
+    "nutrition": { "calories": 470, "protein": 34, "carbs": 6, "fat": 33 },
+    "substitutions": {
+      "Sirloin steak": "Chicken breast or portobello",
+      "Butter": "Ghee or vegan butter",
+      "Fresh parsley": "Dried oregano"
+    },
+    "ingredients": [
+      {
+        "name": "Sirloin Steak (cut into 1-inch cubes)",
+        "amount": 500,
+        "unit": "g"
+      },
+      { "name": "Butter", "amount": 3, "unit": "tablespoons" },
+      { "name": "Garlic (minced)", "amount": 4, "unit": "cloves" },
+      { "name": "Fresh Thyme (chopped)", "amount": 1, "unit": "teaspoon" },
+      { "name": "Fresh Rosemary (chopped)", "amount": 1, "unit": "teaspoon" },
+      { "name": "Salt and Black Pepper", "amount": "to taste", "unit": "" },
+      { "name": "Olive Oil", "amount": 2, "unit": "tablespoons" },
+      {
+        "name": "Fresh Parsley for garnish",
+        "amount": "as desired",
+        "unit": ""
+      }
+    ],
+    "steps": [
+      "Pat steak bites dry and season generously with salt and pepper.",
+      "Heat olive oil in a large skillet over high heat.",
+      "Add steak bites in a single layer. Sear for 2 minutes without moving, then flip and sear another 2 minutes.",
+      "Remove steak from pan and set aside.",
+      "Reduce heat to medium. Add butter, garlic, thyme, and rosemary to the pan. Cook for 30 seconds.",
+      "Return steak to pan and toss to coat in garlic butter. Cook for 1 more minute.",
+      "Garnish with parsley and serve immediately."
+    ],
+    "category": "Dinner",
+    "diet": "Keto",
+    "time": 15
+  },
+  {
+    "id": 15,
+    "name": "Mango Coconut Chia Pudding",
+    "origin": "local",
+    "serves": 2,
+    "image": "https://images.unsplash.com/photo-1546039907-7fa05f864c02?auto=format&fit=crop&w=400&q=80",
+    "nutrition": { "calories": 290, "protein": 6, "carbs": 34, "fat": 16 },
+    "substitutions": {
+      "Coconut milk": "Almond milk",
+      "Mango": "Peach or papaya",
+      "Chia seeds": "Flax seeds (adjust liquid)"
+    },
+    "ingredients": [
+      { "name": "Chia Seeds", "amount": 0.25, "unit": "cup" },
+      { "name": "Coconut Milk", "amount": 1, "unit": "cup" },
+      { "name": "Maple Syrup or Honey", "amount": 1, "unit": "tablespoon" },
+      { "name": "Vanilla Extract", "amount": 0.5, "unit": "teaspoon" },
+      { "name": "Ripe Mango (diced)", "amount": 1, "unit": "pcs" },
+      {
+        "name": "Shredded Coconut (toasted)",
+        "amount": 2,
+        "unit": "tablespoons"
+      },
+      { "name": "Fresh Mint for garnish", "amount": "as desired", "unit": "" }
+    ],
+    "steps": [
+      "In a bowl or jar, whisk together chia seeds, coconut milk, maple syrup, and vanilla.",
+      "Let sit for 10 minutes, then whisk again to break up clumps.",
+      "Cover and refrigerate for at least 2 hours (or overnight) until thick and pudding-like.",
+      "Layer the chia pudding and diced mango in serving glasses.",
+      "Top with toasted coconut and fresh mint. Serve chilled."
+    ],
+    "category": "Breakfast",
+    "diet": "Vegan",
+    "time": 130
+  },
+  {
+    "id": 16,
+    "name": "Loaded Sweet Potato Nachos",
+    "origin": "intercontinental",
+    "serves": 2,
+    "image": "https://images.unsplash.com/photo-1615937657715-bc7b4b7962c1?auto=format&fit=crop&w=400&q=80",
+    "nutrition": { "calories": 380, "protein": 12, "carbs": 46, "fat": 18 },
+    "substitutions": {
+      "Sweet potato": "Plantain chips",
+      "Black beans": "Ground turkey",
+      "Avocado": "Guacamole"
+    },
+    "ingredients": [
+      {
+        "name": "Large Sweet Potatoes (sliced into 1/4-inch rounds)",
+        "amount": 2,
+        "unit": "pcs"
+      },
+      { "name": "Olive Oil", "amount": 2, "unit": "tablespoons" },
+      { "name": "Chili Powder", "amount": 1, "unit": "teaspoon" },
+      { "name": "Smoked Paprika", "amount": 0.5, "unit": "teaspoon" },
+      { "name": "Salt", "amount": "to taste", "unit": "" },
+      {
+        "name": "Canned Black Beans (rinsed, drained)",
+        "amount": 1,
+        "unit": "can (15 oz)"
+      },
+      {
+        "name": "Corn Kernels (fresh or frozen)",
+        "amount": 0.5,
+        "unit": "cup"
+      },
+      {
+        "name": "Shredded Cheddar or Vegan Cheese",
+        "amount": 0.5,
+        "unit": "cup"
+      },
+      { "name": "Avocado (diced)", "amount": 1, "unit": "pcs" },
+      { "name": "Sour Cream or Cashew Cream", "amount": 0.25, "unit": "cup" },
+      {
+        "name": "Fresh Cilantro (chopped)",
+        "amount": 2,
+        "unit": "tablespoons"
+      },
+      { "name": "Lime (cut into wedges)", "amount": 1, "unit": "pcs" }
+    ],
+    "steps": [
+      "Preheat oven to 220°C (425°F). Line a baking sheet with parchment paper.",
+      "Toss sweet potato rounds with olive oil, chili powder, paprika, and salt.",
+      "Arrange in a single layer on the baking sheet. Bake for 15 minutes, flip, and bake another 10–15 minutes until crispy.",
+      "Remove from oven. Sprinkle black beans, corn, and cheese over the sweet potatoes.",
+      "Return to oven for 2–3 minutes until cheese melts.",
+      "Top with avocado, sour cream, and cilantro.",
+      "Serve immediately with lime wedges."
+    ],
+    "category": "Appetizer",
+    "diet": "Vegetarian",
+    "time": 35
+  },
+  {
+    "id": 17,
+    "name": "Thai Green Curry with Tofu",
+    "origin": "intercontinental",
+    "serves": 2,
+    "image": "https://images.unsplash.com/photo-1559314809-0d155014e29e?auto=format&fit=crop&w=400&q=80",
+    "nutrition": { "calories": 410, "protein": 15, "carbs": 28, "fat": 28 },
+    "substitutions": {
+      "Tofu": "Chicken or shrimp",
+      "Thai green curry paste": "Red curry paste",
+      "Eggplant": "Zucchini or bell peppers"
+    },
+    "ingredients": [
+      { "name": "Firm Tofu (pressed, cubed)", "amount": 300, "unit": "g" },
+      { "name": "Green Curry Paste", "amount": 2, "unit": "tablespoons" },
+      { "name": "Coconut Milk", "amount": 1, "unit": "can (13.5 oz)" },
+      { "name": "Vegetable Broth", "amount": 1, "unit": "cup" },
+      { "name": "Small Eggplant (cubed)", "amount": 1, "unit": "pcs" },
+      { "name": "Red Bell Pepper (sliced)", "amount": 1, "unit": "pcs" },
+      { "name": "Bamboo Shoots (optional)", "amount": 1, "unit": "cup" },
+      { "name": "Soy Sauce or Fish Sauce", "amount": 1, "unit": "tablespoon" },
+      {
+        "name": "Coconut Sugar or Brown Sugar",
+        "amount": 1,
+        "unit": "teaspoon"
+      },
+      {
+        "name": "Fresh Thai Basil for garnish",
+        "amount": "as desired",
+        "unit": ""
+      },
+      {
+        "name": "Cooked Jasmine Rice for serving",
+        "amount": "as needed",
+        "unit": ""
+      }
+    ],
+    "steps": [
+      "Heat a large pot over medium heat. Add 2 tablespoons of the coconut cream from the top of the can.",
+      "Stir in curry paste and cook for 1–2 minutes until fragrant.",
+      "Add remaining coconut milk, vegetable broth, soy sauce, and sugar. Bring to a simmer.",
+      "Add tofu, eggplant, bell pepper, and bamboo shoots. Simmer for 10 minutes until vegetables are tender.",
+      "Adjust seasoning to taste.",
+      "Garnish with Thai basil and serve with jasmine rice."
+    ],
+    "category": "Dinner",
+    "diet": "Vegan",
+    "time": 25
+  },
+  {
+    "id": 18,
+    "name": "Mediterranean Quinoa Salad",
+    "origin": "intercontinental",
+    "serves": 2,
+    "image": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=400&q=80",
+    "nutrition": { "calories": 310, "protein": 10, "carbs": 38, "fat": 14 },
+    "substitutions": {
+      "Quinoa": "Couscous or farro",
+      "Feta": "Vegan feta or olives",
+      "Kalamata olives": "Green olives"
+    },
+    "ingredients": [
+      { "name": "Quinoa (rinsed)", "amount": 1, "unit": "cup" },
+      { "name": "Water", "amount": 2, "unit": "cups" },
+      { "name": "Cherry Tomatoes (halved)", "amount": 1, "unit": "cup" },
+      { "name": "Cucumber (diced)", "amount": 1, "unit": "pcs" },
+      { "name": "Red Onion (finely chopped)", "amount": 0.5, "unit": "pcs" },
+      {
+        "name": "Kalamata Olives (pitted, halved)",
+        "amount": 0.5,
+        "unit": "cup"
+      },
+      { "name": "Crumbled Feta Cheese", "amount": 0.5, "unit": "cup" },
+      { "name": "Fresh Parsley (chopped)", "amount": 0.25, "unit": "cup" },
+      { "name": "Lemon Juice", "amount": 1, "unit": "pcs" },
+      { "name": "Extra Virgin Olive Oil", "amount": 3, "unit": "tablespoons" },
+      { "name": "Dried Oregano", "amount": 1, "unit": "teaspoon" },
+      { "name": "Salt and Pepper", "amount": "to taste", "unit": "" }
+    ],
+    "steps": [
+      "In a pot, bring quinoa and water to a boil. Reduce heat, cover, and simmer for 15 minutes until water is absorbed.",
+      "Fluff quinoa with a fork and let it cool completely.",
+      "In a large bowl, combine cooled quinoa, tomatoes, cucumber, red onion, olives, feta, and parsley.",
+      "In a small bowl, whisk lemon juice, olive oil, oregano, salt, and pepper.",
+      "Pour dressing over salad and toss well.",
+      "Chill for 15 minutes or serve at room temperature."
+    ],
+    "category": "Lunch",
+    "diet": "Vegetarian",
+    "time": 25
+  },
+  {
+    "id": 19,
+    "name": "American Crispy Buffalo Cauliflower Wings",
+    "origin": "intercontinental",
+    "serves": 2,
+    "image": "https://images.unsplash.com/photo-1606913084603-3e7702b01627?auto=format&fit=crop&w=400&q=80",
+    "nutrition": { "calories": 190, "protein": 5, "carbs": 20, "fat": 10 },
+    "substitutions": {
+      "Cauliflower": "Broccoli or tofu",
+      "Buffalo sauce": "BBQ sauce",
+      "All-purpose flour": "Gluten-free flour"
+    },
+    "ingredients": [
+      {
+        "name": "Cauliflower (cut into bite-sized florets)",
+        "amount": 1,
+        "unit": "medium head"
+      },
+      { "name": "All-Purpose Flour", "amount": 0.75, "unit": "cup" },
+      { "name": "Water", "amount": 0.75, "unit": "cup" },
+      { "name": "Garlic Powder", "amount": 1, "unit": "teaspoon" },
+      { "name": "Smoked Paprika", "amount": 1, "unit": "teaspoon" },
+      { "name": "Salt", "amount": 0.5, "unit": "teaspoon" },
+      { "name": "Buffalo Sauce (like Frank's)", "amount": 0.5, "unit": "cup" },
+      {
+        "name": "Melted Butter or Vegan Butter",
+        "amount": 2,
+        "unit": "tablespoons"
+      },
+      {
+        "name": "Ranch or Blue Cheese Dressing for dipping",
+        "amount": "as desired",
+        "unit": ""
+      }
+    ],
+    "steps": [
+      "Preheat oven to 220°C (425°F). Line a baking sheet with parchment paper.",
+      "In a bowl, whisk flour, water, garlic powder, paprika, and salt to make a batter.",
+      "Dip each cauliflower floret into batter, letting excess drip off, and place on baking sheet.",
+      "Bake for 15 minutes until batter sets and starts to crisp.",
+      "In a separate bowl, mix buffalo sauce and melted butter.",
+      "Remove cauliflower from oven. Brush or toss with buffalo sauce mixture.",
+      "Return to oven and bake for another 10–15 minutes until crispy.",
+      "Serve hot with ranch dressing."
+    ],
+    "category": "Appetizer",
+    "diet": "Vegetarian",
+    "time": 35
+  },
+  {
+    "id": 20,
+    "name": "Lemon Ricotta Pancakes",
+    "origin": "intercontinental",
+    "serves": 2,
+    "image": "https://images.unsplash.com/photo-1528207776546-365bb710ee93?auto=format&fit=crop&w=400&q=80",
+    "nutrition": { "calories": 380, "protein": 14, "carbs": 46, "fat": 16 },
+    "substitutions": {
+      "Ricotta": "Cottage cheese (blended)",
+      "All-purpose flour": "Whole wheat or oat flour",
+      "Buttermilk": "Milk + 1 tsp vinegar"
+    },
+    "ingredients": [
+      { "name": "All-Purpose Flour", "amount": 1, "unit": "cup" },
+      { "name": "Sugar", "amount": 2, "unit": "tablespoons" },
+      { "name": "Baking Powder", "amount": 1, "unit": "teaspoon" },
+      { "name": "Baking Soda", "amount": 0.5, "unit": "teaspoon" },
+      { "name": "Salt", "amount": 0.25, "unit": "teaspoon" },
+      { "name": "Buttermilk", "amount": 0.75, "unit": "cup" },
+      { "name": "Ricotta Cheese", "amount": 0.5, "unit": "cup" },
+      { "name": "Egg", "amount": 1, "unit": "pcs" },
+      { "name": "Lemon Zest", "amount": 1, "unit": "pcs" },
+      { "name": "Lemon Juice", "amount": 1, "unit": "tablespoon" },
+      {
+        "name": "Butter or Oil for griddle",
+        "amount": "as needed",
+        "unit": ""
+      },
+      {
+        "name": "Maple Syrup and Fresh Berries for serving",
+        "amount": "as desired",
+        "unit": ""
+      }
+    ],
+    "steps": [
+      "In a bowl, whisk flour, sugar, baking powder, baking soda, and salt.",
+      "In another bowl, whisk buttermilk, ricotta, egg, lemon zest, and lemon juice until smooth.",
+      "Pour wet ingredients into dry and stir until just combined (batter will be thick).",
+      "Heat a griddle or non-stick pan over medium heat. Add butter to coat.",
+      "Pour 1/4 cup batter per pancake. Cook until bubbles form on surface, about 2 minutes.",
+      "Flip and cook another 1–2 minutes until golden.",
+      "Serve warm with maple syrup and fresh berries."
+    ],
+    "category": "Breakfast",
+    "diet": "Vegetarian",
+    "time": 20
+  },
+  {
+    "id": 21,
+    "name": "Jollof Rice (Nigerian)",
+    "origin": "local",
+    "serves": 2,
+    "image": "https://images.unsplash.com/photo-1567336273898-ebbf9eb3c3bf?auto=format&fit=crop&w=400&q=80",
+    "nutrition": { "calories": 380, "protein": 9, "carbs": 58, "fat": 13 },
+    "substitutions": {
+      "Roma tomatoes": "Canned tomato puree",
+      "Scotch bonnet": "Bell pepper + cayenne",
+      "Long-grain rice": "Basmati or jasmine"
+    },
+    "ingredients": [
+      { "name": "Long-Grain Parboiled Rice", "amount": 2, "unit": "cups" },
+      { "name": "Roma Tomatoes (blended)", "amount": 4, "unit": "large" },
+      { "name": "Red Bell Pepper (blended)", "amount": 1, "unit": "pcs" },
+      { "name": "Scotch Bonnet Pepper (optional)", "amount": 1, "unit": "pcs" },
+      { "name": "Onion (diced)", "amount": 1, "unit": "pcs" },
+      { "name": "Tomato Paste", "amount": 3, "unit": "tablespoons" },
+      { "name": "Vegetable Oil", "amount": 0.25, "unit": "cup" },
+      { "name": "Thyme", "amount": 1, "unit": "teaspoon" },
+      { "name": "Curry Powder", "amount": 1, "unit": "teaspoon" },
+      { "name": "Bay Leaves", "amount": 2, "unit": "pcs" },
+      { "name": "Chicken or Vegetable Broth", "amount": 2, "unit": "cups" },
+      { "name": "Salt", "amount": "to taste", "unit": "" },
+      { "name": "White Pepper", "amount": 1, "unit": "teaspoon" }
+    ],
+    "steps": [
+      "Blend tomatoes, red bell pepper, and scotch bonnet until smooth.",
+      "Heat oil in a large pot. Sauté onion until soft, about 3 minutes.",
+      "Add tomato paste and fry for 2 minutes.",
+      "Pour in blended tomato mixture. Cook until reduced and thick, about 10 minutes.",
+      "Add thyme, curry powder, bay leaves, salt, and pepper. Stir.",
+      "Add broth and bring to a boil.",
+      "Add rinsed rice, reduce heat to low, cover, and cook for 20–25 minutes.",
+      "Do not stir; let steam finish cooking. Fluff with fork before serving."
+    ],
+    "category": "Dinner",
+    "diet": "None",
+    "time": 45
+  },
+  {
+    "id": 22,
+    "name": "Egusi Soup (Nigerian Melon Seed Soup)",
+    "origin": "local",
+    "serves": 2,
+    "image": "https://images.unsplash.com/photo-1601050690597-df0568f70950?auto=format&fit=crop&w=400&q=80",
+    "nutrition": { "calories": 520, "protein": 22, "carbs": 15, "fat": 42 },
+    "substitutions": {
+      "Egusi seeds": "Pumpkin seeds (ground)",
+      "Palm oil": "Red palm oil or vegetable oil",
+      "Assorted meat": "Tofu or mushrooms"
+    },
+    "ingredients": [
+      { "name": "Egusi Seeds (ground)", "amount": 1, "unit": "cup" },
+      {
+        "name": "Assorted Meat (beef, goat, or chicken)",
+        "amount": 500,
+        "unit": "g"
+      },
+      {
+        "name": "Spinach or Bitter Leaf (washed, chopped)",
+        "amount": 2,
+        "unit": "cups"
+      },
+      { "name": "Onion (diced)", "amount": 1, "unit": "pcs" },
+      { "name": "Palm Oil", "amount": 2, "unit": "tablespoons" },
+      { "name": "Ground Crayfish", "amount": 2, "unit": "tablespoons" },
+      { "name": "Stock Cubes", "amount": 2, "unit": "pcs" },
+      { "name": "Scotch Bonnet (blended)", "amount": 1, "unit": "pcs" },
+      { "name": "Salt", "amount": "to taste", "unit": "" },
+      { "name": "Water or Meat Stock", "amount": 3, "unit": "cups" }
+    ],
+    "steps": [
+      "Season meat with salt, stock cubes, and onion. Boil until tender (about 30 minutes). Remove meat and reserve stock.",
+      "Heat palm oil in a pot until melted. Add ground egusi and fry for 5 minutes, stirring constantly.",
+      "Add blended scotch bonnet, crayfish, and diced onion. Cook for 2 minutes.",
+      "Gradually add meat stock and water while stirring to form a thick paste.",
+      "Add cooked meat and simmer for 10 minutes.",
+      "Stir in chopped spinach (or bitter leaf). Cook for 2 more minutes.",
+      "Adjust seasoning. Serve with fufu, pounded yam, or eba."
+    ],
+    "category": "Dinner",
+    "diet": "None",
+    "time": 55
+  },
+  {
+    "id": 23,
+    "name": "Pounded Yam & Egusi Soup",
+    "origin": "local",
+    "serves": 2,
+    "image": "https://images.unsplash.com/photo-1601050690581-8c3c9b7f4b5e?auto=format&fit=crop&w=400&q=80",
+    "nutrition": { "calories": 610, "protein": 18, "carbs": 58, "fat": 34 },
+    "substitutions": {
+      "Yam flour": "Instant pounded yam mix",
+      "Palm oil": "Vegetable oil + annatto",
+      "Meat": "Smoked fish or mushrooms"
+    },
+    "ingredients": [
+      { "name": "Yam Flour", "amount": 2, "unit": "cups" },
+      { "name": "Water", "amount": 3, "unit": "cups" },
+      {
+        "name": "Egusi Soup (from recipe ID 22)",
+        "amount": 1,
+        "unit": "batch"
+      },
+      {
+        "name": "Extra Meat or Fish for serving",
+        "amount": "as desired",
+        "unit": ""
+      }
+    ],
+    "steps": [
+      "First prepare Egusi Soup as per recipe ID 22.",
+      "For pounded yam: bring water to a boil in a pot.",
+      "Gradually add yam flour while stirring continuously with a wooden spatula.",
+      "Reduce heat and keep stirring until smooth, elastic dough forms (about 5–7 minutes).",
+      "Add a little more water if too stiff.",
+      "Mold into a round ball and serve alongside Egusi Soup."
+    ],
+    "category": "Dinner",
+    "diet": "None",
+    "time": 60
+  },
+  {
+    "id": 24,
+    "name": "Nigerian Beef Suya (Spicy Grilled Skewers)",
+    "origin": "local",
+    "serves": 2,
+    "image": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=400&q=80",
+    "nutrition": { "calories": 310, "protein": 28, "carbs": 6, "fat": 19 },
+    "substitutions": {
+      "Beef": "Chicken or tofu",
+      "Suya spice": "Mix of ground peanuts, cayenne, ginger, garlic powder",
+      "Peanut powder": "Almond flour"
+    },
+    "ingredients": [
+      { "name": "Beef Sirloin (thinly sliced)", "amount": 500, "unit": "g" },
+      { "name": "Suya Spice Mix", "amount": 3, "unit": "tablespoons" },
+      {
+        "name": "Ground Peanut Powder (optional)",
+        "amount": 2,
+        "unit": "tablespoons"
+      },
+      { "name": "Vegetable Oil", "amount": 1, "unit": "tablespoon" },
+      { "name": "Onion (sliced, for garnish)", "amount": 1, "unit": "pcs" },
+      {
+        "name": "Fresh Tomatoes and Cucumber (for serving)",
+        "amount": "as desired",
+        "unit": ""
+      }
+    ],
+    "steps": [
+      "Coat beef slices with suya spice, peanut powder, and oil. Massage well.",
+      "Thread onto skewers and let marinate for 20 minutes (or overnight).",
+      "Preheat grill or grill pan over medium-high heat.",
+      "Grill skewers for 3–4 minutes per side until charred and cooked through.",
+      "Serve hot with sliced onion, tomato, and cucumber."
+    ],
+    "category": "Dinner",
+    "diet": "None",
+    "time": 30
+  },
+  {
+    "id": 25,
+    "name": "Moi Moi (Nigerian Steamed Bean Pudding)",
+    "origin": "local",
+    "serves": 2,
+    "image": "https://images.unsplash.com/photo-1601050690610-5c7b4b3c3b1d?auto=format&fit=crop&w=400&q=80",
+    "nutrition": { "calories": 220, "protein": 12, "carbs": 28, "fat": 8 },
+    "substitutions": {
+      "Black-eyed peas": "Lentils",
+      "Crayfish": "Ground shrimp or omit",
+      "Palm oil": "Vegetable oil"
+    },
+    "ingredients": [
+      {
+        "name": "Black-Eyed Peas (soaked overnight, skins removed)",
+        "amount": 2,
+        "unit": "cups"
+      },
+      { "name": "Onion (chopped)", "amount": 1, "unit": "pcs" },
+      { "name": "Red Bell Pepper", "amount": 1, "unit": "pcs" },
+      { "name": "Scotch Bonnet Pepper", "amount": 1, "unit": "pcs" },
+      { "name": "Ground Crayfish", "amount": 0.25, "unit": "cup" },
+      { "name": "Vegetable Oil", "amount": 0.5, "unit": "cup" },
+      { "name": "Stock Cubes", "amount": 2, "unit": "pcs" },
+      { "name": "Salt", "amount": "to taste", "unit": "" },
+      {
+        "name": "Boiled Eggs (optional, sliced)",
+        "amount": "as desired",
+        "unit": ""
+      },
+      {
+        "name": "Sliced Sardines or Corned Beef (optional)",
+        "amount": "as desired",
+        "unit": ""
+      },
+      {
+        "name": "Banana Leaves or Foil Cups",
+        "amount": "as needed",
+        "unit": ""
+      }
+    ],
+    "steps": [
+      "Blend soaked peas, onion, bell pepper, and scotch bonnet with just enough water to get a smooth, thick paste.",
+      "Transfer to a bowl. Add crayfish, oil, stock cubes, and salt. Beat vigorously for 5 minutes.",
+      "Add boiled egg slices and sardines if using. Mix gently.",
+      "Grease ramekins or line foil cups with banana leaves. Pour mixture into each cup.",
+      "Place cups in a large pot with a little water at the bottom (steamer).",
+      "Cover and steam for 45 minutes to 1 hour (until a toothpick comes out clean).",
+      "Allow to cool slightly before unmolding. Serve with pap, custard, or bread."
+    ],
+    "category": "Lunch",
+    "diet": "None",
+    "time": 70
+  },
+  {
+    "id": 26,
+    "name": "Nigerian Fried Rice",
+    "origin": "local",
+    "serves": 2,
+    "image": "https://images.unsplash.com/photo-1601050690621-1c2c5c6a6b1f?auto=format&fit=crop&w=400&q=80",
+    "nutrition": { "calories": 420, "protein": 12, "carbs": 62, "fat": 14 },
+    "substitutions": {
+      "Long-grain rice": "Basmati",
+      "Liver": "Shrimp or tofu",
+      "Mixed vegetables": "Frozen mixed veg"
+    },
+    "ingredients": [
+      {
+        "name": "Cooked Long-Grain Rice (cooled)",
+        "amount": 3,
+        "unit": "cups"
+      },
+      {
+        "name": "Mixed Vegetables (carrots, peas, sweet corn)",
+        "amount": 1,
+        "unit": "cup"
+      },
+      { "name": "Green Beans (chopped)", "amount": 0.5, "unit": "cup" },
+      { "name": "Onion (diced)", "amount": 1, "unit": "pcs" },
+      {
+        "name": "Cooked Liver (diced, optional)",
+        "amount": 2,
+        "unit": "tablespoons"
+      },
+      { "name": "Vegetable Oil", "amount": 2, "unit": "tablespoons" },
+      { "name": "Thyme", "amount": 1, "unit": "teaspoon" },
+      { "name": "Curry Powder", "amount": 1, "unit": "teaspoon" },
+      { "name": "Stock Cubes", "amount": 2, "unit": "pcs" },
+      { "name": "Salt", "amount": "to taste", "unit": "" },
+      { "name": "Chicken or Vegetable Broth", "amount": 0.25, "unit": "cup" }
+    ],
+    "steps": [
+      "Heat oil in a large pan. Sauté onion until translucent.",
+      "Add mixed vegetables and green beans. Stir-fry for 2 minutes.",
+      "Add liver (if using), thyme, curry powder, stock cubes, and salt. Cook for 1 minute.",
+      "Pour in broth and bring to a simmer.",
+      "Add cooked rice. Stir-fry on high heat for 5–7 minutes until well combined and heated through.",
+      "Adjust seasoning. Serve with fried chicken or plantains."
+    ],
+    "category": "Dinner",
+    "diet": "None",
+    "time": 25
+  },
+  {
+    "id": 27,
+    "name": "Akara (Nigerian Bean Cakes)",
+    "origin": "local",
+    "serves": 2,
+    "image": "https://images.unsplash.com/photo-1601050690601-5c4c7b2b1e3a?auto=format&fit=crop&w=400&q=80",
+    "nutrition": { "calories": 180, "protein": 7, "carbs": 15, "fat": 10 },
+    "substitutions": {
+      "Black-eyed peas": "Lentils",
+      "Onion": "Spring onion",
+      "Oil for frying": "Coconut oil"
+    },
+    "ingredients": [
+      {
+        "name": "Black-Eyed Peas (soaked overnight, skins removed)",
+        "amount": 2,
+        "unit": "cups"
+      },
+      { "name": "Onion (chopped)", "amount": 1, "unit": "small" },
+      { "name": "Scotch Bonnet Pepper (optional)", "amount": 1, "unit": "pcs" },
+      { "name": "Salt", "amount": "to taste", "unit": "" },
+      { "name": "Oil for deep frying", "amount": "as needed", "unit": "" }
+    ],
+    "steps": [
+      "Blend the soaked, skinless peas with onion and scotch bonnet until smooth but not watery.",
+      "Transfer to a bowl. Whisk vigorously for 5 minutes to incorporate air (this makes akara fluffy).",
+      "Heat oil in a deep pan (350°F / 175°C).",
+      "Scoop spoonfuls of the batter into the oil. Fry until golden brown, turning once.",
+      "Remove with a slotted spoon and drain on paper towels.",
+      "Serve hot with pap, bread, or as a snack."
+    ],
+    "category": "Breakfast",
+    "diet": "Vegan",
+    "time": 40
+  },
+  {
+    "id": 28,
+    "name": "Nigerian Pepper Soup (Spicy Broth)",
+    "origin": "local",
+    "serves": 2,
+    "image": "https://images.unsplash.com/photo-1601050690590-1f5c9e4b1f3c?auto=format&fit=crop&w=400&q=80",
+    "nutrition": { "calories": 180, "protein": 20, "carbs": 6, "fat": 8 },
+    "substitutions": {
+      "Goat meat": "Chicken or fish",
+      "Pepper soup spice mix": "Ginger, alligator pepper, calabash nutmeg, cloves",
+      "Scotch bonnet": "Habanero"
+    },
+    "ingredients": [
+      { "name": "Goat Meat (or chicken/fish)", "amount": 500, "unit": "g" },
+      { "name": "Pepper Soup Spice Mix", "amount": 2, "unit": "tablespoons" },
+      { "name": "Onion (chopped)", "amount": 1, "unit": "pcs" },
+      { "name": "Scotch Bonnet Peppers (whole)", "amount": 2, "unit": "pcs" },
+      { "name": "Ground Crayfish", "amount": 1, "unit": "tablespoon" },
+      { "name": "Stock Cubes", "amount": 2, "unit": "pcs" },
+      { "name": "Salt", "amount": "to taste", "unit": "" },
+      { "name": "Water", "amount": 6, "unit": "cups" },
+      { "name": "Fresh Scent Leaves or Basil", "amount": "handful", "unit": "" }
+    ],
+    "steps": [
+      "Wash meat and place in a pot with onion, stock cubes, and 2 cups water. Boil until tender (about 30 minutes).",
+      "Add remaining water, scotch bonnet, crayfish, pepper soup spice, and salt.",
+      "Simmer for 10 minutes to let flavors infuse.",
+      "Add scent leaves (or basil) and cook for 2 more minutes.",
+      "Serve hot with yam, bread, or as a soup on its own."
+    ],
+    "category": "Lunch",
+    "diet": "None",
+    "time": 50
+  },
+  {
+    "id": 29,
+    "name": "Nigerian Plantain Porridge",
+    "origin": "local",
+    "serves": 2,
+    "image": "https://images.unsplash.com/photo-1601050690601-2c3c5e6a1b2c?auto=format&fit=crop&w=400&q=80",
+    "nutrition": { "calories": 390, "protein": 8, "carbs": 68, "fat": 11 },
+    "substitutions": {
+      "Unripe plantain": "Green banana",
+      "Palm oil": "Vegetable oil",
+      "Smoked fish": "Smoked tofu or chicken"
+    },
+    "ingredients": [
+      {
+        "name": "Unripe Plantains (peeled, sliced into rounds)",
+        "amount": 4,
+        "unit": "pcs"
+      },
+      { "name": "Palm Oil", "amount": 0.25, "unit": "cup" },
+      { "name": "Onion (diced)", "amount": 1, "unit": "pcs" },
+      { "name": "Spinach or Ugu (chopped)", "amount": 2, "unit": "cups" },
+      { "name": "Smoked Fish (flaked)", "amount": 0.5, "unit": "cup" },
+      { "name": "Ground Crayfish", "amount": 2, "unit": "tablespoons" },
+      { "name": "Scotch Bonnet (chopped)", "amount": 1, "unit": "pcs" },
+      { "name": "Stock Cube", "amount": 1, "unit": "pcs" },
+      { "name": "Salt", "amount": "to taste", "unit": "" },
+      { "name": "Water", "amount": 2, "unit": "cups" }
+    ],
+    "steps": [
+      "In a pot, heat palm oil over medium heat. Sauté onion and scotch bonnet for 2 minutes.",
+      "Add plantain slices, crayfish, stock cube, salt, and water.",
+      "Cover and cook for 15 minutes, stirring occasionally, until plantain is soft and absorbs liquid.",
+      "Add smoked fish and spinach. Stir and cook for 2 more minutes.",
+      "Mash some of the plantain to thicken if desired.",
+      "Serve warm."
+    ],
+    "category": "Dinner",
+    "diet": "None",
+    "time": 30
+  },
+  {
+    "id": 30,
+    "name": "Nigerian Beef Stew",
+    "origin": "local",
+    "serves": 2,
+    "image": "https://images.unsplash.com/photo-1601050690601-4c7b6c5e1a3b?auto=format&fit=crop&w=400&q=80",
+    "nutrition": { "calories": 480, "protein": 28, "carbs": 14, "fat": 34 },
+    "substitutions": {
+      "Beef": "Goat or turkey",
+      "Tomato paste": "Fresh tomato puree",
+      "Palm oil": "Vegetable oil"
+    },
+    "ingredients": [
+      { "name": "Beef (cut into chunks)", "amount": 500, "unit": "g" },
+      { "name": "Tomatoes (blended)", "amount": 4, "unit": "large" },
+      { "name": "Tomato Paste", "amount": 2, "unit": "tablespoons" },
+      { "name": "Onion (diced)", "amount": 1, "unit": "pcs" },
+      { "name": "Palm Oil", "amount": 0.25, "unit": "cup" },
+      { "name": "Stock Cubes", "amount": 2, "unit": "pcs" },
+      { "name": "Thyme", "amount": 1, "unit": "teaspoon" },
+      { "name": "Curry Powder", "amount": 1, "unit": "teaspoon" },
+      { "name": "Scotch Bonnet (whole)", "amount": 1, "unit": "pcs" },
+      { "name": "Salt", "amount": "to taste", "unit": "" },
+      { "name": "Water", "amount": 2, "unit": "cups" }
+    ],
+    "steps": [
+      "Boil beef with onion, stock cubes, and 1 cup water until tender. Reserve stock.",
+      "In a separate pot, heat palm oil. Sauté diced onion until soft.",
+      "Add tomato paste and fry for 2 minutes.",
+      "Add blended tomatoes. Cook until reduced and thick (about 10 minutes).",
+      "Add thyme, curry powder, scotch bonnet, salt, cooked beef, and reserved stock.",
+      "Simmer for 15 minutes until oil rises to the surface.",
+      "Serve with rice, yam, or bread."
+    ],
+    "category": "Dinner",
+    "diet": "None",
+    "time": 50
+  },
+  {
+    "id": 31,
+    "name": "Efo Riro (Nigerian Spinach Stew)",
+    "origin": "local",
+    "serves": 2,
+    "image": "https://images.unsplash.com/photo-1601050690590-2c3c6a1b5f2e?auto=format&fit=crop&w=400&q=80",
+    "nutrition": { "calories": 350, "protein": 18, "carbs": 12, "fat": 26 },
+    "substitutions": {
+      "Spinach": "Ugu or kale",
+      "Assorted meat": "Mushrooms",
+      "Palm oil": "Red palm oil"
+    },
+    "ingredients": [
+      {
+        "name": "Fresh Spinach (washed, chopped)",
+        "amount": 4,
+        "unit": "cups"
+      },
+      {
+        "name": "Assorted Meat (beef, cow skin, or chicken)",
+        "amount": 300,
+        "unit": "g"
+      },
+      { "name": "Palm Oil", "amount": 0.5, "unit": "cup" },
+      { "name": "Onion (diced)", "amount": 1, "unit": "pcs" },
+      { "name": "Ground Crayfish", "amount": 2, "unit": "tablespoons" },
+      { "name": "Scotch Bonnet (blended)", "amount": 1, "unit": "pcs" },
+      { "name": "Stock Cubes", "amount": 2, "unit": "pcs" },
+      { "name": "Thyme", "amount": 1, "unit": "teaspoon" },
+      { "name": "Salt", "amount": "to taste", "unit": "" },
+      { "name": "Water", "amount": 0.5, "unit": "cup" }
+    ],
+    "steps": [
+      "Season meat and boil until tender. Remove meat and reserve stock.",
+      "Heat palm oil in a pot. Sauté onion for 2 minutes.",
+      "Add blended scotch bonnet, crayfish, thyme, stock cubes, and salt. Fry for 2 minutes.",
+      "Add cooked meat and 1/2 cup water. Simmer for 5 minutes.",
+      "Stir in chopped spinach. Cover and cook for 2–3 minutes until wilted.",
+      "Serve with eba, pounded yam, or rice."
+    ],
+    "category": "Dinner",
+    "diet": "None",
+    "time": 40
+  },
+  {
+    "id": 32,
+    "name": "Nigerian Boli (Roasted Plantain)",
+    "origin": "local",
+    "serves": 2,
+    "image": "https://images.unsplash.com/photo-1601050690601-5c7b3b2a1e2d?auto=format&fit=crop&w=400&q=80",
+    "nutrition": { "calories": 210, "protein": 2, "carbs": 54, "fat": 1 },
+    "substitutions": {
+      "Ripe plantain": "Green plantain (less sweet)",
+      "Grill": "Oven or air fryer",
+      "Groundnut": "Peanuts"
+    },
+    "ingredients": [
+      {
+        "name": "Ripe Plantains (yellow with black spots)",
+        "amount": 4,
+        "unit": "pcs"
+      },
+      { "name": "Vegetable Oil (optional)", "amount": 1, "unit": "tablespoon" },
+      {
+        "name": "Roasted Groundnuts (peanuts) for serving",
+        "amount": "as desired",
+        "unit": ""
+      }
+    ],
+    "steps": [
+      "Preheat grill or charcoal fire to medium heat.",
+      "Wash plantains and pat dry. (Optional: brush with a little oil).",
+      "Place plantains on the grill. Cook for 5–7 minutes per side, turning occasionally, until skin is charred and plantain is soft inside.",
+      "Remove from heat, peel, and slice.",
+      "Serve hot with groundnuts and a side of fried fish or sauce."
+    ],
+    "category": "Snack",
+    "diet": "Vegan",
+    "time": 15
+  },
+  {
+    "id": 33,
+    "name": "Nigerian Dodo (Fried Plantain)",
+    "origin": "local",
+    "serves": 2,
+    "image": "https://images.unsplash.com/photo-1601050690601-2c5e6b1f3a2b?auto=format&fit=crop&w=400&q=80",
+    "nutrition": { "calories": 280, "protein": 1, "carbs": 36, "fat": 15 },
+    "substitutions": {
+      "Ripe plantain": "Sweet potato",
+      "Vegetable oil": "Coconut oil",
+      "Salt": "Cinnamon (sweet version)"
+    },
+    "ingredients": [
+      {
+        "name": "Ripe Plantains (yellow with black spots)",
+        "amount": 3,
+        "unit": "pcs"
+      },
+      { "name": "Vegetable Oil for frying", "amount": 1, "unit": "cup" },
+      {
+        "name": "Salt or Cinnamon to taste (optional)",
+        "amount": "to taste",
+        "unit": ""
+      }
+    ],
+    "steps": [
+      "Peel plantains and slice into rounds or diagonal pieces (about 1/2 inch thick).",
+      "Heat oil in a deep pan over medium heat (350°F / 175°C).",
+      "Fry plantain pieces in batches for 2–3 minutes per side until golden brown and caramelized.",
+      "Remove with a slotted spoon and drain on paper towels.",
+      "Sprinkle lightly with salt or cinnamon if desired. Serve as a side or snack."
+    ],
+    "category": "Snack",
+    "diet": "Vegan",
+    "time": 10
+  },
+  {
+    "id": 34,
+    "name": "Nigerian Coconut Rice",
+    "origin": "local",
+    "serves": 2,
+    "image": "https://images.unsplash.com/photo-1601050690601-4c7b6c5e1a3c?auto=format&fit=crop&w=400&q=80",
+    "nutrition": { "calories": 430, "protein": 8, "carbs": 58, "fat": 19 },
+    "substitutions": {
+      "Coconut milk": "Light coconut milk",
+      "Rice": "Brown rice",
+      "Shrimp": "Chicken or tofu"
+    },
+    "ingredients": [
+      { "name": "Long-Grain Rice", "amount": 2, "unit": "cups" },
+      { "name": "Coconut Milk", "amount": 2, "unit": "cups" },
+      { "name": "Water", "amount": 1, "unit": "cup" },
+      { "name": "Onion (diced)", "amount": 1, "unit": "pcs" },
+      { "name": "Vegetable Oil", "amount": 2, "unit": "tablespoons" },
+      { "name": "Thyme", "amount": 1, "unit": "teaspoon" },
+      { "name": "Curry Powder", "amount": 1, "unit": "teaspoon" },
+      { "name": "Stock Cubes", "amount": 2, "unit": "pcs" },
+      { "name": "Scotch Bonnet (optional)", "amount": 1, "unit": "pcs" },
+      { "name": "Salt", "amount": "to taste", "unit": "" },
+      {
+        "name": "Cooked Shrimp or Chicken (optional)",
+        "amount": "as desired",
+        "unit": ""
+      }
+    ],
+    "steps": [
+      "Heat oil in a pot. Sauté onion until soft.",
+      "Add thyme, curry powder, stock cubes, scotch bonnet, and rice. Stir for 2 minutes.",
+      "Pour in coconut milk and water. Add salt. Bring to a boil.",
+      "Reduce heat to low, cover, and cook for 20–25 minutes until rice is tender and liquid absorbed.",
+      "Fluff with fork. Top with cooked shrimp or chicken if using."
+    ],
+    "category": "Dinner",
+    "diet": "None",
+    "time": 35
+  },
+  {
+    "id": 35,
+    "name": "Nigerian Fish Pepper Soup",
+    "origin": "local",
+    "serves": 2,
+    "image": "https://images.unsplash.com/photo-1601050690590-1f5c9e4b1f3d?auto=format&fit=crop&w=400&q=80",
+    "nutrition": { "calories": 160, "protein": 18, "carbs": 4, "fat": 7 },
+    "substitutions": {
+      "Catfish": "Tilapia or cod",
+      "Pepper soup spice": "Homemade mix (ginger, alligator pepper, etc.)",
+      "Scent leaves": "Basil"
+    },
+    "ingredients": [
+      {
+        "name": "Catfish (cleaned, cut into steaks)",
+        "amount": 500,
+        "unit": "g"
+      },
+      { "name": "Pepper Soup Spice Mix", "amount": 2, "unit": "tablespoons" },
+      { "name": "Onion (chopped)", "amount": 1, "unit": "pcs" },
+      { "name": "Scotch Bonnet Peppers (whole)", "amount": 2, "unit": "pcs" },
+      { "name": "Ground Crayfish", "amount": 1, "unit": "tablespoon" },
+      { "name": "Stock Cubes", "amount": 2, "unit": "pcs" },
+      { "name": "Salt", "amount": "to taste", "unit": "" },
+      { "name": "Water", "amount": 5, "unit": "cups" },
+      { "name": "Scent Leaves or Basil", "amount": "handful", "unit": "" }
+    ],
+    "steps": [
+      "Rinse fish with hot water (to remove slime). Set aside.",
+      "In a pot, bring water, onion, scotch bonnet, crayfish, stock cubes, pepper soup spice, and salt to a boil.",
+      "Gently add fish pieces. Reduce heat and simmer for 10–12 minutes (do not stir too much to avoid breaking fish).",
+      "Add scent leaves and cook for 2 minutes.",
+      "Serve hot with boiled yam or rice."
+    ],
+    "category": "Lunch",
+    "diet": "None",
+    "time": 25
+  },
+  {
+    "id": 36,
+    "name": "Nigerian Ogbono Soup (Wild Mango Seed Soup)",
+    "origin": "local",
+    "serves": 2,
+    "image": "https://images.unsplash.com/photo-1601050690601-4c7b6c5e1a3a?auto=format&fit=crop&w=400&q=80",
+    "nutrition": { "calories": 490, "protein": 20, "carbs": 14, "fat": 40 },
+    "substitutions": {
+      "Ogbono seeds": "Ground egusi (different texture)",
+      "Palm oil": "Vegetable oil",
+      "Meat": "Smoked fish or mushrooms"
+    },
+    "ingredients": [
+      { "name": "Ogbono Seeds (ground)", "amount": 1, "unit": "cup" },
+      {
+        "name": "Assorted Meat (beef, cow skin, or chicken)",
+        "amount": 500,
+        "unit": "g"
+      },
+      { "name": "Palm Oil", "amount": 2, "unit": "tablespoons" },
+      { "name": "Onion (diced)", "amount": 1, "unit": "pcs" },
+      { "name": "Spinach or Ugu (chopped)", "amount": 2, "unit": "cups" },
+      { "name": "Ground Crayfish", "amount": 2, "unit": "tablespoons" },
+      { "name": "Stock Cubes", "amount": 2, "unit": "pcs" },
+      { "name": "Scotch Bonnet (blended)", "amount": 1, "unit": "pcs" },
+      { "name": "Salt", "amount": "to taste", "unit": "" },
+      { "name": "Water", "amount": 4, "unit": "cups" }
+    ],
+    "steps": [
+      "Boil meat with onion and stock cubes until tender. Remove meat and reserve stock.",
+      "In a pot, heat palm oil over low heat. Add ground ogbono and stir constantly for 5 minutes until it darkens slightly.",
+      "Gradually add meat stock while stirring to avoid lumps. Bring to a gentle boil.",
+      "Add crayfish, scotch bonnet, salt, and cooked meat. Simmer for 10 minutes.",
+      "Stir in spinach and cook for 2 minutes.",
+      "Serve hot with fufu, pounded yam, or eba."
+    ],
+    "category": "Dinner",
+    "diet": "None",
+    "time": 50
+  },
+  {
+    "id": 37,
+    "name": "Nigerian Banga Soup (Palm Nut Soup)",
+    "origin": "local",
+    "serves": 2,
+    "image": "https://images.unsplash.com/photo-1601050690601-5c7b4b3c1e2a?auto=format&fit=crop&w=400&q=80",
+    "nutrition": { "calories": 510, "protein": 19, "carbs": 15, "fat": 42 },
+    "substitutions": {
+      "Palm fruit concentrate": "Canned palm nut pulp",
+      "Beef": "Fish or goat meat",
+      "Banga spice": "Alligator pepper, iru, and dried pepper"
+    },
+    "ingredients": [
+      { "name": "Palm Fruit Concentrate (banga)", "amount": 2, "unit": "cups" },
+      { "name": "Assorted Meat or Fish", "amount": 500, "unit": "g" },
+      { "name": "Onion (diced)", "amount": 1, "unit": "pcs" },
+      { "name": "Ground Crayfish", "amount": 2, "unit": "tablespoons" },
+      {
+        "name": "Banga Spice (mix of dried pepper, alligator pepper, iru)",
+        "amount": 1,
+        "unit": "tablespoon"
+      },
+      { "name": "Stock Cubes", "amount": 2, "unit": "pcs" },
+      { "name": "Salt", "amount": "to taste", "unit": "" },
+      { "name": "Water", "amount": 4, "unit": "cups" },
+      { "name": "Fresh Basil or Scent Leaves", "amount": "handful", "unit": "" }
+    ],
+    "steps": [
+      "Boil meat with onion and stock cubes until tender. Remove meat and reserve stock.",
+      "In a pot, dissolve palm fruit concentrate in water and meat stock. Bring to a boil.",
+      "Add crayfish, banga spice, salt, and cooked meat. Simmer for 20 minutes until oil floats on top.",
+      "Stir in scent leaves and cook for 2 more minutes.",
+      "Serve with starch, fufu, or pounded yam."
+    ],
+    "category": "Dinner",
+    "diet": "None",
+    "time": 50
+  },
+  {
+    "id": 38,
+    "name": "Nigerian Zobo Drink (Hibiscus Tea)",
+    "origin": "local",
+    "serves": 2,
+    "image": "https://images.unsplash.com/photo-1601050690601-5c7b3b2a1e2a?auto=format&fit=crop&w=400&q=80",
+    "nutrition": { "calories": 90, "protein": 0, "carbs": 22, "fat": 0 },
+    "substitutions": {
+      "Hibiscus leaves (zobo)": "Dried hibiscus flowers",
+      "Pineapple": "Mango or orange",
+      "Sugar": "Honey or stevia"
+    },
+    "ingredients": [
+      { "name": "Dried Hibiscus Leaves (zobo)", "amount": 2, "unit": "cups" },
+      { "name": "Water", "amount": 4, "unit": "cups" },
+      { "name": "Fresh Pineapple (chopped)", "amount": 1, "unit": "cup" },
+      { "name": "Sugar", "amount": 1, "unit": "cup" },
+      { "name": "Ginger (grated)", "amount": 1, "unit": "teaspoon" },
+      { "name": "Cloves (optional)", "amount": 1, "unit": "teaspoon" },
+      { "name": "Mint Leaves for garnish", "amount": "as desired", "unit": "" }
+    ],
+    "steps": [
+      "Rinse hibiscus leaves thoroughly.",
+      "In a pot, combine water, hibiscus leaves, ginger, and cloves. Bring to a boil, then simmer for 15 minutes.",
+      "Remove from heat. Strain the liquid into a pitcher.",
+      "Add sugar and stir until dissolved.",
+      "Add chopped pineapple. Chill in refrigerator for 2 hours.",
+      "Serve over ice, garnished with mint."
+    ],
+    "category": "Beverage",
+    "diet": "Vegan",
+    "time": 20
+  },
+  {
+    "id": 39,
+    "name": "Nigerian Puff Puff (Fried Dough Balls)",
+    "origin": "local",
+    "serves": 2,
+    "image": "https://images.unsplash.com/photo-1601050690601-2c5e6b1f3a2c?auto=format&fit=crop&w=400&q=80",
+    "nutrition": { "calories": 210, "protein": 3, "carbs": 30, "fat": 9 },
+    "substitutions": {
+      "All-purpose flour": "Gluten-free flour blend",
+      "Nutmeg": "Cinnamon",
+      "Yeast": "Baking powder (quick version)"
+    },
+    "ingredients": [
+      { "name": "All-Purpose Flour", "amount": 2, "unit": "cups" },
+      { "name": "Sugar", "amount": 0.5, "unit": "cup" },
+      { "name": "Active Dry Yeast", "amount": 1, "unit": "teaspoon" },
+      { "name": "Nutmeg", "amount": 0.25, "unit": "teaspoon" },
+      { "name": "Salt", "amount": 0.5, "unit": "teaspoon" },
+      { "name": "Warm Water", "amount": 0.75, "unit": "cup" },
+      { "name": "Oil for deep frying", "amount": "as needed", "unit": "" }
+    ],
+    "steps": [
+      "In a bowl, mix flour, sugar, yeast, nutmeg, and salt.",
+      "Gradually add warm water and mix into a thick batter. Beat for 2–3 minutes until smooth.",
+      "Cover and let rise in a warm place for 1 hour (batter should double in size).",
+      "Heat oil in a deep pot (350°F / 175°C).",
+      "Use wet hands or a scoop to drop small balls of batter into the oil.",
+      "Fry until golden brown, turning occasionally.",
+      "Drain on paper towels. Serve warm as a snack."
+    ],
+    "category": "Snack",
+    "diet": "Vegetarian",
+    "time": 75
+  },
+  {
+    "id": 40,
+    "name": "Nigerian Okra Soup",
+    "origin": "local",
+    "serves": 2,
+    "image": "https://images.unsplash.com/photo-1601050690601-4c7b6c5e1a3b?auto=format&fit=crop&w=400&q=80",
+    "nutrition": { "calories": 210, "protein": 14, "carbs": 16, "fat": 11 },
+    "substitutions": {
+      "Okra": "Frozen okra",
+      "Assorted meat": "Smoked fish or shrimp",
+      "Palm oil": "Vegetable oil"
+    },
+    "ingredients": [
+      {
+        "name": "Fresh Okra Pods (chopped into thin rounds)",
+        "amount": 20,
+        "unit": "pcs"
+      },
+      { "name": "Assorted Meat (cooked)", "amount": 300, "unit": "g" },
+      { "name": "Palm Oil", "amount": 2, "unit": "tablespoons" },
+      { "name": "Onion (diced)", "amount": 1, "unit": "pcs" },
+      { "name": "Ground Crayfish", "amount": 2, "unit": "tablespoons" },
+      { "name": "Scotch Bonnet (blended)", "amount": 1, "unit": "pcs" },
+      { "name": "Stock Cubes", "amount": 2, "unit": "pcs" },
+      { "name": "Salt", "amount": "to taste", "unit": "" },
+      { "name": "Water or Meat Stock", "amount": 2, "unit": "cups" }
+    ],
+    "steps": [
+      "Place chopped okra in a bowl. Use your fingers to rub and pull it – this releases the slime (desired for texture).",
+      "Heat palm oil in a pot. Sauté onion for 2 minutes.",
+      "Add blended scotch bonnet, crayfish, stock cubes, and salt. Cook for 1 minute.",
+      "Add meat stock and bring to a simmer.",
+      "Add cooked meat and okra. Stir well. Cook for 5 minutes (do not overcook to keep some crunch).",
+      "Serve hot with eba, pounded yam, or fufu."
+    ],
+    "category": "Dinner",
+    "diet": "None",
+    "time": 30
+  },
+  {
+    "id": 41,
+    "name": "Nigerian Yam Porridge (Asaro)",
+    "origin": "local",
+    "serves": 2,
+    "image": "https://images.unsplash.com/photo-1601050690601-2c5e6b1f3a2b?auto=format&fit=crop&w=400&q=80",
+    "nutrition": { "calories": 370, "protein": 7, "carbs": 62, "fat": 11 },
+    "substitutions": {
+      "Yam": "Sweet potato or plantain",
+      "Palm oil": "Vegetable oil",
+      "Smoked fish": "Mackerel or tofu"
+    },
+    "ingredients": [
+      { "name": "Yam (peeled, cubed)", "amount": 1, "unit": "medium" },
+      { "name": "Palm Oil", "amount": 0.25, "unit": "cup" },
+      { "name": "Onion (diced)", "amount": 1, "unit": "pcs" },
+      { "name": "Ground Crayfish", "amount": 2, "unit": "tablespoons" },
+      { "name": "Scotch Bonnet (blended)", "amount": 1, "unit": "pcs" },
+      { "name": "Spinach or Ugu (chopped)", "amount": 1, "unit": "cup" },
+      { "name": "Smoked Fish (flaked)", "amount": 0.5, "unit": "cup" },
+      { "name": "Stock Cubes", "amount": 2, "unit": "pcs" },
+      { "name": "Salt", "amount": "to taste", "unit": "" },
+      { "name": "Water", "amount": 2, "unit": "cups" }
+    ],
+    "steps": [
+      "Rinse yam cubes and set aside.",
+      "Heat palm oil in a pot. Sauté onion for 2 minutes.",
+      "Add crayfish, scotch bonnet, stock cubes, and salt. Cook for 1 minute.",
+      "Add yam cubes and water. Bring to a boil, then reduce heat and cook for 15 minutes until yam is soft.",
+      "Mash some yam pieces against the pot to thicken. Stir in smoked fish and spinach.",
+      "Simmer for 5 more minutes. Serve warm."
+    ],
+    "category": "Dinner",
+    "diet": "None",
+    "time": 35
+  },
+  {
+    "id": 42,
+    "name": "Nigerian Chicken Stew",
+    "origin": "local",
+    "serves": 2,
+    "image": "https://images.unsplash.com/photo-1601050690601-5c7b4b3c1e2c?auto=format&fit=crop&w=400&q=80",
+    "nutrition": { "calories": 460, "protein": 32, "carbs": 12, "fat": 30 },
+    "substitutions": {
+      "Chicken": "Turkey or tofu",
+      "Tomato paste": "Fresh tomato puree",
+      "Vegetable oil": "Palm oil"
+    },
+    "ingredients": [
+      { "name": "Whole Chicken (cut into pieces)", "amount": 1, "unit": "pcs" },
+      { "name": "Tomatoes (blended)", "amount": 4, "unit": "large" },
+      { "name": "Tomato Paste", "amount": 2, "unit": "tablespoons" },
+      { "name": "Onion (diced)", "amount": 1, "unit": "pcs" },
+      { "name": "Vegetable Oil", "amount": 0.5, "unit": "cup" },
+      { "name": "Stock Cubes", "amount": 2, "unit": "pcs" },
+      { "name": "Thyme", "amount": 1, "unit": "teaspoon" },
+      { "name": "Curry Powder", "amount": 1, "unit": "teaspoon" },
+      { "name": "Scotch Bonnet Peppers (whole)", "amount": 2, "unit": "pcs" },
+      { "name": "Salt", "amount": "to taste", "unit": "" },
+      { "name": "Water", "amount": 1, "unit": "cup" }
+    ],
+    "steps": [
+      "Season chicken with salt, stock cubes, and half the onion. Boil until tender. Reserve stock.",
+      "Heat oil in a pot. Fry chicken pieces until golden brown. Remove and set aside.",
+      "In same oil, sauté remaining onion for 2 minutes.",
+      "Add tomato paste and fry for 2 minutes.",
+      "Add blended tomatoes. Cook until thick (about 10 minutes).",
+      "Add thyme, curry powder, scotch bonnet, salt, fried chicken, and 1 cup stock.",
+      "Simmer for 10 minutes. Serve with rice, bread, or yam."
+    ],
+    "category": "Dinner",
+    "diet": "None",
+    "time": 50
+  },
+  {
+    "id": 43,
+    "name": "Nigerian Gizdodo (Gizzard & Plantain)",
+    "origin": "local",
+    "serves": 2,
+    "image": "https://images.unsplash.com/photo-1601050690601-4c7b6c5e1a3d?auto=format&fit=crop&w=400&q=80",
+    "nutrition": { "calories": 490, "protein": 24, "carbs": 46, "fat": 23 },
+    "substitutions": {
+      "Chicken gizzards": "Hearts or mushrooms",
+      "Ripe plantain": "Green plantain",
+      "Bell pepper": "Tatashe"
+    },
+    "ingredients": [
+      { "name": "Chicken Gizzards (cleaned)", "amount": 500, "unit": "g" },
+      { "name": "Ripe Plantains (peeled, cubed)", "amount": 3, "unit": "pcs" },
+      { "name": "Red Bell Pepper (blended)", "amount": 1, "unit": "pcs" },
+      { "name": "Scotch Bonnet (blended)", "amount": 1, "unit": "pcs" },
+      { "name": "Onion (diced)", "amount": 1, "unit": "pcs" },
+      { "name": "Vegetable Oil", "amount": 0.25, "unit": "cup" },
+      { "name": "Stock Cubes", "amount": 2, "unit": "pcs" },
+      { "name": "Thyme", "amount": 1, "unit": "teaspoon" },
+      { "name": "Salt", "amount": "to taste", "unit": "" }
+    ],
+    "steps": [
+      "Boil gizzards with stock cubes and onion until tender. Drain and slice into bite-sized pieces.",
+      "Heat oil in a pan. Fry plantain cubes until golden. Remove.",
+      "In same oil, fry gizzard pieces for 3–4 minutes. Remove.",
+      "Sauté diced onion in the remaining oil for 1 minute.",
+      "Add blended bell pepper and scotch bonnet. Cook for 5 minutes.",
+      "Add thyme, salt, fried gizzards, and plantains. Stir to coat.",
+      "Simmer for 5 minutes. Serve as a side or snack."
+    ],
+    "category": "Side Dish",
+    "diet": "None",
+    "time": 40
+  },
+  {
+    "id": 44,
+    "name": "Nigerian Abacha (African Salad)",
+    "origin": "local",
+    "serves": 2,
+    "image": "https://images.unsplash.com/photo-1601050690601-2c5e6b1f3a2d?auto=format&fit=crop&w=400&q=80",
+    "nutrition": { "calories": 350, "protein": 12, "carbs": 40, "fat": 17 },
+    "substitutions": {
+      "Abacha (dried cassava)": "Thinly sliced cabbage (texture different)",
+      "Palm oil": "Vegetable oil + red food color",
+      "Ugba": "Salted seaweed (umami)"
+    },
+    "ingredients": [
+      {
+        "name": "Abacha (dried shredded cassava)",
+        "amount": 2,
+        "unit": "cups"
+      },
+      { "name": "Ugba (ukpaka, oil bean seeds)", "amount": 0.5, "unit": "cup" },
+      { "name": "Palm Oil", "amount": 0.25, "unit": "cup" },
+      { "name": "Ground Crayfish", "amount": 1, "unit": "tablespoon" },
+      {
+        "name": "Potash (kaun, dissolved in water)",
+        "amount": 1,
+        "unit": "teaspoon"
+      },
+      { "name": "Onion (sliced)", "amount": 1, "unit": "pcs" },
+      { "name": "Scotch Bonnet (chopped)", "amount": 1, "unit": "pcs" },
+      { "name": "Stock Cubes", "amount": 2, "unit": "pcs" },
+      { "name": "Salt", "amount": "to taste", "unit": "" },
+      {
+        "name": "Boiled Eggs, Garden Eggs, or Fish for garnish",
+        "amount": "as desired",
+        "unit": ""
+      }
+    ],
+    "steps": [
+      "Soak abacha in cold water for 5 minutes to soften, then drain well.",
+      "In a large bowl, dissolve potash in 2 tablespoons water. Add palm oil and mix – it will turn yellow/orange.",
+      "Add crayfish, stock cubes, salt, scotch bonnet, and onion. Mix well.",
+      "Add abacha and ugba. Toss until evenly coated.",
+      "Garnish with boiled eggs, garden eggs, or fried fish. Serve at room temperature."
+    ],
+    "category": "Lunch",
+    "diet": "None",
+    "time": 20
+  },
+  {
+    "id": 45,
+    "name": "Nigerian Ukwa (African Breadfruit Porridge)",
+    "origin": "local",
+    "serves": 2,
+    "image": "https://images.unsplash.com/photo-1601050690601-5c7b4b3c1e2b?auto=format&fit=crop&w=400&q=80",
+    "nutrition": { "calories": 310, "protein": 8, "carbs": 48, "fat": 11 },
+    "substitutions": {
+      "Ukwa seeds": "Jackfruit seeds",
+      "Palm oil": "Red palm oil",
+      "Fish": "Smoked mackerel"
+    },
+    "ingredients": [
+      {
+        "name": "Ukwa (African breadfruit seeds, shelled)",
+        "amount": 2,
+        "unit": "cups"
+      },
+      { "name": "Palm Oil", "amount": 0.25, "unit": "cup" },
+      { "name": "Onion (diced)", "amount": 1, "unit": "pcs" },
+      { "name": "Ground Crayfish", "amount": 2, "unit": "tablespoons" },
+      { "name": "Scotch Bonnet (chopped)", "amount": 1, "unit": "pcs" },
+      { "name": "Stock Cube", "amount": 1, "unit": "pcs" },
+      { "name": "Salt", "amount": "to taste", "unit": "" },
+      { "name": "Water", "amount": 4, "unit": "cups" },
+      {
+        "name": "Smoked Fish or Shrimp (optional)",
+        "amount": "as desired",
+        "unit": ""
+      }
+    ],
+    "steps": [
+      "Wash ukwa seeds and place in a pot with water. Boil for 1–2 hours until very soft (add more water as needed).",
+      "Mash some ukwa to thicken the porridge.",
+      "Add palm oil, onion, crayfish, scotch bonnet, stock cube, salt, and fish if using.",
+      "Simmer for 10 minutes, stirring occasionally.",
+      "Serve warm."
+    ],
+    "category": "Lunch",
+    "diet": "None",
+    "time": 130
+  },
+  {
+    "id": 46,
+    "name": "Nigerian Kunu (Millet Drink)",
+    "origin": "local",
+    "serves": 2,
+    "image": "https://images.unsplash.com/photo-1601050690601-4c7b6c5e1a2c?auto=format&fit=crop&w=400&q=80",
+    "nutrition": { "calories": 150, "protein": 3, "carbs": 32, "fat": 1 },
+    "substitutions": {
+      "Millet": "Sorghum or maize",
+      "Ginger": "Ginger powder",
+      "Cloves": "Allspice"
+    },
+    "ingredients": [
+      { "name": "Millet (soaked overnight)", "amount": 1, "unit": "cup" },
+      { "name": "Dates or Sugar", "amount": 0.25, "unit": "cup" },
+      { "name": "Ginger (grated)", "amount": 1, "unit": "teaspoon" },
+      { "name": "Cloves", "amount": 0.5, "unit": "teaspoon" },
+      { "name": "Water", "amount": 4, "unit": "cups" },
+      { "name": "Black Pepper (optional)", "amount": "pinch", "unit": "" }
+    ],
+    "steps": [
+      "Drain soaked millet. Blend with 2 cups water, ginger, and cloves until smooth.",
+      "Strain through a cheesecloth or fine sieve to extract milky liquid. Discard solids.",
+      "Pour liquid into a pot. Add remaining 2 cups water and sugar/dates.",
+      "Bring to a boil, then simmer for 5 minutes, stirring constantly (it thickens).",
+      "Remove from heat, cool, then refrigerate. Serve chilled."
+    ],
+    "category": "Beverage",
+    "diet": "Vegan",
+    "time": 15
+  },
+  {
+    "id": 47,
+    "name": "Nigerian Fura da Nono (Millet & Sour Milk)",
+    "origin": "local",
+    "serves": 2,
+    "image": "https://images.unsplash.com/photo-1601050690601-2c5e6b1f3a2e?auto=format&fit=crop&w=400&q=80",
+    "nutrition": { "calories": 220, "protein": 8, "carbs": 34, "fat": 6 },
+    "substitutions": {
+      "Millet": "Sorghum flour",
+      "Nono (sour milk)": "Plain yogurt + lemon juice",
+      "Pepper": "Cayenne"
+    },
+    "ingredients": [
+      { "name": "Millet Flour", "amount": 2, "unit": "cups" },
+      { "name": "Black Pepper", "amount": 0.5, "unit": "teaspoon" },
+      { "name": "Ginger (powdered)", "amount": 0.5, "unit": "teaspoon" },
+      { "name": "Water (as needed)", "amount": "as needed", "unit": "" },
+      {
+        "name": "Nono (sour milk) or Greek yogurt thinned with water",
+        "amount": 2,
+        "unit": "cups"
+      }
+    ],
+    "steps": [
+      "Mix millet flour, pepper, and ginger. Add just enough water to form a stiff dough.",
+      "Roll dough into small balls. Steam them in a covered pot for 20 minutes.",
+      "Allow to cool. Then crumble or pound the balls into fine grains.",
+      "To serve: mix 1/2 cup crumbled fura with 1 cup nono. Stir well and drink/eat."
+    ],
+    "category": "Breakfast",
+    "diet": "Vegetarian",
+    "time": 35
+  },
+  {
+    "id": 48,
+    "name": "Nigerian Miyan Kuka (Baobab Leaf Soup)",
+    "origin": "local",
+    "serves": 2,
+    "image": "https://images.unsplash.com/photo-1601050690601-5c7b4b3c1e2c?auto=format&fit=crop&w=400&q=80",
+    "nutrition": { "calories": 280, "protein": 15, "carbs": 12, "fat": 19 },
+    "substitutions": {
+      "Kuka powder": "Dried spinach powder (different flavor)",
+      "Dried fish": "Smoked chicken",
+      "Palm oil": "Groundnut oil"
+    },
+    "ingredients": [
+      { "name": "Kuka (baobab leaf powder)", "amount": 0.5, "unit": "cup" },
+      { "name": "Dried Fish or Smoked Meat", "amount": 300, "unit": "g" },
+      { "name": "Onion (diced)", "amount": 1, "unit": "pcs" },
+      { "name": "Ground Crayfish", "amount": 2, "unit": "tablespoons" },
+      { "name": "Stock Cubes", "amount": 2, "unit": "pcs" },
+      { "name": "Scotch Bonnet (blended)", "amount": 1, "unit": "pcs" },
+      { "name": "Palm Oil", "amount": 0.25, "unit": "cup" },
+      { "name": "Salt", "amount": "to taste", "unit": "" },
+      { "name": "Water", "amount": 4, "unit": "cups" }
+    ],
+    "steps": [
+      "Boil dried fish with onion and stock cubes until soft. Remove bones if any.",
+      "Add water, crayfish, scotch bonnet, and salt. Bring to a simmer.",
+      "Gradually whisk in kuka powder until soup thickens (about 2 minutes).",
+      "Add palm oil and simmer for 5 minutes.",
+      "Serve hot with tuwo (corn or rice fufu)."
+    ],
+    "category": "Dinner",
+    "diet": "None",
+    "time": 35
+  },
+  {
+    "id": 49,
+    "name": "Nigerian Tuwo Shinkafa (Rice Fufu)",
+    "origin": "local",
+    "serves": 2,
+    "image": "https://images.unsplash.com/photo-1601050690601-4c7b6c5e1a2b?auto=format&fit=crop&w=400&q=80",
+    "nutrition": { "calories": 210, "protein": 3, "carbs": 46, "fat": 1 },
+    "substitutions": {
+      "Short-grain rice": "Arborio rice",
+      "Water": "Milk for creamier texture",
+      "Salt": "Optional"
+    },
+    "ingredients": [
+      { "name": "Short-Grain Rice", "amount": 2, "unit": "cups" },
+      { "name": "Water", "amount": 4, "unit": "cups" },
+      { "name": "Salt (optional)", "amount": 0.5, "unit": "teaspoon" }
+    ],
+    "steps": [
+      "Wash rice and cook in water until very soft and water is absorbed (about 25 minutes).",
+      "While still hot, transfer rice to a mortar or heavy pot. Pound or stir vigorously with a wooden spoon until smooth and stretchy.",
+      "If using a blender, blend rice with a little water until smooth, then cook again until stiff.",
+      "Mold into a ball. Serve with Miyan Kuka, Egusi, or any soup."
+    ],
+    "category": "Side Dish",
+    "diet": "Vegan",
+    "time": 35
+  },
+  {
+    "id": 50,
+    "name": "Nigerian Danwake (Bean Dumplings)",
+    "origin": "local",
+    "serves": 2,
+    "image": "https://images.unsplash.com/photo-1601050690601-5c7b4b3c1e2d?auto=format&fit=crop&w=400&q=80",
+    "nutrition": { "calories": 180, "protein": 9, "carbs": 30, "fat": 3 },
+    "substitutions": {
+      "Bean flour": "Chickpea flour",
+      "Potash": "Baking soda (1 tsp)",
+      "Kuka": "Spinach powder"
+    },
+    "ingredients": [
+      {
+        "name": "Bean Flour (from black-eyed peas)",
+        "amount": 2,
+        "unit": "cups"
+      },
+      {
+        "name": "Potash (dissolved in 1/4 cup water)",
+        "amount": 1,
+        "unit": "teaspoon"
+      },
+      { "name": "Salt", "amount": 1, "unit": "teaspoon" },
+      { "name": "Water (as needed)", "amount": "as needed", "unit": "" },
+      {
+        "name": "Oil or Butter for serving",
+        "amount": "as desired",
+        "unit": ""
+      },
+      {
+        "name": "Ground Chili and Onion for topping",
+        "amount": "as desired",
+        "unit": ""
+      }
+    ],
+    "steps": [
+      "In a bowl, mix bean flour and salt.",
+      "Gradually add potash water and plain water to form a thick, smooth batter (like pancake batter).",
+      "Bring a large pot of water to a boil.",
+      "Scoop spoonfuls of batter into the boiling water. Cook until dumplings float to the top (about 3 minutes).",
+      "Remove with a slotted spoon. Serve warm with oil, ground chili, and diced onion."
+    ],
+    "category": "Lunch",
+    "diet": "Vegan",
+    "time": 25
+  },
+  {
+    "id": 51,
+    "name": "Classic Spaghetti Carbonara",
+    "origin": "intercontinental",
+    "serves": 2,
+    "image": "https://images.unsplash.com/photo-1612874742237-6526221588e3?auto=format&fit=crop&w=400&q=80",
+    "nutrition": { "calories": 550, "protein": 22, "carbs": 58, "fat": 25 },
+    "substitutions": {
+      "Pancetta": "Bacon or smoked tofu",
+      "Pecorino Romano": "Parmesan",
+      "Eggs": "Vegan egg replacer + nutritional yeast"
+    },
+    "ingredients": [
+      { "name": "Spaghetti", "amount": 200, "unit": "g" },
+      { "name": "Pancetta or Guanciale (diced)", "amount": 100, "unit": "g" },
+      { "name": "Large Eggs", "amount": 2, "unit": "pcs" },
+      { "name": "Grated Pecorino Romano Cheese", "amount": 0.5, "unit": "cup" },
+      { "name": "Garlic (whole, optional)", "amount": 2, "unit": "cloves" },
+      { "name": "Black Pepper", "amount": "to taste", "unit": "" },
+      { "name": "Salt for pasta water", "amount": "as needed", "unit": "" }
+    ],
+    "steps": [
+      "Bring salted water to a boil. Cook spaghetti until al dente.",
+      "Meanwhile, in a bowl, whisk eggs and cheese together. Set aside.",
+      "In a pan, cook pancetta until crisp. If using garlic, add it whole and remove before adding pasta.",
+      "Reserve 1/2 cup pasta water. Drain spaghetti.",
+      "Off heat, quickly toss hot spaghetti with pancetta and its fat.",
+      "Pour egg-cheese mixture over pasta, adding a splash of pasta water to create a creamy sauce (do not scramble the eggs).",
+      "Season generously with black pepper. Serve immediately."
+    ],
+    "category": "Dinner",
+    "diet": "None",
+    "time": 20
+  },
+  {
+    "id": 52,
+    "name": "Chicken Tikka Masala",
+    "origin": "intercontinental",
+    "serves": 2,
+    "image": "https://images.unsplash.com/photo-1565557623262-b51c2513a641?auto=format&fit=crop&w=400&q=80",
+    "nutrition": { "calories": 490, "protein": 35, "carbs": 22, "fat": 28 },
+    "substitutions": {
+      "Chicken": "Paneer or tofu",
+      "Heavy cream": "Coconut milk",
+      "Garam masala": "Curry powder"
+    },
+    "ingredients": [
+      { "name": "Chicken Breast (cubed)", "amount": 500, "unit": "g" },
+      { "name": "Plain Yogurt", "amount": 1, "unit": "cup" },
+      { "name": "Lemon Juice", "amount": 2, "unit": "tablespoons" },
+      { "name": "Garam Masala", "amount": 2, "unit": "teaspoons" },
+      { "name": "Turmeric", "amount": 1, "unit": "teaspoon" },
+      { "name": "Cumin", "amount": 1, "unit": "teaspoon" },
+      { "name": "Onion (diced)", "amount": 1, "unit": "pcs" },
+      { "name": "Garlic (minced)", "amount": 2, "unit": "cloves" },
+      { "name": "Ginger (grated)", "amount": 1, "unit": "tablespoon" },
+      { "name": "Canned Tomato Sauce", "amount": 1, "unit": "can (14 oz)" },
+      { "name": "Heavy Cream", "amount": 0.5, "unit": "cup" },
+      { "name": "Butter", "amount": 2, "unit": "tablespoons" },
+      { "name": "Salt", "amount": "to taste", "unit": "" },
+      {
+        "name": "Fresh Cilantro for garnish",
+        "amount": "as desired",
+        "unit": ""
+      }
+    ],
+    "steps": [
+      "Marinate chicken with yogurt, lemon juice, 1 teaspoon garam masala, turmeric, and cumin for 30 minutes.",
+      "Melt butter in a pan. Cook chicken until browned. Remove.",
+      "In same pan, sauté onion, garlic, and ginger until soft.",
+      "Add tomato sauce and remaining garam masala. Simmer for 5 minutes.",
+      "Return chicken to pan. Stir in cream. Simmer for 10 minutes.",
+      "Garnish with cilantro. Serve with rice or naan."
+    ],
+    "category": "Dinner",
+    "diet": "None",
+    "time": 50
+  },
+  {
+    "id": 53,
+    "name": "Classic Guacamole",
+    "origin": "intercontinental",
+    "serves": 2,
+    "image": "https://images.unsplash.com/photo-1590779033100-9f60a05a013d?auto=format&fit=crop&w=400&q=80",
+    "nutrition": { "calories": 180, "protein": 2, "carbs": 10, "fat": 16 },
+    "substitutions": {
+      "Avocado": "Edamame (different)",
+      "Lime": "Lemon",
+      "Jalapeño": "Serrano or green chili"
+    },
+    "ingredients": [
+      { "name": "Ripe Avocados", "amount": 3, "unit": "pcs" },
+      { "name": "Lime (juiced)", "amount": 1, "unit": "pcs" },
+      { "name": "Red Onion (finely diced)", "amount": 0.25, "unit": "cup" },
+      { "name": "Jalapeño (seeded, minced)", "amount": 1, "unit": "pcs" },
+      { "name": "Fresh Cilantro (chopped)", "amount": 0.25, "unit": "cup" },
+      { "name": "Salt", "amount": 0.5, "unit": "teaspoon" },
+      { "name": "Roma Tomato (diced, optional)", "amount": 1, "unit": "pcs" }
+    ],
+    "steps": [
+      "Cut avocados in half, remove pit, and scoop flesh into a bowl.",
+      "Mash with a fork to desired consistency.",
+      "Stir in lime juice, red onion, jalapeño, cilantro, and salt.",
+      "Fold in tomato if using. Taste and adjust seasoning.",
+      "Serve immediately with tortilla chips."
+    ],
+    "category": "Appetizer",
+    "diet": "Vegan",
+    "time": 10
+  },
+  {
+    "id": 54,
+    "name": "French Onion Soup",
+    "origin": "intercontinental",
+    "serves": 2,
+    "image": "https://images.unsplash.com/photo-1571183635823-226d24d7b3b9?auto=format&fit=crop&w=400&q=80",
+    "nutrition": { "calories": 320, "protein": 12, "carbs": 28, "fat": 18 },
+    "substitutions": {
+      "Beef broth": "Mushroom broth",
+      "Gruyère cheese": "Swiss or vegan cheese",
+      "Baguette": "Gluten-free bread"
+    },
+    "ingredients": [
+      { "name": "Large Onions (thinly sliced)", "amount": 4, "unit": "pcs" },
+      { "name": "Butter", "amount": 3, "unit": "tablespoons" },
+      { "name": "Garlic (minced)", "amount": 2, "unit": "cloves" },
+      { "name": "Beef Broth", "amount": 6, "unit": "cups" },
+      { "name": "Dry White Wine (optional)", "amount": 0.5, "unit": "cup" },
+      { "name": "Bay Leaf", "amount": 1, "unit": "pcs" },
+      { "name": "Thyme", "amount": 1, "unit": "teaspoon" },
+      { "name": "Salt and Pepper", "amount": "to taste", "unit": "" },
+      { "name": "Baguette (sliced)", "amount": 1, "unit": "pcs" },
+      { "name": "Grated Gruyère Cheese", "amount": 1, "unit": "cup" }
+    ],
+    "steps": [
+      "Melt butter in a large pot. Add onions and cook over low heat for 25–30 minutes until deeply caramelized.",
+      "Add garlic and cook for 1 minute.",
+      "Add wine (if using), broth, bay leaf, and thyme. Simmer for 20 minutes. Season.",
+      "Preheat broiler. Ladle soup into oven-safe bowls.",
+      "Top with a slice of baguette and a generous amount of cheese.",
+      "Broil until cheese is bubbly and golden. Serve hot."
+    ],
+    "category": "Lunch",
+    "diet": "None",
+    "time": 60
+  },
+  {
+    "id": 55,
+    "name": "Shakshuka (Eggs in Spicy Tomato Sauce)",
+    "origin": "intercontinental",
+    "serves": 2,
+    "image": "https://images.unsplash.com/photo-1592417817098-8fd3d2f4e0c4?auto=format&fit=crop&w=400&q=80",
+    "nutrition": { "calories": 260, "protein": 14, "carbs": 14, "fat": 16 },
+    "substitutions": {
+      "Eggs": "Tofu scramble",
+      "Bell pepper": "Roasted red peppers",
+      "Feta": "Vegan feta"
+    },
+    "ingredients": [
+      { "name": "Olive Oil", "amount": 2, "unit": "tablespoons" },
+      { "name": "Onion (diced)", "amount": 1, "unit": "pcs" },
+      { "name": "Red Bell Pepper (diced)", "amount": 1, "unit": "pcs" },
+      { "name": "Garlic (minced)", "amount": 3, "unit": "cloves" },
+      { "name": "Cumin", "amount": 1, "unit": "teaspoon" },
+      { "name": "Paprika", "amount": 1, "unit": "teaspoon" },
+      { "name": "Cayenne", "amount": 0.25, "unit": "teaspoon" },
+      { "name": "Crushed Tomatoes", "amount": 1, "unit": "can (28 oz)" },
+      { "name": "Salt and Pepper", "amount": "to taste", "unit": "" },
+      { "name": "Eggs", "amount": 4, "unit": "pcs" },
+      {
+        "name": "Fresh Parsley or Cilantro for garnish",
+        "amount": "as desired",
+        "unit": ""
+      },
+      { "name": "Feta Cheese (optional)", "amount": "as desired", "unit": "" }
+    ],
+    "steps": [
+      "Heat oil in a skillet. Sauté onion and bell pepper until soft, 5 minutes.",
+      "Add garlic, cumin, paprika, cayenne. Cook for 1 minute.",
+      "Pour in tomatoes, salt, pepper. Simmer for 10 minutes until thickened.",
+      "Make small wells in sauce and crack eggs into them.",
+      "Cover and cook on low for 5–8 minutes until egg whites are set.",
+      "Garnish with parsley and feta. Serve with crusty bread."
+    ],
+    "category": "Breakfast",
+    "diet": "Vegetarian",
+    "time": 25
+  },
+  {
+    "id": 56,
+    "name": "Chicken Enchiladas",
+    "origin": "intercontinental",
+    "serves": 2,
+    "image": "https://images.unsplash.com/photo-1534352956036-cd9a3b6f7c0c?auto=format&fit=crop&w=400&q=80",
+    "nutrition": { "calories": 480, "protein": 28, "carbs": 38, "fat": 24 },
+    "substitutions": {
+      "Chicken": "Black beans",
+      "Flour tortillas": "Corn tortillas",
+      "Enchilada sauce": "Tomato sauce + chili powder"
+    },
+    "ingredients": [
+      { "name": "Cooked Shredded Chicken", "amount": 2, "unit": "cups" },
+      { "name": "Shredded Monterey Jack Cheese", "amount": 1, "unit": "cup" },
+      { "name": "Sour Cream", "amount": 0.5, "unit": "cup" },
+      { "name": "Flour Tortillas", "amount": 8, "unit": "pcs" },
+      { "name": "Red Enchilada Sauce", "amount": 2, "unit": "cups" },
+      { "name": "Fresh Cilantro (chopped)", "amount": 0.25, "unit": "cup" },
+      { "name": "Diced Onion (optional)", "amount": 0.25, "unit": "cup" }
+    ],
+    "steps": [
+      "Preheat oven to 190°C (375°F).",
+      "Mix chicken, 1/2 cup cheese, sour cream, and cilantro.",
+      "Spread 1/2 cup enchilada sauce on bottom of baking dish.",
+      "Fill each tortilla with chicken mixture, roll up, and place seam-side down in dish.",
+      "Pour remaining sauce over enchiladas. Top with remaining cheese.",
+      "Bake for 20 minutes until bubbly. Serve with sour cream and onion."
+    ],
+    "category": "Dinner",
+    "diet": "None",
+    "time": 35
+  },
+  {
+    "id": 57,
+    "name": "Butter Chicken (Murgh Makhani)",
+    "origin": "intercontinental",
+    "serves": 2,
+    "image": "https://images.unsplash.com/photo-1603894584373-5ac82b2ae398?auto=format&fit=crop&w=400&q=80",
+    "nutrition": { "calories": 540, "protein": 32, "carbs": 18, "fat": 36 },
+    "substitutions": {
+      "Chicken": "Paneer or tofu",
+      "Butter": "Vegan butter",
+      "Heavy cream": "Cashew cream"
+    },
+    "ingredients": [
+      { "name": "Chicken Thigh (cubed)", "amount": 500, "unit": "g" },
+      { "name": "Plain Yogurt", "amount": 0.5, "unit": "cup" },
+      { "name": "Lemon Juice", "amount": 1, "unit": "tablespoon" },
+      { "name": "Garam Masala", "amount": 2, "unit": "teaspoons" },
+      { "name": "Chili Powder", "amount": 1, "unit": "teaspoon" },
+      { "name": "Butter", "amount": 2, "unit": "tablespoons" },
+      { "name": "Onion (diced)", "amount": 1, "unit": "pcs" },
+      { "name": "Ginger-Garlic Paste", "amount": 1, "unit": "tablespoon" },
+      { "name": "Tomato Puree", "amount": 1, "unit": "can (14 oz)" },
+      { "name": "Sugar", "amount": 1, "unit": "teaspoon" },
+      { "name": "Heavy Cream", "amount": 0.5, "unit": "cup" },
+      { "name": "Salt", "amount": "to taste", "unit": "" }
+    ],
+    "steps": [
+      "Marinate chicken in yogurt, lemon juice, 1 tsp garam masala, chili powder, and salt for 1 hour.",
+      "Melt butter in a pan. Cook chicken until browned. Remove.",
+      "In same pan, sauté onion and ginger-garlic paste until soft.",
+      "Add tomato puree, sugar, remaining garam masala, and salt. Simmer for 10 minutes.",
+      "Blend sauce until smooth. Return to pan. Add chicken and cream.",
+      "Simmer for 5 minutes. Serve with rice or naan."
+    ],
+    "category": "Dinner",
+    "diet": "None",
+    "time": 60
+  },
+  {
+    "id": 58,
+    "name": "Pad Thai",
+    "origin": "intercontinental",
+    "serves": 2,
+    "image": "https://images.unsplash.com/photo-1559314809-0d155014e29e?auto=format&fit=crop&w=400&q=80",
+    "nutrition": { "calories": 520, "protein": 22, "carbs": 68, "fat": 18 },
+    "substitutions": {
+      "Rice noodles": "Zucchini noodles",
+      "Shrimp": "Tofu or chicken",
+      "Fish sauce": "Soy sauce"
+    },
+    "ingredients": [
+      { "name": "Rice Noodles", "amount": 200, "unit": "g" },
+      { "name": "Tamarind Paste", "amount": 2, "unit": "tablespoons" },
+      { "name": "Fish Sauce", "amount": 2, "unit": "tablespoons" },
+      { "name": "Brown Sugar", "amount": 1, "unit": "tablespoon" },
+      { "name": "Vegetable Oil", "amount": 2, "unit": "tablespoons" },
+      { "name": "Garlic (minced)", "amount": 2, "unit": "cloves" },
+      { "name": "Shrimp or Firm Tofu", "amount": 200, "unit": "g" },
+      { "name": "Eggs", "amount": 2, "unit": "pcs" },
+      { "name": "Bean Sprouts", "amount": 1, "unit": "cup" },
+      { "name": "Crushed Peanuts", "amount": 0.25, "unit": "cup" },
+      {
+        "name": "Lime wedges and cilantro for garnish",
+        "amount": "as desired",
+        "unit": ""
+      }
+    ],
+    "steps": [
+      "Soak noodles in warm water for 20 minutes, then drain.",
+      "Mix tamarind, fish sauce, and sugar to make sauce.",
+      "Heat oil in wok. Sauté garlic, then add shrimp/tofu. Cook until done.",
+      "Push to side. Crack eggs into wok and scramble.",
+      "Add noodles and sauce. Toss well.",
+      "Add bean sprouts and half the peanuts. Toss.",
+      "Serve with lime, cilantro, and remaining peanuts."
+    ],
+    "category": "Dinner",
+    "diet": "None",
+    "time": 30
+  },
+  {
+    "id": 59,
+    "name": "American Chicken Noodle Soup",
+    "origin": "intercontinental",
+    "serves": 2,
+    "image": "https://images.unsplash.com/photo-1547592166-23ac45744acd?auto=format&fit=crop&w=400&q=80",
+    "nutrition": { "calories": 240, "protein": 20, "carbs": 24, "fat": 8 },
+    "substitutions": {
+      "Chicken": "Tofu or chickpeas",
+      "Egg noodles": "Gluten-free pasta",
+      "Carrots": "Parsnips"
+    },
+    "ingredients": [
+      { "name": "Olive Oil", "amount": 1, "unit": "tablespoon" },
+      { "name": "Onion (diced)", "amount": 1, "unit": "pcs" },
+      { "name": "Carrots (sliced)", "amount": 2, "unit": "pcs" },
+      { "name": "Celery Stalks (sliced)", "amount": 2, "unit": "pcs" },
+      { "name": "Garlic (minced)", "amount": 2, "unit": "cloves" },
+      { "name": "Chicken Broth", "amount": 6, "unit": "cups" },
+      { "name": "Shredded Cooked Chicken", "amount": 2, "unit": "cups" },
+      { "name": "Egg Noodles", "amount": 1, "unit": "cup" },
+      { "name": "Thyme", "amount": 1, "unit": "teaspoon" },
+      { "name": "Salt and Pepper", "amount": "to taste", "unit": "" },
+      { "name": "Fresh Parsley", "amount": "as desired", "unit": "" }
+    ],
+    "steps": [
+      "Heat oil in a pot. Sauté onion, carrots, celery for 5 minutes.",
+      "Add garlic, cook for 1 minute.",
+      "Add broth, chicken, thyme, salt, and pepper. Bring to boil.",
+      "Add noodles and cook according to package (about 7 minutes).",
+      "Stir in parsley. Serve hot."
+    ],
+    "category": "Lunch",
+    "diet": "None",
+    "time": 30
+  },
+  {
+    "id": 60,
+    "name": "Beef Tacos",
+    "origin": "intercontinental",
+    "serves": 2,
+    "image": "https://images.unsplash.com/photo-1551504734-5ee1c4a1479b?auto=format&fit=crop&w=400&q=80",
+    "nutrition": { "calories": 290, "protein": 18, "carbs": 20, "fat": 15 },
+    "substitutions": {
+      "Ground beef": "Ground turkey or lentils",
+      "Soft tortillas": "Hard shells or lettuce cups",
+      "Cheddar": "Vegan cheese"
+    },
+    "ingredients": [
+      { "name": "Ground Beef", "amount": 500, "unit": "g" },
+      {
+        "name": "Taco Seasoning",
+        "amount": 1,
+        "unit": "packet (or 2 tbsp homemade)"
+      },
+      { "name": "Water", "amount": 0.5, "unit": "cup" },
+      { "name": "Small Corn or Flour Tortillas", "amount": 8, "unit": "pcs" },
+      {
+        "name": "Toppings: shredded lettuce, diced tomatoes, shredded cheese, sour cream, salsa",
+        "amount": "as desired",
+        "unit": ""
+      }
+    ],
+    "steps": [
+      "Brown ground beef in a skillet over medium heat. Drain fat.",
+      "Add taco seasoning and water. Simmer for 5 minutes until thickened.",
+      "Warm tortillas in a dry pan or microwave.",
+      "Assemble tacos: beef + desired toppings. Serve immediately."
+    ],
+    "category": "Dinner",
+    "diet": "None",
+    "time": 20
+  },
+  {
+    "id": 61,
+    "name": "Falafel Wrap",
+    "origin": "intercontinental",
+    "serves": 2,
+    "image": "https://images.unsplash.com/photo-1593005510328-8a4035a3e8c4?auto=format&fit=crop&w=400&q=80",
+    "nutrition": { "calories": 480, "protein": 16, "carbs": 58, "fat": 20 },
+    "substitutions": {
+      "Falafel": "Store-bought or baked falafel",
+      "Tahini": "Peanut butter + lemon",
+      "Pita": "Gluten-free wrap"
+    },
+    "ingredients": [
+      { "name": "Falafel Balls (cooked)", "amount": 8, "unit": "pcs" },
+      { "name": "Large Pita or Flatbread", "amount": 1, "unit": "pcs" },
+      { "name": "Hummus", "amount": "as desired", "unit": "" },
+      { "name": "Tahini Sauce", "amount": "as desired", "unit": "" },
+      {
+        "name": "Lettuce, Tomato, Cucumber, Red Onion",
+        "amount": "as desired",
+        "unit": ""
+      },
+      { "name": "Pickles (optional)", "amount": "as desired", "unit": "" }
+    ],
+    "steps": [
+      "Warm pita or flatbread.",
+      "Spread hummus on the bread.",
+      "Add falafel, vegetables, and drizzle with tahini sauce.",
+      "Roll tightly. Serve with extra sauce."
+    ],
+    "category": "Lunch",
+    "diet": "Vegan",
+    "time": 10
+  },
+  {
+    "id": 62,
+    "name": "Pesto Pasta with Cherry Tomatoes (Italian)",
+    "origin": "intercontinental",
+    "serves": 2,
+    "image": "https://images.unsplash.com/photo-1473093295043-cdd812d0e601?auto=format&fit=crop&w=400&q=80",
+    "nutrition": { "calories": 470, "protein": 14, "carbs": 58, "fat": 20 },
+    "substitutions": {
+      "Basil pesto": "Sun-dried tomato pesto",
+      "Pine nuts": "Walnuts",
+      "Parmesan": "Nutritional yeast"
+    },
+    "ingredients": [
+      { "name": "Pasta (any shape)", "amount": 200, "unit": "g" },
+      { "name": "Basil Pesto", "amount": 0.5, "unit": "cup" },
+      { "name": "Cherry Tomatoes (halved)", "amount": 1, "unit": "cup" },
+      { "name": "Olive Oil", "amount": 2, "unit": "tablespoons" },
+      { "name": "Salt and Pepper", "amount": "to taste", "unit": "" },
+      { "name": "Fresh Basil for garnish", "amount": "as desired", "unit": "" }
+    ],
+    "steps": [
+      "Cook pasta according to package. Reserve 1/2 cup pasta water.",
+      "Heat oil in a pan. Sauté tomatoes for 2 minutes.",
+      "Add cooked pasta, pesto, and a splash of pasta water. Toss to coat.",
+      "Season with salt and pepper. Garnish with basil."
+    ],
+    "category": "Dinner",
+    "diet": "Vegetarian",
+    "time": 15
+  },
+  {
+    "id": 63,
+    "name": "Grilled Cheese Sandwich (American)",
+    "origin": "intercontinental",
+    "serves": 2,
+    "image": "https://images.unsplash.com/photo-1528736235302-52922df5c122?auto=format&fit=crop&w=400&q=80",
+    "nutrition": { "calories": 380, "protein": 14, "carbs": 32, "fat": 22 },
+    "substitutions": {
+      "Cheddar": "Vegan cheese",
+      "White bread": "Sourdough or gluten-free",
+      "Butter": "Mayonnaise"
+    },
+    "ingredients": [
+      { "name": "Bread", "amount": 2, "unit": "slices" },
+      { "name": "Butter", "amount": 2, "unit": "tablespoons" },
+      { "name": "Cheddar Cheese (slices)", "amount": 2, "unit": "pcs" }
+    ],
+    "steps": [
+      "Butter one side of each bread slice.",
+      "Place one slice butter-side down in a skillet over medium heat.",
+      "Add cheese, then top with other slice butter-side up.",
+      "Cook until golden brown (2–3 minutes), then flip and cook other side.",
+      "Serve hot."
+    ],
+    "category": "Lunch",
+    "diet": "Vegetarian",
+    "time": 10
+  },
+  {
+    "id": 64,
+    "name": "Oven-Roasted Salmon with Asparagus",
+    "origin": "local",
+    "serves": 2,
+    "image": "https://images.unsplash.com/photo-1519708227418-c8fd9a32b7a2?auto=format&fit=crop&w=400&q=80",
+    "nutrition": { "calories": 390, "protein": 34, "carbs": 6, "fat": 24 },
+    "substitutions": {
+      "Salmon": "Trout or tofu",
+      "Asparagus": "Green beans",
+      "Lemon": "Orange"
+    },
+    "ingredients": [
+      { "name": "Salmon Fillets", "amount": 2, "unit": "pcs" },
+      { "name": "Asparagus (trimmed)", "amount": 1, "unit": "bunch" },
+      { "name": "Olive Oil", "amount": 2, "unit": "tablespoons" },
+      { "name": "Garlic (minced)", "amount": 2, "unit": "cloves" },
+      { "name": "Salt and Pepper", "amount": "to taste", "unit": "" },
+      { "name": "Lemon Wedges for serving", "amount": "as desired", "unit": "" }
+    ],
+    "steps": [
+      "Preheat oven to 200°C (400°F). Line a baking sheet.",
+      "Place salmon and asparagus on sheet. Drizzle with oil, garlic, salt, pepper.",
+      "Roast for 12–15 minutes until salmon flakes easily.",
+      "Serve with lemon wedges."
+    ],
+    "category": "Dinner",
+    "diet": "Keto",
+    "time": 20
+  },
+  {
+    "id": 65,
+    "name": "Mushroom Risotto",
+    "origin": "intercontinental",
+    "serves": 2,
+    "image": "https://images.unsplash.com/photo-1476124369491-e7addf5db371?auto=format&fit=crop&w=400&q=80",
+    "nutrition": { "calories": 450, "protein": 12, "carbs": 62, "fat": 16 },
+    "substitutions": {
+      "Arborio rice": "Short-grain rice",
+      "Mushrooms": "Zucchini",
+      "Parmesan": "Vegan parmesan"
+    },
+    "ingredients": [
+      { "name": "Arborio Rice", "amount": 1, "unit": "cup" },
+      { "name": "Vegetable Broth (warm)", "amount": 4, "unit": "cups" },
+      { "name": "Mushrooms (sliced)", "amount": 200, "unit": "g" },
+      { "name": "Onion (diced)", "amount": 1, "unit": "pcs" },
+      { "name": "Garlic (minced)", "amount": 2, "unit": "cloves" },
+      { "name": "White Wine (optional)", "amount": 0.5, "unit": "cup" },
+      { "name": "Butter", "amount": 2, "unit": "tablespoons" },
+      { "name": "Grated Parmesan", "amount": 0.25, "unit": "cup" },
+      { "name": "Salt and Pepper", "amount": "to taste", "unit": "" }
+    ],
+    "steps": [
+      "In a pan, sauté mushrooms until browned. Set aside.",
+      "In a pot, melt butter. Sauté onion and garlic until soft.",
+      "Add rice and toast for 2 minutes.",
+      "Add wine, stir until absorbed. Then add broth 1/2 cup at a time, stirring constantly, until rice is creamy (about 20 minutes).",
+      "Stir in mushrooms and Parmesan. Season. Serve immediately."
+    ],
+    "category": "Dinner",
+    "diet": "Vegetarian",
+    "time": 35
+  },
+  {
+    "id": 66,
+    "name": "Chocolate Chip Pancakes (American)",
+    "origin": "intercontinental",
+    "serves": 2,
+    "image": "https://images.unsplash.com/photo-1528207776546-365bb710ee93?auto=format&fit=crop&w=400&q=80",
+    "nutrition": { "calories": 390, "protein": 8, "carbs": 58, "fat": 14 },
+    "substitutions": {
+      "All-purpose flour": "Whole wheat",
+      "Milk": "Almond milk",
+      "Chocolate chips": "Carob chips"
+    },
+    "ingredients": [
+      { "name": "All-Purpose Flour", "amount": 1, "unit": "cup" },
+      { "name": "Sugar", "amount": 2, "unit": "tablespoons" },
+      { "name": "Baking Powder", "amount": 1, "unit": "tablespoon" },
+      { "name": "Salt", "amount": 0.5, "unit": "teaspoon" },
+      { "name": "Milk", "amount": 1, "unit": "cup" },
+      { "name": "Egg", "amount": 1, "unit": "pcs" },
+      { "name": "Melted Butter", "amount": 2, "unit": "tablespoons" },
+      { "name": "Chocolate Chips", "amount": 0.5, "unit": "cup" }
+    ],
+    "steps": [
+      "Mix dry ingredients in a bowl.",
+      "Whisk milk, egg, and butter in another bowl.",
+      "Combine wet and dry (do not overmix). Fold in chocolate chips.",
+      "Cook on a greased griddle until bubbles form, then flip.",
+      "Serve with syrup."
+    ],
+    "category": "Breakfast",
+    "diet": "Vegetarian",
+    "time": 15
+  },
+  {
+    "id": 67,
+    "name": "Greek Salad",
+    "origin": "intercontinental",
+    "serves": 2,
+    "image": "https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=400&q=80",
+    "nutrition": { "calories": 220, "protein": 6, "carbs": 12, "fat": 17 },
+    "substitutions": {
+      "Feta": "Vegan feta",
+      "Kalamata olives": "Green olives",
+      "Cucumber": "Bell pepper"
+    },
+    "ingredients": [
+      { "name": "Chopped Romaine Lettuce", "amount": 2, "unit": "cups" },
+      { "name": "Cucumber (diced)", "amount": 1, "unit": "pcs" },
+      { "name": "Cherry Tomatoes", "amount": 1, "unit": "cup" },
+      { "name": "Red Onion (sliced)", "amount": 0.5, "unit": "pcs" },
+      { "name": "Kalamata Olives", "amount": 0.5, "unit": "cup" },
+      { "name": "Feta Cheese (cubed)", "amount": 0.5, "unit": "cup" },
+      { "name": "Olive Oil", "amount": 3, "unit": "tablespoons" },
+      { "name": "Red Wine Vinegar", "amount": 1, "unit": "tablespoon" },
+      { "name": "Dried Oregano", "amount": 1, "unit": "teaspoon" }
+    ],
+    "steps": [
+      "Combine lettuce, cucumber, tomatoes, onion, olives, and feta in a bowl.",
+      "Whisk oil, vinegar, and oregano. Pour over salad and toss.",
+      "Serve immediately."
+    ],
+    "category": "Lunch",
+    "diet": "Vegetarian",
+    "time": 10
+  },
+  {
+    "id": 68,
+    "name": "BBQ Chicken Pizza (American)",
+    "origin": "intercontinental",
+    "serves": 2,
+    "image": "https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?auto=format&fit=crop&w=400&q=80",
+    "nutrition": { "calories": 620, "protein": 28, "carbs": 72, "fat": 24 },
+    "substitutions": {
+      "Pizza dough": "Pre-made crust",
+      "Chicken": "Jackfruit",
+      "Mozzarella": "Vegan cheese"
+    },
+    "ingredients": [
+      { "name": "Pizza Dough", "amount": 1, "unit": "pcs" },
+      { "name": "BBQ Sauce", "amount": 0.5, "unit": "cup" },
+      { "name": "Shredded Cooked Chicken", "amount": 1, "unit": "cup" },
+      { "name": "Shredded Mozzarella", "amount": 1, "unit": "cup" },
+      { "name": "Red Onion (thinly sliced)", "amount": 0.25, "unit": "pcs" },
+      { "name": "Fresh Cilantro", "amount": "as desired", "unit": "" }
+    ],
+    "steps": [
+      "Preheat oven to 220°C (425°F).",
+      "Roll out dough on a baking sheet.",
+      "Spread BBQ sauce, then top with chicken, cheese, and onion.",
+      "Bake for 12–15 minutes until crust is golden.",
+      "Garnish with cilantro before serving."
+    ],
+    "category": "Dinner",
+    "diet": "None",
+    "time": 25
+  },
+  {
+    "id": 69,
+    "name": "Stuffed Bell Peppers",
+    "origin": "intercontinental",
+    "serves": 2,
+    "image": "https://images.unsplash.com/photo-1580651315530-69c8e002b5e1?auto=format&fit=crop&w=400&q=80",
+    "nutrition": { "calories": 340, "protein": 18, "carbs": 34, "fat": 14 },
+    "substitutions": {
+      "Ground beef": "Lentils",
+      "Rice": "Quinoa",
+      "Bell peppers": "Zucchini boats"
+    },
+    "ingredients": [
+      {
+        "name": "Large Bell Peppers (tops cut off, seeded)",
+        "amount": 4,
+        "unit": "pcs"
+      },
+      { "name": "Ground Beef", "amount": 500, "unit": "g" },
+      { "name": "Cooked Rice", "amount": 1, "unit": "cup" },
+      { "name": "Onion (diced)", "amount": 1, "unit": "pcs" },
+      { "name": "Garlic (minced)", "amount": 2, "unit": "cloves" },
+      { "name": "Canned Diced Tomatoes", "amount": 1, "unit": "can (14 oz)" },
+      { "name": "Shredded Cheese", "amount": 1, "unit": "cup" },
+      { "name": "Salt and Pepper", "amount": "to taste", "unit": "" }
+    ],
+    "steps": [
+      "Preheat oven to 190°C (375°F).",
+      "Brown beef with onion and garlic. Drain fat.",
+      "Stir in rice, tomatoes, salt, pepper, and half the cheese.",
+      "Stuff peppers with mixture. Place in baking dish.",
+      "Top with remaining cheese. Add 1/4 cup water to dish.",
+      "Cover and bake for 30 minutes, then uncover and bake 10 minutes more."
+    ],
+    "category": "Dinner",
+    "diet": "None",
+    "time": 50
+  },
+  {
+    "id": 70,
+    "name": "Lentil Soup",
+    "origin": "intercontinental",
+    "serves": 2,
+    "image": "https://images.unsplash.com/photo-1547592166-23ac45744acd?auto=format&fit=crop&w=400&q=80",
+    "nutrition": { "calories": 210, "protein": 12, "carbs": 32, "fat": 4 },
+    "substitutions": {
+      "Brown lentils": "Red lentils",
+      "Carrots": "Sweet potato",
+      "Vegetable broth": "Chicken broth"
+    },
+    "ingredients": [
+      { "name": "Brown Lentils (rinsed)", "amount": 1, "unit": "cup" },
+      { "name": "Onion (diced)", "amount": 1, "unit": "pcs" },
+      { "name": "Carrots (diced)", "amount": 2, "unit": "pcs" },
+      { "name": "Celery Stalks (diced)", "amount": 2, "unit": "pcs" },
+      { "name": "Garlic (minced)", "amount": 3, "unit": "cloves" },
+      { "name": "Vegetable Broth", "amount": 6, "unit": "cups" },
+      { "name": "Canned Diced Tomatoes", "amount": 1, "unit": "can (14 oz)" },
+      { "name": "Cumin", "amount": 1, "unit": "teaspoon" },
+      { "name": "Salt and Pepper", "amount": "to taste", "unit": "" },
+      { "name": "Olive Oil", "amount": 2, "unit": "tablespoons" }
+    ],
+    "steps": [
+      "Heat oil in a pot. Sauté onion, carrots, celery for 5 minutes.",
+      "Add garlic and cumin, cook for 1 minute.",
+      "Add lentils, broth, tomatoes, salt, pepper. Bring to boil.",
+      "Reduce heat and simmer for 25–30 minutes until lentils are soft.",
+      "Blend partially if desired. Serve with bread."
+    ],
+    "category": "Lunch",
+    "diet": "Vegan",
+    "time": 40
+  },
+  {
+    "id": 71,
+    "name": "Egg Fried Rice",
+    "origin": "intercontinental",
+    "serves": 2,
+    "image": "https://images.unsplash.com/photo-1568298983068-57c7d0d5e8f8?auto=format&fit=crop&w=400&q=80",
+    "nutrition": { "calories": 310, "protein": 12, "carbs": 42, "fat": 10 },
+    "substitutions": {
+      "Eggs": "Tofu scramble",
+      "Day-old rice": "Fresh rice (cooled)",
+      "Soy sauce": "Coconut aminos"
+    },
+    "ingredients": [
+      { "name": "Cooked Rice (cold)", "amount": 3, "unit": "cups" },
+      { "name": "Eggs (beaten)", "amount": 3, "unit": "pcs" },
+      { "name": "Frozen Peas and Carrots", "amount": 1, "unit": "cup" },
+      { "name": "Green Onions (sliced)", "amount": 2, "unit": "pcs" },
+      { "name": "Soy Sauce", "amount": 2, "unit": "tablespoons" },
+      { "name": "Vegetable Oil", "amount": 1, "unit": "tablespoon" },
+      { "name": "Salt and Pepper", "amount": "to taste", "unit": "" }
+    ],
+    "steps": [
+      "Heat oil in a wok. Scramble eggs until just set. Remove.",
+      "In same wok, add peas and carrots. Stir-fry for 2 minutes.",
+      "Add rice and soy sauce. Stir-fry for 3–4 minutes.",
+      "Return eggs to wok. Add green onions. Toss well.",
+      "Serve hot."
+    ],
+    "category": "Lunch",
+    "diet": "Vegetarian",
+    "time": 15
+  },
+  {
+    "id": 72,
+    "name": "Pumpkin Soup",
+    "origin": "local",
+    "serves": 2,
+    "image": "https://images.unsplash.com/photo-1566252003355-4e5b7c2c6f1a?auto=format&fit=crop&w=400&q=80",
+    "nutrition": { "calories": 180, "protein": 4, "carbs": 24, "fat": 8 },
+    "substitutions": {
+      "Pumpkin": "Butternut squash",
+      "Coconut milk": "Heavy cream",
+      "Vegetable broth": "Chicken broth"
+    },
+    "ingredients": [
+      { "name": "Pumpkin (peeled, cubed)", "amount": 1, "unit": "kg" },
+      { "name": "Onion (diced)", "amount": 1, "unit": "pcs" },
+      { "name": "Garlic (minced)", "amount": 2, "unit": "cloves" },
+      { "name": "Vegetable Broth", "amount": 4, "unit": "cups" },
+      { "name": "Coconut Milk", "amount": 0.5, "unit": "cup" },
+      { "name": "Olive Oil", "amount": 2, "unit": "tablespoons" },
+      { "name": "Salt and Pepper", "amount": "to taste", "unit": "" },
+      {
+        "name": "Pumpkin Seeds for garnish",
+        "amount": "as desired",
+        "unit": ""
+      }
+    ],
+    "steps": [
+      "Heat oil in a pot. Sauté onion and garlic until soft.",
+      "Add pumpkin and broth. Bring to boil, then simmer for 20 minutes until pumpkin is tender.",
+      "Blend until smooth using an immersion blender.",
+      "Stir in coconut milk, salt, pepper. Heat through.",
+      "Serve with pumpkin seeds."
+    ],
+    "category": "Lunch",
+    "diet": "Vegan",
+    "time": 35
+  },
+  {
+    "id": 73,
+    "name": "Baked Ziti",
+    "origin": "intercontinental",
+    "serves": 2,
+    "image": "https://images.unsplash.com/photo-1574894709920-11b28e7367e3?auto=format&fit=crop&w=400&q=80",
+    "nutrition": { "calories": 520, "protein": 24, "carbs": 58, "fat": 22 },
+    "substitutions": {
+      "Ziti pasta": "Penne",
+      "Ricotta": "Cottage cheese",
+      "Ground beef": "Plant-based crumbles"
+    },
+    "ingredients": [
+      { "name": "Ziti Pasta", "amount": 400, "unit": "g" },
+      { "name": "Ground Beef", "amount": 500, "unit": "g" },
+      { "name": "Marinara Sauce", "amount": 1, "unit": "jar (24 oz)" },
+      { "name": "Ricotta Cheese", "amount": 1, "unit": "cup" },
+      { "name": "Shredded Mozzarella", "amount": 2, "unit": "cups" },
+      { "name": "Grated Parmesan", "amount": 0.5, "unit": "cup" },
+      { "name": "Egg", "amount": 1, "unit": "pcs" },
+      { "name": "Salt and Pepper", "amount": "to taste", "unit": "" }
+    ],
+    "steps": [
+      "Preheat oven to 190°C (375°F).",
+      "Cook pasta until al dente. Drain.",
+      "Brown ground beef, drain fat. Stir in marinara sauce.",
+      "Mix ricotta, egg, Parmesan, salt, and pepper.",
+      "In a baking dish, layer: half pasta, half ricotta mixture, half meat sauce, half mozzarella. Repeat.",
+      "Bake for 20–25 minutes until bubbly."
+    ],
+    "category": "Dinner",
+    "diet": "None",
+    "time": 45
+  },
+  {
+    "id": 74,
+    "name": "Cobb Salad",
+    "origin": "intercontinental",
+    "serves": 2,
+    "image": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=400&q=80",
+    "nutrition": { "calories": 450, "protein": 28, "carbs": 14, "fat": 32 },
+    "substitutions": {
+      "Bacon": "Turkey bacon",
+      "Blue cheese": "Feta",
+      "Chicken": "Tofu"
+    },
+    "ingredients": [
+      { "name": "Romaine Lettuce (chopped)", "amount": 2, "unit": "cups" },
+      { "name": "Cooked Chicken (diced)", "amount": 1, "unit": "cup" },
+      { "name": "Hard-Boiled Eggs (chopped)", "amount": 2, "unit": "pcs" },
+      { "name": "Bacon (cooked, crumbled)", "amount": 4, "unit": "slices" },
+      { "name": "Avocado (diced)", "amount": 1, "unit": "pcs" },
+      { "name": "Cherry Tomatoes", "amount": 0.5, "unit": "cup" },
+      { "name": "Blue Cheese Crumbles", "amount": 0.25, "unit": "cup" },
+      {
+        "name": "Ranch or Blue Cheese Dressing",
+        "amount": "as desired",
+        "unit": ""
+      }
+    ],
+    "steps": [
+      "Arrange lettuce on a plate.",
+      "Arrange chicken, eggs, bacon, avocado, tomatoes, and blue cheese in rows on top.",
+      "Serve with dressing on the side."
+    ],
+    "category": "Lunch",
+    "diet": "None",
+    "time": 15
+  },
+  {
+    "id": 75,
+    "name": "Vegetable Stir-fry with Tofu",
+    "origin": "intercontinental",
+    "serves": 2,
+    "image": "https://images.unsplash.com/photo-1585515325310-0e822a1c9bde?auto=format&fit=crop&w=400&q=80",
+    "nutrition": { "calories": 320, "protein": 16, "carbs": 28, "fat": 18 },
+    "substitutions": {
+      "Tofu": "Tempeh",
+      "Broccoli": "Cauliflower",
+      "Soy sauce": "Tamari"
+    },
+    "ingredients": [
+      { "name": "Firm Tofu (cubed)", "amount": 300, "unit": "g" },
+      {
+        "name": "Mixed Vegetables (broccoli, bell pepper, carrots)",
+        "amount": 2,
+        "unit": "cups"
+      },
+      { "name": "Soy Sauce", "amount": 2, "unit": "tablespoons" },
+      { "name": "Hoisin Sauce", "amount": 1, "unit": "tablespoon" },
+      { "name": "Sesame Oil", "amount": 1, "unit": "teaspoon" },
+      { "name": "Vegetable Oil", "amount": 2, "unit": "tablespoons" },
+      { "name": "Garlic (minced)", "amount": 2, "unit": "cloves" },
+      { "name": "Ginger (grated)", "amount": 1, "unit": "teaspoon" }
+    ],
+    "steps": [
+      "Press tofu and cube. Pat dry.",
+      "Heat oil in wok. Fry tofu until golden. Remove.",
+      "Add garlic and ginger, stir for 30 seconds.",
+      "Add vegetables and stir-fry for 3 minutes.",
+      "Return tofu. Add soy sauce, hoisin, sesame oil. Toss and cook 2 minutes.",
+      "Serve with rice."
+    ],
+    "category": "Dinner",
+    "diet": "Vegan",
+    "time": 20
+  },
+  {
+    "id": 76,
+    "name": "Banana Bread",
+    "origin": "intercontinental",
+    "serves": 2,
+    "image": "https://images.unsplash.com/photo-1601050690591-5c7b3b2a1e2a?auto=format&fit=crop&w=400&q=80",
+    "nutrition": { "calories": 290, "protein": 5, "carbs": 48, "fat": 9 },
+    "substitutions": {
+      "All-purpose flour": "Whole wheat",
+      "Butter": "Coconut oil",
+      "Eggs": "Flax eggs"
+    },
+    "ingredients": [
+      { "name": "Ripe Bananas (mashed)", "amount": 3, "unit": "pcs" },
+      { "name": "Melted Butter", "amount": 0.5, "unit": "cup" },
+      { "name": "Sugar", "amount": 0.75, "unit": "cup" },
+      { "name": "Eggs", "amount": 2, "unit": "pcs" },
+      { "name": "Vanilla Extract", "amount": 1, "unit": "teaspoon" },
+      { "name": "All-Purpose Flour", "amount": 1.5, "unit": "cups" },
+      { "name": "Baking Soda", "amount": 1, "unit": "teaspoon" },
+      { "name": "Salt", "amount": 0.5, "unit": "teaspoon" }
+    ],
+    "steps": [
+      "Preheat oven to 175°C (350°F). Grease a loaf pan.",
+      "Mix mashed bananas, butter, sugar, eggs, vanilla.",
+      "In another bowl, whisk flour, baking soda, salt.",
+      "Combine wet and dry. Do not overmix.",
+      "Pour into pan. Bake for 50–60 minutes."
+    ],
+    "category": "Breakfast",
+    "diet": "Vegetarian",
+    "time": 70
+  },
+  {
+    "id": 77,
+    "name": "Chicken Caesar Salad",
+    "origin": "intercontinental",
+    "serves": 2,
+    "image": "https://images.unsplash.com/photo-1550305083-4e5c1e2c6e3a?auto=format&fit=crop&w=400&q=80",
+    "nutrition": { "calories": 410, "protein": 32, "carbs": 14, "fat": 25 },
+    "substitutions": {
+      "Chicken": "Tofu or chickpeas",
+      "Caesar dressing": "Vegan caesar",
+      "Parmesan": "Nutritional yeast"
+    },
+    "ingredients": [
+      { "name": "Romaine Lettuce (chopped)", "amount": 2, "unit": "cups" },
+      { "name": "Cooked Chicken (sliced)", "amount": 1, "unit": "cup" },
+      { "name": "Croutons", "amount": 0.25, "unit": "cup" },
+      { "name": "Caesar Dressing", "amount": 2, "unit": "tablespoons" },
+      { "name": "Grated Parmesan", "amount": 2, "unit": "tablespoons" }
+    ],
+    "steps": [
+      "Toss lettuce with dressing in a bowl.",
+      "Top with chicken, croutons, and Parmesan. Serve."
+    ],
+    "category": "Lunch",
+    "diet": "None",
+    "time": 10
+  },
+  {
+    "id": 78,
+    "name": "Sweet and Sour Chicken",
+    "origin": "intercontinental",
+    "serves": 2,
+    "image": "https://images.unsplash.com/photo-1525755662778-989d0524087e?auto=format&fit=crop&w=400&q=80",
+    "nutrition": { "calories": 470, "protein": 26, "carbs": 52, "fat": 18 },
+    "substitutions": {
+      "Chicken": "Tofu",
+      "Pineapple": "Mango",
+      "White vinegar": "Rice vinegar"
+    },
+    "ingredients": [
+      { "name": "Chicken Breast (cubed)", "amount": 500, "unit": "g" },
+      { "name": "Cornstarch", "amount": 0.5, "unit": "cup" },
+      { "name": "Eggs (beaten)", "amount": 2, "unit": "pcs" },
+      { "name": "Oil for frying", "amount": "as needed", "unit": "" },
+      { "name": "Bell Pepper (chopped)", "amount": 1, "unit": "pcs" },
+      { "name": "Onion (chopped)", "amount": 1, "unit": "pcs" },
+      { "name": "Pineapple Chunks", "amount": 1, "unit": "cup" },
+      { "name": "Sugar", "amount": 0.5, "unit": "cup" },
+      { "name": "White Vinegar", "amount": 0.33, "unit": "cup" },
+      { "name": "Ketchup", "amount": 0.25, "unit": "cup" },
+      { "name": "Soy Sauce", "amount": 1, "unit": "tablespoon" }
+    ],
+    "steps": [
+      "Coat chicken in cornstarch, then dip in egg.",
+      "Fry in hot oil until golden. Drain.",
+      "In a pan, cook bell pepper and onion for 2 minutes.",
+      "Add sauce ingredients and pineapple. Simmer until thick.",
+      "Add fried chicken and toss to coat. Serve with rice."
+    ],
+    "category": "Dinner",
+    "diet": "None",
+    "time": 30
+  },
+  {
+    "id": 79,
+    "name": "Oatmeal with Berries",
+    "origin": "local",
+    "serves": 2,
+    "image": "https://images.unsplash.com/photo-1511690743698-d9d85f2fbf38?auto=format&fit=crop&w=400&q=80",
+    "nutrition": { "calories": 280, "protein": 10, "carbs": 48, "fat": 6 },
+    "substitutions": {
+      "Rolled oats": "Steel-cut oats",
+      "Mixed berries": "Banana or apple",
+      "Milk": "Water"
+    },
+    "ingredients": [
+      { "name": "Rolled Oats", "amount": 1, "unit": "cup" },
+      { "name": "Milk or Water", "amount": 2, "unit": "cups" },
+      { "name": "Mixed Berries (fresh or frozen)", "amount": 1, "unit": "cup" },
+      { "name": "Honey or Maple Syrup", "amount": 1, "unit": "tablespoon" },
+      { "name": "Chopped Nuts (optional)", "amount": 0.25, "unit": "cup" }
+    ],
+    "steps": [
+      "In a pot, bring milk to a simmer. Add oats, reduce heat, cook 5 minutes.",
+      "Stir in berries and honey. Cook 2 more minutes.",
+      "Top with nuts. Serve warm."
+    ],
+    "category": "Breakfast",
+    "diet": "Vegetarian",
+    "time": 10
+  },
+  {
+    "id": 80,
+    "name": "Fish Tacos with Slaw",
+    "origin": "intercontinental",
+    "serves": 2,
+    "image": "https://images.unsplash.com/photo-1551504734-5ee1c4a1479b?auto=format&fit=crop&w=400&q=80",
+    "nutrition": { "calories": 390, "protein": 22, "carbs": 36, "fat": 18 },
+    "substitutions": {
+      "White fish": "Tilapia or tofu",
+      "Corn tortillas": "Flour tortillas",
+      "Chipotle mayo": "Vegan mayo"
+    },
+    "ingredients": [
+      { "name": "White Fish (cod or tilapia)", "amount": 500, "unit": "g" },
+      { "name": "Chili Powder", "amount": 1, "unit": "teaspoon" },
+      { "name": "Cumin", "amount": 0.5, "unit": "teaspoon" },
+      { "name": "Corn Tortillas", "amount": 8, "unit": "pcs" },
+      { "name": "Shredded Cabbage", "amount": 2, "unit": "cups" },
+      { "name": "Sour Cream", "amount": 0.25, "unit": "cup" },
+      { "name": "Mayonnaise", "amount": 0.25, "unit": "cup" },
+      { "name": "Lime (juiced)", "amount": 1, "unit": "pcs" },
+      { "name": "Salt and Pepper", "amount": "to taste", "unit": "" }
+    ],
+    "steps": [
+      "Season fish with chili powder, cumin, salt, pepper.",
+      "Pan-fry fish in oil for 3–4 minutes per side. Flake.",
+      "Whisk sour cream, mayo, lime juice to make sauce.",
+      "Warm tortillas. Assemble: fish, cabbage, sauce.",
+      "Serve with extra lime."
+    ],
+    "category": "Dinner",
+    "diet": "None",
+    "time": 20
+  },
+  {
+    "id": 81,
+    "name": "Zucchini Noodles with Pesto",
+    "origin": "local",
+    "serves": 2,
+    "image": "https://images.unsplash.com/photo-1563379926898-05f4575a45d8?auto=format&fit=crop&w=400&q=80",
+    "nutrition": { "calories": 250, "protein": 6, "carbs": 12, "fat": 20 },
+    "substitutions": {
+      "Zucchini": "Yellow squash",
+      "Pesto": "Tomato sauce",
+      "Parmesan": "Vegan parmesan"
+    },
+    "ingredients": [
+      { "name": "Zucchinis (spiralized)", "amount": 4, "unit": "medium" },
+      { "name": "Basil Pesto", "amount": 0.5, "unit": "cup" },
+      { "name": "Olive Oil", "amount": 2, "unit": "tablespoons" },
+      { "name": "Cherry Tomatoes (halved)", "amount": 0.25, "unit": "cup" },
+      { "name": "Salt and Pepper", "amount": "to taste", "unit": "" },
+      { "name": "Fresh Basil", "amount": "as desired", "unit": "" }
+    ],
+    "steps": [
+      "Heat oil in a pan. Sauté zucchini noodles for 2–3 minutes (do not overcook).",
+      "Add pesto and cherry tomatoes. Toss for 1 minute.",
+      "Season with salt, pepper, and fresh basil. Serve immediately."
+    ],
+    "category": "Dinner",
+    "diet": "Vegetarian",
+    "time": 10
+  },
+  {
+    "id": 82,
+    "name": "Butternut Squash Risotto",
+    "origin": "intercontinental",
+    "serves": 2,
+    "image": "https://images.unsplash.com/photo-1476124369491-e7addf5db371?auto=format&fit=crop&w=400&q=80",
+    "nutrition": { "calories": 420, "protein": 10, "carbs": 68, "fat": 12 },
+    "substitutions": {
+      "Butternut squash": "Pumpkin",
+      "Arborio rice": "Pearl barley",
+      "Vegetable broth": "Chicken broth"
+    },
+    "ingredients": [
+      { "name": "Arborio Rice", "amount": 1, "unit": "cup" },
+      {
+        "name": "Butternut Squash (cubed, roasted)",
+        "amount": 1,
+        "unit": "cup"
+      },
+      { "name": "Vegetable Broth (warm)", "amount": 4, "unit": "cups" },
+      { "name": "Onion (diced)", "amount": 1, "unit": "pcs" },
+      { "name": "Butter", "amount": 2, "unit": "tablespoons" },
+      { "name": "White Wine (optional)", "amount": 0.5, "unit": "cup" },
+      { "name": "Parmesan", "amount": 0.25, "unit": "cup" },
+      { "name": "Salt and Pepper", "amount": "to taste", "unit": "" }
+    ],
+    "steps": [
+      "Roast squash cubes at 200°C for 20 minutes.",
+      "Melt butter in a pan. Sauté onion until soft.",
+      "Add rice and toast for 2 minutes. Add wine and stir until absorbed.",
+      "Add broth 1/2 cup at a time, stirring, until rice is creamy (20 minutes).",
+      "Stir in roasted squash and Parmesan. Season. Serve."
+    ],
+    "category": "Dinner",
+    "diet": "Vegetarian",
+    "time": 45
+  },
+  {
+    "id": 83,
+    "name": "Eggplant Parmesan",
+    "origin": "intercontinental",
+    "serves": 2,
+    "image": "https://images.unsplash.com/photo-1544027993-37dbfe43562a?auto=format&fit=crop&w=400&q=80",
+    "nutrition": { "calories": 490, "protein": 18, "carbs": 38, "fat": 28 },
+    "substitutions": {
+      "Eggplant": "Zucchini",
+      "Mozzarella": "Vegan cheese",
+      "Breadcrumbs": "Almond flour"
+    },
+    "ingredients": [
+      {
+        "name": "Eggplants (sliced into 1/2-inch rounds)",
+        "amount": 2,
+        "unit": "large"
+      },
+      { "name": "Eggs (beaten)", "amount": 2, "unit": "pcs" },
+      { "name": "Breadcrumbs", "amount": 1, "unit": "cup" },
+      { "name": "Marinara Sauce", "amount": 1, "unit": "cup" },
+      { "name": "Shredded Mozzarella", "amount": 2, "unit": "cups" },
+      { "name": "Parmesan", "amount": 0.5, "unit": "cup" },
+      { "name": "Oil for frying", "amount": "as needed", "unit": "" }
+    ],
+    "steps": [
+      "Preheat oven to 190°C (375°F).",
+      "Dip eggplant in egg, then breadcrumbs. Fry until golden.",
+      "Layer in baking dish: sauce, eggplant, mozzarella, Parmesan. Repeat.",
+      "Bake for 25 minutes until bubbly."
+    ],
+    "category": "Dinner",
+    "diet": "Vegetarian",
+    "time": 50
+  },
+  {
+    "id": 84,
+    "name": "Cajun Shrimp and Sausage Skillet",
+    "origin": "intercontinental",
+    "serves": 2,
+    "image": "https://images.unsplash.com/photo-1598515214211-89d3c73ae83b?auto=format&fit=crop&w=400&q=80",
+    "nutrition": { "calories": 480, "protein": 32, "carbs": 14, "fat": 32 },
+    "substitutions": {
+      "Shrimp": "Chicken",
+      "Andouille sausage": "Smoked tofu sausage",
+      "Cajun seasoning": "Paprika + cayenne + garlic powder"
+    },
+    "ingredients": [
+      { "name": "Shrimp (peeled)", "amount": 300, "unit": "g" },
+      { "name": "Andouille Sausage (sliced)", "amount": 200, "unit": "g" },
+      { "name": "Bell Pepper (sliced)", "amount": 1, "unit": "pcs" },
+      { "name": "Onion (sliced)", "amount": 1, "unit": "pcs" },
+      { "name": "Cajun Seasoning", "amount": 2, "unit": "tablespoons" },
+      { "name": "Butter", "amount": 2, "unit": "tablespoons" },
+      { "name": "Chicken Broth", "amount": 0.5, "unit": "cup" }
+    ],
+    "steps": [
+      "Season shrimp with half the Cajun spice.",
+      "Melt butter in a skillet. Cook sausage until browned. Remove.",
+      "Cook shrimp for 2 minutes per side. Remove.",
+      "Sauté bell pepper and onion for 3 minutes. Add remaining spice.",
+      "Add broth, then return sausage and shrimp. Simmer for 2 minutes. Serve over rice."
+    ],
+    "category": "Dinner",
+    "diet": "None",
+    "time": 25
+  },
+  {
+    "id": 85,
+    "name": "Fruit Smoothie",
+    "origin": "local",
+    "serves": 2,
+    "image": "https://images.unsplash.com/photo-1511690743698-d9d85f2fbf38?auto=format&fit=crop&w=400&q=80",
+    "nutrition": { "calories": 190, "protein": 5, "carbs": 38, "fat": 3 },
+    "substitutions": {
+      "Banana": "Mango",
+      "Strawberries": "Blueberries",
+      "Yogurt": "Coconut yogurt"
+    },
+    "ingredients": [
+      { "name": "Banana", "amount": 1, "unit": "pcs" },
+      { "name": "Strawberries (fresh or frozen)", "amount": 1, "unit": "cup" },
+      { "name": "Yogurt", "amount": 0.5, "unit": "cup" },
+      { "name": "Orange Juice", "amount": 0.5, "unit": "cup" },
+      { "name": "Honey (optional)", "amount": 1, "unit": "tablespoon" }
+    ],
+    "steps": [
+      "Blend all ingredients until smooth. Add more liquid if needed. Serve cold."
+    ],
+    "category": "Breakfast",
+    "diet": "Vegetarian",
+    "time": 5
+  },
+  {
+    "id": 86,
+    "name": "Chicken Pot Pie",
+    "origin": "intercontinental",
+    "serves": 2,
+    "image": "https://images.unsplash.com/photo-1543362906-dfc1279e9afc?auto=format&fit=crop&w=400&q=80",
+    "nutrition": { "calories": 520, "protein": 24, "carbs": 44, "fat": 28 },
+    "substitutions": {
+      "Chicken": "Mushrooms",
+      "Pie crust": "Puff pastry",
+      "Heavy cream": "Milk"
+    },
+    "ingredients": [
+      { "name": "Cooked Chicken (diced)", "amount": 2, "unit": "cups" },
+      { "name": "Frozen Peas and Carrots", "amount": 1, "unit": "cup" },
+      { "name": "Butter", "amount": 0.25, "unit": "cup" },
+      { "name": "Flour", "amount": 0.25, "unit": "cup" },
+      { "name": "Chicken Broth", "amount": 2, "unit": "cups" },
+      { "name": "Milk", "amount": 0.5, "unit": "cup" },
+      { "name": "Salt and Pepper", "amount": "to taste", "unit": "" },
+      { "name": "Pie Crust (top and bottom)", "amount": 1, "unit": "pcs" }
+    ],
+    "steps": [
+      "Preheat oven to 190°C (375°F).",
+      "Melt butter, whisk in flour, cook 1 minute. Slowly add broth and milk, whisk until thickened.",
+      "Add chicken, peas, carrots, salt, pepper.",
+      "Pour into pie dish lined with bottom crust. Cover with top crust, seal edges, cut vents.",
+      "Bake for 30–35 minutes until golden."
+    ],
+    "category": "Dinner",
+    "diet": "None",
+    "time": 55
+  },
+  {
+    "id": 87,
+    "name": "Greek Yogurt Parfait",
+    "origin": "local",
+    "serves": 2,
+    "image": "https://images.unsplash.com/photo-1511690743698-d9d85f2fbf38?auto=format&fit=crop&w=400&q=80",
+    "nutrition": { "calories": 280, "protein": 15, "carbs": 42, "fat": 7 },
+    "substitutions": {
+      "Greek yogurt": "Vegan yogurt",
+      "Granola": "Nuts and seeds",
+      "Berries": "Sliced banana"
+    },
+    "ingredients": [
+      { "name": "Greek Yogurt", "amount": 1, "unit": "cup" },
+      { "name": "Granola", "amount": 0.5, "unit": "cup" },
+      { "name": "Mixed Berries", "amount": 0.5, "unit": "cup" },
+      { "name": "Honey", "amount": 1, "unit": "tablespoon" }
+    ],
+    "steps": [
+      "Layer half the yogurt in a glass, then half the granola and berries. Repeat. Drizzle with honey."
+    ],
+    "category": "Breakfast",
+    "diet": "Vegetarian",
+    "time": 5
+  },
+  {
+    "id": 88,
+    "name": "Lamb Kofta Kebabs",
+    "origin": "intercontinental",
+    "serves": 2,
+    "image": "https://images.unsplash.com/photo-1598515214211-89d3c73ae83b?auto=format&fit=crop&w=400&q=80",
+    "nutrition": { "calories": 340, "protein": 22, "carbs": 8, "fat": 24 },
+    "substitutions": {
+      "Lamb": "Ground beef or Beyond Meat",
+      "Coriander": "Parsley",
+      "Tzatziki": "Vegan yogurt sauce"
+    },
+    "ingredients": [
+      { "name": "Ground Lamb", "amount": 500, "unit": "g" },
+      { "name": "Onion (grated)", "amount": 1, "unit": "pcs" },
+      { "name": "Garlic (minced)", "amount": 3, "unit": "cloves" },
+      { "name": "Fresh Parsley (chopped)", "amount": 0.25, "unit": "cup" },
+      { "name": "Cumin", "amount": 1, "unit": "teaspoon" },
+      { "name": "Coriander", "amount": 1, "unit": "teaspoon" },
+      { "name": "Cinnamon", "amount": 0.5, "unit": "teaspoon" },
+      { "name": "Salt and Pepper", "amount": "to taste", "unit": "" },
+      {
+        "name": "Tzatziki Sauce for serving",
+        "amount": "as desired",
+        "unit": ""
+      }
+    ],
+    "steps": [
+      "Mix all ingredients (except tzatziki) in a bowl. Knead well.",
+      "Form into 8 sausage-shaped kebabs around skewers.",
+      "Grill or pan-fry over medium-high heat for 10–12 minutes, turning.",
+      "Serve with tzatziki and flatbread."
+    ],
+    "category": "Dinner",
+    "diet": "None",
+    "time": 25
+  },
+  {
+    "id": 89,
+    "name": "Spinach and Ricotta Stuffed Shells",
+    "origin": "intercontinental",
+    "serves": 2,
+    "image": "https://images.unsplash.com/photo-1574894709920-11b28e7367e3?auto=format&fit=crop&w=400&q=80",
+    "nutrition": { "calories": 460, "protein": 22, "carbs": 48, "fat": 20 },
+    "substitutions": {
+      "Jumbo shells": "Lasagna sheets",
+      "Ricotta": "Tofu ricotta",
+      "Spinach": "Kale"
+    },
+    "ingredients": [
+      { "name": "Jumbo Pasta Shells", "amount": 20, "unit": "pcs" },
+      { "name": "Ricotta Cheese", "amount": 2, "unit": "cups" },
+      {
+        "name": "Chopped Spinach (cooked, squeezed)",
+        "amount": 1,
+        "unit": "cup"
+      },
+      { "name": "Shredded Mozzarella", "amount": 1, "unit": "cup" },
+      { "name": "Parmesan", "amount": 0.5, "unit": "cup" },
+      { "name": "Egg", "amount": 1, "unit": "pcs" },
+      { "name": "Marinara Sauce", "amount": 2, "unit": "cups" }
+    ],
+    "steps": [
+      "Preheat oven to 190°C (375°F). Cook shells until al dente. Drain.",
+      "Mix ricotta, spinach, 1/2 cup mozzarella, Parmesan, egg, salt, pepper.",
+      "Stuff shells with mixture. Spread 1 cup sauce in baking dish, arrange shells, top with remaining sauce and mozzarella.",
+      "Bake covered for 20 minutes, then uncovered for 10 minutes."
+    ],
+    "category": "Dinner",
+    "diet": "Vegetarian",
+    "time": 50
+  },
+  {
+    "id": 90,
+    "name": "Beef Bulgogi (korean)",
+    "origin": "intercontinental",
+    "serves": 2,
+    "image": "https://images.unsplash.com/photo-1585515325310-0e822a1c9bde?auto=format&fit=crop&w=400&q=80",
+    "nutrition": { "calories": 380, "protein": 28, "carbs": 22, "fat": 20 },
+    "substitutions": {
+      "Beef sirloin": "Portobello mushrooms",
+      "Asian pear": "Apple",
+      "Soy sauce": "Coconut aminos"
+    },
+    "ingredients": [
+      { "name": "Beef Sirloin (thinly sliced)", "amount": 500, "unit": "g" },
+      { "name": "Soy Sauce", "amount": 0.5, "unit": "cup" },
+      { "name": "Brown Sugar", "amount": 2, "unit": "tablespoons" },
+      { "name": "Asian Pear (grated)", "amount": 1, "unit": "pcs" },
+      { "name": "Garlic (minced)", "amount": 4, "unit": "cloves" },
+      { "name": "Sesame Oil", "amount": 1, "unit": "tablespoon" },
+      { "name": "Vegetable Oil", "amount": 1, "unit": "tablespoon" },
+      { "name": "Onion (sliced)", "amount": 1, "unit": "pcs" },
+      { "name": "Green Onions for garnish", "amount": "as desired", "unit": "" }
+    ],
+    "steps": [
+      "Mix soy sauce, sugar, pear, garlic, sesame oil to make marinade.",
+      "Marinate beef for 30 minutes.",
+      "Heat vegetable oil in a wok. Stir-fry onion for 1 minute.",
+      "Add beef and marinade. Cook until beef is caramelized (about 5 minutes).",
+      "Garnish with green onions. Serve with rice."
+    ],
+    "category": "Dinner",
+    "diet": "None",
+    "time": 45
+  },
+  {
+    "id": 91,
+    "name": "Chicken Fajitas",
+    "origin": "intercontinental",
+    "serves": 2,
+    "image": "https://images.unsplash.com/photo-1551504734-5ee1c4a1479b?auto=format&fit=crop&w=400&q=80",
+    "nutrition": { "calories": 420, "protein": 32, "carbs": 28, "fat": 20 },
+    "substitutions": {
+      "Chicken": "Seitan or tofu",
+      "Bell peppers": "Poblano peppers",
+      "Sour cream": "Cashew cream"
+    },
+    "ingredients": [
+      { "name": "Chicken Breast (sliced)", "amount": 500, "unit": "g" },
+      { "name": "Bell Pepper (sliced)", "amount": 1, "unit": "pcs" },
+      { "name": "Onion (sliced)", "amount": 1, "unit": "pcs" },
+      { "name": "Fajita Seasoning", "amount": 2, "unit": "tablespoons" },
+      { "name": "Oil", "amount": 2, "unit": "tablespoons" },
+      { "name": "Flour Tortillas", "amount": "as needed", "unit": "" },
+      {
+        "name": "Toppings: salsa, sour cream, avocado",
+        "amount": "as desired",
+        "unit": ""
+      }
+    ],
+    "steps": [
+      "Toss chicken, peppers, onion with oil and seasoning.",
+      "Heat a skillet over high heat. Cook everything until chicken is done and veggies are charred (about 8 minutes).",
+      "Serve with warm tortillas and toppings."
+    ],
+    "category": "Dinner",
+    "diet": "None",
+    "time": 20
+  },
+  {
+    "id": 92,
+    "name": "Chana Masala (Chickpea Curry)",
+    "origin": "intercontinental",
+    "serves": 2,
+    "image": "https://images.unsplash.com/photo-1505253758473-96b7015fcd40?auto=format&fit=crop&w=400&q=80",
+    "nutrition": { "calories": 280, "protein": 12, "carbs": 42, "fat": 8 },
+    "substitutions": {
+      "Chickpeas": "Kidney beans",
+      "Ghee": "Vegetable oil",
+      "Amchur": "Lemon juice"
+    },
+    "ingredients": [
+      {
+        "name": "Canned Chickpeas (drained)",
+        "amount": 2,
+        "unit": "cans (15 oz each)"
+      },
+      { "name": "Onion (diced)", "amount": 1, "unit": "pcs" },
+      { "name": "Tomatoes (pureed)", "amount": 2, "unit": "pcs" },
+      { "name": "Ginger-Garlic Paste", "amount": 1, "unit": "tablespoon" },
+      { "name": "Cumin Seeds", "amount": 1, "unit": "teaspoon" },
+      { "name": "Coriander Powder", "amount": 1, "unit": "teaspoon" },
+      { "name": "Turmeric", "amount": 0.5, "unit": "teaspoon" },
+      { "name": "Garam Masala", "amount": 1, "unit": "teaspoon" },
+      { "name": "Oil", "amount": 2, "unit": "tablespoons" },
+      { "name": "Salt", "amount": "to taste", "unit": "" },
+      { "name": "Fresh Cilantro", "amount": "as desired", "unit": "" }
+    ],
+    "steps": [
+      "Heat oil. Add cumin seeds, then onion. Sauté until golden.",
+      "Add ginger-garlic paste, cook 1 minute. Add tomato puree, cook until oil separates.",
+      "Add coriander, turmeric, garam masala, salt. Cook 1 minute.",
+      "Add chickpeas and 1 cup water. Simmer for 10 minutes.",
+      "Mash some chickpeas to thicken. Garnish with cilantro. Serve with rice or naan."
+    ],
+    "category": "Dinner",
+    "diet": "Vegan",
+    "time": 25
+  },
+  {
+    "id": 93,
+    "name": "Stuffed Portobello Mushrooms",
+    "origin": "local",
+    "serves": 2,
+    "image": "https://images.unsplash.com/photo-1601050690591-5c7b3b2a1e2a?auto=format&fit=crop&w=400&q=80",
+    "nutrition": { "calories": 210, "protein": 8, "carbs": 14, "fat": 14 },
+    "substitutions": {
+      "Portobello": "Large cremini",
+      "Feta": "Vegan cheese",
+      "Breadcrumbs": "Panko"
+    },
+    "ingredients": [
+      {
+        "name": "Large Portobello Mushrooms (stems removed)",
+        "amount": 4,
+        "unit": "pcs"
+      },
+      { "name": "Feta Cheese (crumbled)", "amount": 0.5, "unit": "cup" },
+      { "name": "Breadcrumbs", "amount": 0.25, "unit": "cup" },
+      { "name": "Garlic (minced)", "amount": 2, "unit": "cloves" },
+      { "name": "Olive Oil", "amount": 2, "unit": "tablespoons" },
+      { "name": "Balsamic Vinegar", "amount": 1, "unit": "tablespoon" },
+      { "name": "Salt and Pepper", "amount": "to taste", "unit": "" },
+      { "name": "Fresh Parsley", "amount": "as desired", "unit": "" }
+    ],
+    "steps": [
+      "Preheat oven to 190°C (375°F).",
+      "Mix feta, breadcrumbs, garlic, parsley.",
+      "Brush mushrooms with oil and vinegar. Season.",
+      "Stuff with feta mixture. Bake for 15 minutes."
+    ],
+    "category": "Appetizer",
+    "diet": "Vegetarian",
+    "time": 20
+  },
+  {
+    "id": 94,
+    "name": "Coconut Lentil Soup",
+    "origin": "intercontinental",
+    "serves": 2,
+    "image": "https://images.unsplash.com/photo-1547592166-23ac45744acd?auto=format&fit=crop&w=400&q=80",
+    "nutrition": { "calories": 310, "protein": 12, "carbs": 34, "fat": 14 },
+    "substitutions": {
+      "Red lentils": "Yellow split peas",
+      "Coconut milk": "Evaporated milk",
+      "Curry powder": "Garam masala"
+    },
+    "ingredients": [
+      { "name": "Red Lentils (rinsed)", "amount": 1, "unit": "cup" },
+      { "name": "Onion (diced)", "amount": 1, "unit": "pcs" },
+      { "name": "Garlic (minced)", "amount": 2, "unit": "cloves" },
+      { "name": "Ginger (grated)", "amount": 1, "unit": "tablespoon" },
+      { "name": "Coconut Milk", "amount": 1, "unit": "can (13.5 oz)" },
+      { "name": "Vegetable Broth", "amount": 4, "unit": "cups" },
+      { "name": "Turmeric", "amount": 1, "unit": "teaspoon" },
+      { "name": "Cumin", "amount": 1, "unit": "teaspoon" },
+      { "name": "Oil", "amount": 2, "unit": "tablespoons" },
+      { "name": "Salt", "amount": "to taste", "unit": "" },
+      { "name": "Lime Juice", "amount": "as desired", "unit": "" }
+    ],
+    "steps": [
+      "Heat oil. Sauté onion, garlic, ginger until soft.",
+      "Add turmeric, cumin. Cook 1 minute.",
+      "Add lentils, broth, coconut milk. Simmer for 20 minutes until lentils break down.",
+      "Blend partially. Season with salt and lime juice."
+    ],
+    "category": "Lunch",
+    "diet": "Vegan",
+    "time": 30
+  },
+  {
+    "id": 95,
+    "name": "Tuna Salad Sandwich",
+    "origin": "intercontinental",
+    "serves": 2,
+    "image": "https://images.unsplash.com/photo-1528736235302-52922df5c122?auto=format&fit=crop&w=400&q=80",
+    "nutrition": { "calories": 380, "protein": 22, "carbs": 32, "fat": 18 },
+    "substitutions": {
+      "Tuna": "Chickpeas (mashed)",
+      "Mayonnaise": "Vegan mayo",
+      "Bread": "Lettuce wraps"
+    },
+    "ingredients": [
+      { "name": "Canned Tuna (drained)", "amount": 2, "unit": "cans" },
+      { "name": "Mayonnaise", "amount": 0.25, "unit": "cup" },
+      { "name": "Celery Stalk (diced)", "amount": 1, "unit": "pcs" },
+      { "name": "Red Onion (diced)", "amount": 0.25, "unit": "cup" },
+      { "name": "Lemon Juice", "amount": 1, "unit": "tablespoon" },
+      { "name": "Salt and Pepper", "amount": "to taste", "unit": "" },
+      { "name": "Bread", "amount": 4, "unit": "slices" }
+    ],
+    "steps": [
+      "Mix tuna, mayo, celery, onion, lemon juice, salt, pepper.",
+      "Spread on bread to make sandwiches."
+    ],
+    "category": "Lunch",
+    "diet": "None",
+    "time": 10
+  },
+  {
+    "id": 96,
+    "name": "Pulled Pork Sandwich",
+    "origin": "intercontinental",
+    "serves": 2,
+    "image": "https://images.unsplash.com/photo-1528736235302-52922df5c122?auto=format&fit=crop&w=400&q=80",
+    "nutrition": { "calories": 540, "protein": 32, "carbs": 48, "fat": 24 },
+    "substitutions": {
+      "Pork shoulder": "Jackfruit",
+      "BBQ sauce": "Homemade vegan BBQ",
+      "Brioche bun": "Whole wheat bun"
+    },
+    "ingredients": [
+      { "name": "Pork Shoulder", "amount": 1, "unit": "kg" },
+      { "name": "BBQ Sauce", "amount": 1, "unit": "cup" },
+      { "name": "Apple Cider Vinegar", "amount": 0.5, "unit": "cup" },
+      { "name": "Chicken Broth", "amount": 0.5, "unit": "cup" },
+      { "name": "Brown Sugar", "amount": 1, "unit": "tablespoon" },
+      { "name": "Smoked Paprika", "amount": 1, "unit": "tablespoon" },
+      { "name": "Buns", "amount": 8, "unit": "pcs" },
+      { "name": "Coleslaw for topping", "amount": "as desired", "unit": "" }
+    ],
+    "steps": [
+      "Rub pork with paprika, sugar, salt. Place in slow cooker with vinegar and broth.",
+      "Cook on low for 8 hours. Shred pork.",
+      "Mix with BBQ sauce. Serve on buns with coleslaw."
+    ],
+    "category": "Dinner",
+    "diet": "None",
+    "time": 480
+  },
+  {
+    "id": 97,
+    "name": "Cinnamon Rolls",
+    "origin": "intercontinental",
+    "serves": 2,
+    "image": "https://images.unsplash.com/photo-1528207776546-365bb710ee93?auto=format&fit=crop&w=400&q=80",
+    "nutrition": { "calories": 380, "protein": 6, "carbs": 58, "fat": 14 },
+    "substitutions": {
+      "All-purpose flour": "Whole wheat",
+      "Butter": "Vegan butter",
+      "Cream cheese": "Vegan cream cheese"
+    },
+    "ingredients": [
+      { "name": "All-Purpose Flour (dough)", "amount": 2.75, "unit": "cups" },
+      { "name": "Sugar (dough)", "amount": 0.25, "unit": "cup" },
+      { "name": "Yeast (dough)", "amount": 1, "unit": "packet" },
+      { "name": "Salt (dough)", "amount": 0.5, "unit": "teaspoon" },
+      { "name": "Milk (dough)", "amount": 0.5, "unit": "cup" },
+      { "name": "Butter (dough)", "amount": 0.25, "unit": "cup" },
+      { "name": "Egg (dough)", "amount": 1, "unit": "pcs" },
+      { "name": "Butter (filling)", "amount": 0.25, "unit": "cup" },
+      { "name": "Brown Sugar (filling)", "amount": 0.5, "unit": "cup" },
+      { "name": "Cinnamon (filling)", "amount": 2, "unit": "tablespoons" },
+      { "name": "Cream Cheese (icing)", "amount": 2, "unit": "oz" },
+      { "name": "Butter (icing)", "amount": 2, "unit": "tablespoons" },
+      { "name": "Powdered Sugar (icing)", "amount": 1, "unit": "cup" },
+      { "name": "Vanilla (icing)", "amount": 1, "unit": "teaspoon" }
+    ],
+    "steps": [
+      "Prepare dough, let rise 1 hour.",
+      "Roll out dough, spread filling, roll up and slice. Let rise 30 minutes.",
+      "Bake at 190°C for 20 minutes. Mix icing and spread on warm rolls."
+    ],
+    "category": "Breakfast",
+    "diet": "Vegetarian",
+    "time": 120
+  },
+  {
+    "id": 98,
+    "name": "Minestrone Soup",
+    "origin": "intercontinental",
+    "serves": 2,
+    "image": "https://images.unsplash.com/photo-1547592166-23ac45744acd?auto=format&fit=crop&w=400&q=80",
+    "nutrition": { "calories": 190, "protein": 7, "carbs": 32, "fat": 4 },
+    "substitutions": {
+      "Zucchini": "Yellow squash",
+      "Cannellini beans": "Kidney beans",
+      "Pasta": "Gluten-free pasta"
+    },
+    "ingredients": [
+      { "name": "Onion (diced)", "amount": 1, "unit": "pcs" },
+      { "name": "Carrots (diced)", "amount": 2, "unit": "pcs" },
+      { "name": "Celery Stalks (diced)", "amount": 2, "unit": "pcs" },
+      { "name": "Garlic (minced)", "amount": 2, "unit": "cloves" },
+      { "name": "Zucchini (diced)", "amount": 1, "unit": "pcs" },
+      { "name": "Canned Diced Tomatoes", "amount": 1, "unit": "can (14 oz)" },
+      { "name": "Vegetable Broth", "amount": 6, "unit": "cups" },
+      { "name": "Canned Cannellini Beans", "amount": 1, "unit": "can (15 oz)" },
+      { "name": "Small Pasta", "amount": 0.5, "unit": "cup" },
+      { "name": "Oregano", "amount": 1, "unit": "teaspoon" },
+      { "name": "Salt and Pepper", "amount": "to taste", "unit": "" },
+      { "name": "Olive Oil", "amount": 2, "unit": "tablespoons" }
+    ],
+    "steps": [
+      "Heat oil. Sauté onion, carrots, celery for 5 minutes.",
+      "Add garlic, zucchini, oregano. Cook 2 minutes.",
+      "Add tomatoes, broth, beans. Simmer 15 minutes.",
+      "Add pasta, cook until tender (about 8 minutes). Season."
+    ],
+    "category": "Lunch",
+    "diet": "Vegan",
+    "time": 35
+  },
+  {
+    "id": 99,
+    "name": "Baked Salmon with Dill",
+    "origin": "local",
+    "serves": 2,
+    "image": "https://images.unsplash.com/photo-1519708227418-c8fd9a32b7a2?auto=format&fit=crop&w=400&q=80",
+    "nutrition": { "calories": 370, "protein": 34, "carbs": 2, "fat": 24 },
+    "substitutions": {
+      "Salmon": "Trout",
+      "Dill": "Parsley",
+      "Lemon": "Orange"
+    },
+    "ingredients": [
+      { "name": "Salmon Fillets", "amount": 2, "unit": "pcs" },
+      { "name": "Olive Oil", "amount": 2, "unit": "tablespoons" },
+      { "name": "Fresh Dill (chopped)", "amount": 1, "unit": "tablespoon" },
+      { "name": "Garlic (minced)", "amount": 2, "unit": "cloves" },
+      { "name": "Lemon Slices", "amount": "as needed", "unit": "" },
+      { "name": "Salt and Pepper", "amount": "to taste", "unit": "" }
+    ],
+    "steps": [
+      "Preheat oven to 200°C (400°F).",
+      "Place salmon on baking sheet. Rub with oil, garlic, dill, salt, pepper.",
+      "Top with lemon slices. Bake for 12–15 minutes."
+    ],
+    "category": "Dinner",
+    "diet": "Keto",
+    "time": 20
+  },
+  {
+    "id": 100,
+    "name": "Classic Waffles",
+    "origin": "intercontinental",
+    "serves": 2,
+    "image": "https://images.unsplash.com/photo-1528207776546-365bb710ee93?auto=format&fit=crop&w=400&q=80",
+    "nutrition": { "calories": 340, "protein": 8, "carbs": 46, "fat": 14 },
+    "substitutions": {
+      "All-purpose flour": "Oat flour",
+      "Buttermilk": "Milk + vinegar",
+      "Eggs": "Flax eggs"
+    },
+    "ingredients": [
+      { "name": "All-Purpose Flour", "amount": 2, "unit": "cups" },
+      { "name": "Sugar", "amount": 2, "unit": "tablespoons" },
+      { "name": "Baking Powder", "amount": 1, "unit": "tablespoon" },
+      { "name": "Salt", "amount": 0.5, "unit": "teaspoon" },
+      { "name": "Milk", "amount": 1.75, "unit": "cups" },
+      { "name": "Eggs", "amount": 2, "unit": "pcs" },
+      { "name": "Melted Butter", "amount": 0.5, "unit": "cup" },
+      { "name": "Vanilla Extract", "amount": 1, "unit": "teaspoon" }
+    ],
+    "steps": [
+      "Whisk dry ingredients. In another bowl, whisk milk, eggs, butter, vanilla.",
+      "Combine wet and dry (do not overmix).",
+      "Cook in a waffle iron according to manufacturer's instructions.",
+      "Serve with syrup, berries, or whipped cream."
+    ],
+    "category": "Breakfast",
+    "diet": "Vegetarian",
+    "time": 20
+  }
+]

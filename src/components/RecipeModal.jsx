@@ -13,16 +13,19 @@ import {
   Plus,
 } from "lucide-react";
 import CookingTimer from "./CookingTimer";
+import CookMode from "./CookMode"; // ✅ Added CookMode import
 import { db } from "../services/db";
 import { useLiveQuery } from "dexie-react-hooks";
 import { categorizeIngredient } from "../utils/listGenerator";
 import { getScaledAmount } from "../utils/recipeEngine";
 
 const RecipeModal = ({ recipe, onClose, showToast }) => {
+  // --- STATES ---
   const [servings, setServings] = useState(2);
   const [activeTimer, setActiveTimer] = useState(false);
   const [isSpeaking, setIsSpeaking] = useState(false);
   const [completedSteps, setCompletedSteps] = useState([]);
+  const [isInCookMode, setIsInCookMode] = useState(false); // ✅ Added Cook Mode State
 
   const ratings = useLiveQuery(() => db.ratings.toArray()) || [];
 
@@ -40,6 +43,7 @@ const RecipeModal = ({ recipe, onClose, showToast }) => {
 
   if (!recipe) return null;
 
+  // --- LOGIC ---
   const scaleFactor = servings / (recipe.serves || 2);
   const getRating = () =>
     ratings.find((r) => r.recipeId === recipe.id)?.score || 0;
@@ -59,7 +63,7 @@ const RecipeModal = ({ recipe, onClose, showToast }) => {
       setIsSpeaking(false);
     } else {
       const utterance = new SpeechSynthesisUtterance(
-        `Steps: ${recipe.steps.join(". ")}`,
+        `Cooking ${recipe.name}. Steps: ${recipe.steps.join(". ")}`,
       );
       utterance.onend = () => setIsSpeaking(false);
       window.speechSynthesis.speak(utterance);
@@ -67,7 +71,6 @@ const RecipeModal = ({ recipe, onClose, showToast }) => {
     }
   };
 
-  // --- 🛒 ACTION 1: ADD TO SHOPPING LIST ---
   const addIngredientsToList = async () => {
     try {
       const currentItems = await db.shoppingList.toArray();
@@ -92,11 +95,11 @@ const RecipeModal = ({ recipe, onClose, showToast }) => {
       }
       showToast(`🛒 Shopping list updated!`);
     } catch (err) {
+      console.error("Error updating shopping list:", err);
       showToast("Error updating list.");
     }
   };
 
-  // --- 📅 ACTION 2: ADD TO MEAL PLAN ---
   const addToPlan = async () => {
     try {
       await db.mealPlan.add({
@@ -106,16 +109,18 @@ const RecipeModal = ({ recipe, onClose, showToast }) => {
         date: new Date().toISOString().split("T")[0],
         servings: servings,
       });
-      showToast(`📅 Added to your plan for today!`);
-      onClose(); // Close modal after adding to plan
+      showToast(`📅 Added to your plan!`);
+      onClose();
     } catch (err) {
+      console.error("Error adding to meal plan:", err);
       showToast("Error adding to plan.");
     }
   };
 
   return (
-    <div className="fixed inset-0 bg-black/70 backdrop-blur-md z-[200] flex items-end sm:items-center justify-center p-0 sm:p-4">
-      <div className="bg-white dark:bg-gray-900 w-full max-w-lg rounded-t-[2.5rem] sm:rounded-[2.5rem] max-h-[92vh] overflow-y-auto shadow-2xl">
+    <div className="fixed inset-0 bg-black/70 backdrop-blur-md z-200 flex items-end sm:items-center justify-center p-0 sm:p-4">
+      <div className="bg-white dark:bg-gray-900 w-full max-w-lg rounded-t-[2.5rem] sm:rounded-[2.5rem] max-h-[92vh] overflow-y-auto shadow-2xl relative">
+        {/* Header Image */}
         <div className="relative h-64">
           <img
             src={recipe.image}
@@ -145,7 +150,7 @@ const RecipeModal = ({ recipe, onClose, showToast }) => {
                     className={
                       s <= getRating()
                         ? "fill-yellow-400 text-yellow-400"
-                        : "text-gray-300"
+                        : "text-gray-300 dark:text-gray-700"
                     }
                   />
                 </button>
@@ -160,14 +165,14 @@ const RecipeModal = ({ recipe, onClose, showToast }) => {
             </button>
           </div>
 
-          {/* Scaler */}
-          <div className="bg-gray-50 dark:bg-gray-800/50 p-5 rounded-[2rem] border border-gray-100 dark:border-gray-800 mb-8">
+          {/* Portion Scaler */}
+          <div className="bg-gray-50 dark:bg-gray-800/50 p-5 rounded-4xl border border-gray-100 dark:border-gray-800 mb-8 shadow-inner">
             <div className="flex justify-between items-center mb-4">
-              <span className="text-sm font-black uppercase text-gray-400">
+              <span className="text-sm font-black uppercase text-gray-400 tracking-widest text-[10px]">
                 Servings
               </span>
               <span className="text-orange-600 font-serif font-black text-xl">
-                {servings}
+                {servings} people
               </span>
             </div>
             <input
@@ -180,7 +185,7 @@ const RecipeModal = ({ recipe, onClose, showToast }) => {
             />
           </div>
 
-          {/* Nutrition */}
+          {/* Nutrition Stats */}
           <div className="grid grid-cols-4 gap-2 mb-10 text-center">
             {[
               { l: "Cal", v: recipe.nutrition?.calories },
@@ -203,15 +208,39 @@ const RecipeModal = ({ recipe, onClose, showToast }) => {
             ))}
           </div>
 
+          {/* ✅ RESTORED TIMER Row */}
+          <div className="flex items-center justify-between mb-8">
+            <div className="flex gap-3 text-[10px] font-bold uppercase tracking-widest">
+              <span className="text-orange-600 bg-orange-50 dark:bg-orange-950/40 px-3 py-1.5 rounded-xl">
+                ⏱ {recipe.time}m
+              </span>
+              <span className="text-gray-500 bg-gray-100 dark:bg-gray-800 px-3 py-1.5 rounded-xl">
+                {recipe.diet}
+              </span>
+            </div>
+            <button
+              onClick={() => setActiveTimer(!activeTimer)}
+              className={`flex items-center gap-2 text-[10px] font-black uppercase px-3 py-1.5 rounded-xl transition-all ${activeTimer ? "bg-orange-500 text-white shadow-lg" : "bg-gray-100 dark:bg-gray-800 text-gray-400"}`}
+            >
+              <Bell size={14} /> {activeTimer ? "Hide Timer" : "Set Timer"}
+            </button>
+          </div>
+
+          {activeTimer && (
+            <div className="mb-10 animate-in zoom-in-95 duration-300">
+              <CookingTimer minutes={recipe.time} title={recipe.name} />
+            </div>
+          )}
+
           {/* Ingredients */}
           <h3 className="font-black dark:text-white mb-4 text-xl flex items-center gap-2">
-            Ingredients
+            <Utensils size={20} className="text-orange-500" /> Ingredients
           </h3>
           <ul className="space-y-2 mb-10">
             {recipe.ingredients.map((ing, idx) => (
               <li
                 key={idx}
-                className="text-gray-700 dark:text-gray-300 font-medium p-3 bg-gray-50 dark:bg-gray-800/30 rounded-xl flex justify-between italic font-serif text-sm"
+                className="text-gray-600 dark:text-gray-300 font-medium p-3 bg-gray-50 dark:bg-gray-800/30 rounded-xl flex justify-between italic font-serif text-sm"
               >
                 <span>{typeof ing === "object" ? ing.name : ing}</span>
                 {typeof ing === "object" && (
@@ -224,9 +253,11 @@ const RecipeModal = ({ recipe, onClose, showToast }) => {
             ))}
           </ul>
 
-          {/* Steps */}
+          {/* Steps with Progress */}
           <div className="flex justify-between items-end mb-4">
-            <h3 className="font-black dark:text-white text-xl">Steps</h3>
+            <h3 className="font-black dark:text-white text-xl">
+              Cooking Steps
+            </h3>
             <span className="text-[10px] font-black text-orange-500 uppercase">
               {completedSteps.length}/{recipe.steps.length} Done
             </span>
@@ -239,12 +270,14 @@ const RecipeModal = ({ recipe, onClose, showToast }) => {
               }}
             />
           </div>
+
+          {/* Interactive Steps List */}
           <div className="space-y-4 mb-10">
             {recipe.steps.map((s, i) => (
               <div
                 key={i}
                 onClick={() => toggleStep(i)}
-                className={`flex gap-5 p-4 rounded-3xl transition-all cursor-pointer border ${completedSteps.includes(i) ? "opacity-40 bg-gray-50 dark:bg-gray-800" : "bg-white dark:bg-gray-900 border-gray-100 dark:border-gray-800 shadow-sm"}`}
+                className={`flex gap-5 p-4 rounded-3xl transition-all cursor-pointer border ${completedSteps.includes(i) ? "opacity-40 bg-gray-50 dark:bg-gray-800 border-transparent scale-[0.98]" : "bg-white dark:bg-gray-900 border-gray-100 dark:border-gray-800 shadow-sm active:scale-95"}`}
               >
                 <span
                   className={`shrink-0 w-8 h-8 rounded-2xl flex items-center justify-center text-sm font-black ${completedSteps.includes(i) ? "bg-gray-200" : "bg-orange-500 text-white"}`}
@@ -260,23 +293,39 @@ const RecipeModal = ({ recipe, onClose, showToast }) => {
             ))}
           </div>
 
-          {/* ✅ UPDATED FOOTER WITH BOTH BUTTONS */}
-          <div className="flex gap-3 mt-12">
+          {/* ✅ NEW: START COOK MODE BUTTON */}
+          <button
+            onClick={() => setIsInCookMode(true)}
+            className="w-full bg-orange-50 dark:bg-orange-950/30 text-orange-600 py-4 rounded-4xl font-black mb-4 border-2 border-orange-100 dark:border-orange-900 active:scale-95 transition-all flex items-center justify-center gap-2"
+          >
+            🔥 Start Focus Cooking Mode
+          </button>
+
+          {/* Footer with Planner and Shopping List Buttons */}
+          <div className="flex gap-3">
             <button
               onClick={addToPlan}
-              className="flex-1 bg-orange-500 text-white py-5 rounded-[2rem] font-black flex items-center justify-center gap-2 shadow-xl active:scale-95 transition-all shadow-orange-200 dark:shadow-none"
+              className="flex-1 bg-orange-500 text-white py-5 rounded-4xl font-black flex items-center justify-center gap-2 shadow-xl active:scale-95 transition-all shadow-orange-200 dark:shadow-none"
             >
               <Plus size={20} /> Add to Plan
             </button>
-
             <button
               onClick={addIngredientsToList}
-              className="flex-1 bg-gray-900 dark:bg-gray-800 text-white py-5 rounded-[2rem] font-black flex items-center justify-center gap-2 shadow-xl active:scale-95 transition-all"
+              className="flex-1 bg-gray-900 dark:bg-gray-800 text-white py-5 rounded-4xl font-black flex items-center justify-center gap-2 shadow-xl active:scale-95 transition-all"
             >
               <ShoppingBasket size={20} /> Buy Items
             </button>
           </div>
         </div>
+
+        {/* ✅ LAUNCH COOK MODE OVERLAY */}
+        {isInCookMode && (
+          <CookMode
+            recipe={recipe}
+            onClose={() => setIsInCookMode(false)}
+            showToast={showToast}
+          />
+        )}
       </div>
     </div>
   );

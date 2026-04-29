@@ -1,10 +1,10 @@
 import React, { useState } from "react";
 import { useLiveQuery } from "dexie-react-hooks";
 import { db } from "../services/db";
-import { Link, useNavigate } from "react-router-dom";
+import { Link } from "react-router-dom";
 import { useApp } from "../context/AppContext";
 import recipes from "../data/recipes.json";
-import RecipeModal from "../components/RecipeModal"; // ✅ Ensure this is imported!
+import RecipeModal from "../components/RecipeModal";
 import {
   ChevronRight,
   UtensilsCrossed,
@@ -19,9 +19,7 @@ import {
 
 const Home = () => {
   const { theme, toggleTheme, showToast } = useApp();
-  const navigate = useNavigate();
-
-  // --- 🎲 LUCKY RECIPE STATE ---
+  // --- STATES ---
   const [luckyRecipe, setLuckyRecipe] = useState(null);
 
   // --- DATABASE QUERIES ---
@@ -31,7 +29,20 @@ const Home = () => {
   const mealPlan = useLiveQuery(() => db.mealPlan.toArray()) || [];
   const customRecipes = useLiveQuery(() => db.customRecipes.toArray()) || [];
 
-  // --- LOGIC: CALORIES ---
+  // --- ✅ NEW: TODAY'S NUTRITION LOGIC ---
+  const dailyGoal = 2000;
+  const todayDate = new Date().toISOString().split("T")[0];
+
+  const todayMeals = mealPlan.filter((m) => m.date === todayDate);
+  const todayCals = todayMeals.reduce((sum, item) => {
+    const all = [...recipes, ...customRecipes];
+    const recipe = all.find((r) => String(r.id) === String(item.recipeId));
+    return sum + (recipe?.nutrition?.calories || 0);
+  }, 0);
+
+  const progressPercentage = Math.min((todayCals / dailyGoal) * 100, 100);
+
+  // --- LOGIC: WEEKLY CALORIES ---
   const totalCals = mealPlan.reduce((sum, item) => {
     const allRecipes = [...recipes, ...customRecipes];
     const recipe = allRecipes.find(
@@ -40,7 +51,7 @@ const Home = () => {
     return sum + (recipe?.nutrition?.calories || 0);
   }, 0);
 
-  // --- LOGIC: PICK RANDOM MEAL ---
+  // --- LOGIC: FUNCTIONS ---
   const pickRandomMeal = () => {
     const all = [...recipes, ...customRecipes];
     if (all.length === 0) {
@@ -48,7 +59,7 @@ const Home = () => {
       return;
     }
     const random = all[Math.floor(Math.random() * all.length)];
-    setLuckyRecipe(random); // ✅ This triggers the Modal
+    setLuckyRecipe(random);
   };
 
   const exportData = async () => {
@@ -90,7 +101,7 @@ const Home = () => {
         </div>
         <button
           onClick={toggleTheme}
-          className="p-3 rounded-2xl bg-white dark:bg-gray-800 border border-gray-100 dark:border-gray-700 shadow-sm active:scale-90"
+          className="p-3 rounded-2xl bg-white dark:bg-gray-800 border border-gray-100 dark:border-gray-700 shadow-sm active:scale-90 transition-all"
         >
           {theme === "light" ? (
             <Moon size={20} className="text-gray-600" />
@@ -101,7 +112,7 @@ const Home = () => {
       </header>
 
       {/* Next Meal Card */}
-      <div className="bg-orange-500 rounded-[2.5rem] p-8 text-white mb-8 shadow-2xl shadow-orange-200 dark:shadow-none relative overflow-hidden group">
+      <div className="bg-orange-500 rounded-[2.5rem] p-8 text-white mb-6 shadow-2xl shadow-orange-200 dark:shadow-none relative overflow-hidden group">
         <div className="relative z-10">
           <span className="text-[10px] font-black uppercase tracking-[0.2em] opacity-80 bg-white/20 px-3 py-1 rounded-full">
             Coming up next
@@ -129,9 +140,38 @@ const Home = () => {
 
       {/* Stats Grid */}
       <div className="grid grid-cols-2 gap-5 mb-10">
+        {/* --- ✅ NEW: TODAY'S NUTRITION PROGRESS CARD --- */}
+        <div className="col-span-2 bg-white dark:bg-gray-800 p-6 rounded-4xl border border-gray-100 dark:border-gray-800 shadow-sm">
+          <div className="flex justify-between items-end mb-4">
+            <div>
+              <p className="text-[10px] font-black uppercase text-gray-400 tracking-widest">
+                Today's Nutrition
+              </p>
+              <h2 className="text-2xl font-black text-gray-900 dark:text-white font-serif">
+                {todayCals}{" "}
+                <span className="text-xs font-medium text-gray-400 italic">
+                  / {dailyGoal} kcal
+                </span>
+              </h2>
+            </div>
+            <div className="text-right">
+              <span className="text-xl font-black text-orange-500 font-serif">
+                {Math.round(progressPercentage)}%
+              </span>
+            </div>
+          </div>
+
+          <div className="w-full h-2.5 bg-gray-100 dark:bg-gray-900 rounded-full overflow-hidden">
+            <div
+              className="h-full bg-orange-500 transition-all duration-1000 ease-out shadow-[0_0_10px_rgba(249,115,22,0.5)]"
+              style={{ width: `${progressPercentage}%` }}
+            />
+          </div>
+        </div>
+
         <Link
           to="/list"
-          className="bg-white dark:bg-gray-800 p-6 rounded-[2rem] border border-gray-100 dark:border-gray-800 shadow-sm active:scale-95 transition-all"
+          className="bg-white dark:bg-gray-800 p-6 rounded-4xl border border-gray-100 dark:border-gray-800 shadow-sm active:scale-95 transition-all"
         >
           <div className="bg-blue-50 dark:bg-blue-900/30 text-blue-600 p-3 rounded-2xl w-fit mb-4">
             <ListChecks size={28} />
@@ -139,13 +179,14 @@ const Home = () => {
           <div className="text-3xl font-black text-gray-900 dark:text-white">
             {listCount || 0}
           </div>
-          <div className="text-[10px] font-black text-gray-400 uppercase tracking-widest mt-1">
+          <div className="text-[10px] font-black text-gray-400 uppercase tracking-widest">
             To Buy
           </div>
         </Link>
+
         <Link
           to="/favorites"
-          className="bg-white dark:bg-gray-800 p-6 rounded-[2rem] border border-gray-100 dark:border-gray-800 shadow-sm active:scale-95 transition-all"
+          className="bg-white dark:bg-gray-800 p-6 rounded-4xl border border-gray-100 dark:border-gray-800 shadow-sm active:scale-95 transition-all"
         >
           <div className="bg-red-50 dark:bg-red-900/30 text-red-500 p-3 rounded-2xl w-fit mb-4">
             <Heart size={28} fill="currentColor" />
@@ -153,11 +194,12 @@ const Home = () => {
           <div className="text-3xl font-black text-gray-900 dark:text-white">
             {favCount || 0}
           </div>
-          <div className="text-[10px] font-black text-gray-400 uppercase tracking-widest mt-1">
+          <div className="text-[10px] font-black text-gray-400 uppercase tracking-widest">
             Saved
           </div>
         </Link>
-        <div className="col-span-2 bg-white dark:bg-gray-800 p-6 rounded-[2rem] border border-gray-100 dark:border-gray-800 shadow-sm flex items-center justify-between">
+
+        <div className="col-span-2 bg-white dark:bg-gray-800 p-6 rounded-4xl border border-gray-100 dark:border-gray-800 shadow-sm flex items-center justify-between">
           <div>
             <div className="bg-orange-50 dark:bg-orange-900/30 text-orange-600 p-3 rounded-2xl w-fit mb-4">
               <Zap size={28} />
@@ -165,17 +207,16 @@ const Home = () => {
             <div className="text-3xl font-black text-gray-900 dark:text-white font-serif">
               {totalCals.toLocaleString()}
             </div>
-            <div className="text-[10px] font-black text-gray-400 uppercase tracking-widest mt-1">
+            <div className="text-[10px] font-black text-gray-400 uppercase tracking-widest">
               Weekly Kcal
             </div>
           </div>
           <span className="text-xs font-bold text-orange-500 bg-orange-50 px-3 py-1 rounded-full uppercase">
-            Est.
+            Total
           </span>
         </div>
       </div>
 
-      {/* Explore / Lucky Button */}
       <div className="mt-10 flex justify-between items-center mb-5">
         <h3 className="font-black text-gray-900 dark:text-white text-xl font-serif">
           Explore
@@ -203,7 +244,7 @@ const Home = () => {
         <ChevronRight className="text-gray-300" />
       </Link>
 
-      {/* Settings */}
+      {/* App Settings */}
       <div className="mt-12 border-t border-gray-100 dark:border-gray-800 pt-8 grid grid-cols-2 gap-4">
         <button
           onClick={exportData}
@@ -225,7 +266,6 @@ const Home = () => {
         </button>
       </div>
 
-      {/* --- ✅ SMART MODAL: USES THE MASTER COMPONENT --- */}
       {luckyRecipe && (
         <RecipeModal
           recipe={luckyRecipe}

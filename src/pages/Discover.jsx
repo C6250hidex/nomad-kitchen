@@ -96,6 +96,7 @@ const Discover = () => {
       }
       showToast(`🛒 Ingredients added for ${servings} people!`);
     } catch (err) {
+      console.error(err);
       showToast("Error updating list.");
     }
   };
@@ -329,7 +330,7 @@ const Discover = () => {
       </div>
 
       {selectedRecipe && (
-        <div className="fixed inset-0 bg-black/70 backdrop-blur-md z-[100] flex items-end sm:items-center justify-center p-0 sm:p-4">
+        <div className="fixed inset-0 bg-black/70 backdrop-blur-md z-100 flex items-end sm:items-center justify-center p-0 sm:p-4">
           <div className="bg-white dark:bg-gray-900 w-full max-w-lg rounded-t-[2.5rem] sm:rounded-[2.5rem] max-h-[92vh] overflow-y-auto shadow-2xl animate-in slide-in-from-bottom-10 duration-500">
             <div className="relative h-72">
               <img
@@ -386,7 +387,7 @@ const Discover = () => {
                 </button>
               </div>
 
-              <div className="bg-gray-50 dark:bg-gray-800/50 p-5 rounded-[2rem] border border-gray-100 dark:border-gray-800 mb-8">
+              <div className="bg-gray-50 dark:bg-gray-800/50 p-5 rounded-4xl border border-gray-100 dark:border-gray-800 mb-8">
                 <div className="flex justify-between items-center mb-4">
                   <div className="flex items-center gap-2">
                     <Users size={18} className="text-orange-500" />
@@ -489,7 +490,7 @@ const Discover = () => {
               </ul>
 
               {selectedRecipe.substitutions && (
-                <div className="mb-8 p-5 bg-blue-50 dark:bg-blue-900/20 rounded-[2rem] border border-blue-100 dark:border-blue-800">
+                <div className="mb-8 p-5 bg-blue-50 dark:bg-blue-900/20 rounded-4xl border border-blue-100 dark:border-blue-800">
                   <h4 className="text-[10px] font-black uppercase tracking-widest text-blue-600 mb-3 flex items-center gap-2">
                     <Zap size={14} /> Smart Swaps
                   </h4>
@@ -558,13 +559,13 @@ const Discover = () => {
                     addToPlan(selectedRecipe);
                     setSelectedRecipe(null);
                   }}
-                  className="flex-1 bg-orange-500 text-white py-5 rounded-[2rem] font-black text-lg shadow-xl shadow-orange-200 dark:shadow-none active:scale-95 transition-transform"
+                  className="flex-1 bg-orange-500 text-white py-5 rounded-4xl font-black text-lg shadow-xl shadow-orange-200 dark:shadow-none active:scale-95 transition-transform"
                 >
                   Plan Meal
                 </button>
                 <button
                   onClick={() => addRecipeToList(selectedRecipe)}
-                  className="w-20 bg-gray-100 dark:bg-gray-800 text-gray-600 py-5 rounded-[2rem] flex items-center justify-center shadow-lg active:scale-90 transition-all border border-gray-200 dark:border-gray-700"
+                  className="w-20 bg-gray-100 dark:bg-gray-800 text-gray-600 py-5 rounded-4xl flex items-center justify-center shadow-lg active:scale-90 transition-all border border-gray-200 dark:border-gray-700"
                 >
                   <ShoppingBasket size={24} />
                 </button>

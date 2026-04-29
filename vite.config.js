@@ -4,6 +4,7 @@ import { VitePWA } from "vite-plugin-pwa";
 import tailwindcss from "@tailwindcss/vite"; // 1. Import it
 
 export default defineConfig({
+  base: "/nomad-kitchen/",
   plugins: [
     react(),
     tailwindcss(), // 2. Add it here

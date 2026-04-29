@@ -70,12 +70,33 @@ const ShoppingList = () => {
     showToast("Sync complete! (Kitchen items excluded)");
   };
 
-  const toggleItem = async (id, status) => {
+  // ✅ UPDATED: toggleItem now includes 'Auto-Stock' logic
+  const toggleItem = async (id, status, ingredientName) => {
+    // 1. Update the completed status in the DB
     await db.shoppingList.update(id, { completed: !status });
+
+    // 2. If the user just checked it (it was false, now it becomes true)
+    if (!status) {
+      // Clean the name (Logic: take the last word to avoid "2 cups Rice" -> "rice")
+      const nameParts = ingredientName.toLowerCase().trim().split(" ");
+      const cleanName = nameParts[nameParts.length - 1];
+
+      // Check if it's already in the pantry to avoid spamming the user
+      const inPantry = await db.pantry.where("name").equals(cleanName).first();
+
+      if (!inPantry) {
+        // Ask the user if they want to stock it permanently
+        const addToPantry = confirm(
+          `Store "${cleanName}" in your permanent Kitchen stock?`,
+        );
+        if (addToPantry) {
+          await db.pantry.add({ name: cleanName });
+          showToast(`✅ Added ${cleanName} to My Kitchen!`);
+        }
+      }
+    }
   };
 
-  // ✅ UPDATED: Manual items now saved with 'isManual: true'
-  // This allows them to survive the 'Sync' process!
   const addItem = async (e) => {
     e.preventDefault();
     if (!newItem.trim()) return;
@@ -83,7 +104,7 @@ const ShoppingList = () => {
       ingredient: newItem.toLowerCase().trim(),
       completed: false,
       category: "Pantry & Other 🧂",
-      isManual: true, // ✅ CRITICAL: Sync Protection
+      isManual: true,
     });
     setNewItem("");
   };
@@ -184,7 +205,10 @@ const ShoppingList = () => {
                 {categoryItems.map((item) => (
                   <div
                     key={item.id}
-                    onClick={() => toggleItem(item.id, item.completed)}
+                    // ✅ Updated onClick to pass the ingredient name
+                    onClick={() =>
+                      toggleItem(item.id, item.completed, item.ingredient)
+                    }
                     className={`flex items-center justify-between p-4 rounded-3xl border transition-all cursor-pointer ${
                       item.completed
                         ? "bg-gray-50 dark:bg-gray-800/50 border-transparent opacity-50 scale-[0.98]"

@@ -1,4 +1,4 @@
-import { BrowserRouter as Router, Routes, Route } from "react-router-dom";
+import { HashRouter as Router, Routes, Route } from "react-router-dom";
 import { AppProvider, useApp } from "./context/AppContext";
 import Home from "./pages/Home";
 import Discover from "./pages/Discover";
@@ -31,12 +31,6 @@ const AppContent = () => {
   };
 
   return (
-    /* 
-       ✅ SENIOR FIX: RESPONSIVE LAYOUT WRAPPER 
-       pb-24: Bottom padding for mobile (BottomNav height)
-       sm:pb-0: Removes bottom padding on desktop
-       sm:pl-20: Adds left padding on desktop (Sidebar width)
-    */
     <div className="min-h-screen bg-gray-50 dark:bg-gray-950 pb-24 sm:pb-0 sm:pl-20 transition-all duration-300">
       {/* 1. Overlays (Onboarding & Toast) */}
       {showOnboarding && <Onboarding onComplete={completeOnboarding} />}
